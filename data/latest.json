@@ -1,6 +1,70 @@
 {
-  "date": "2026年11月29日",
+  "date": "2026年11月30日",
   "news": [
+    {
+      "title": "Granite Docling V2：小型视觉语言模型用于文档转换",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "body": "IBM 发布小型文档模型，将页面图像转换成保留结构的内容。发布方评测不能代替具体文档的准确性验证。",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "body_original": "",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "AutoFA：面向定向改进的模型失败分析",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "body": "工具讨论如何区分模型失败机制，从而选择数据、训练或评测层面的改进。分类结果仍需人工核查。",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T13:56:10+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "title_original": "AutoFA: Towards Targeted AI Improvement",
+      "body_original": "",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "端侧 AI 的应用探索",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "body": "文章以手机端语音合成为例讨论离线 AI 的使用。表现取决于设备与模型配置。",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T11:16:32+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "title_original": "Edge AI in wonderland",
+      "body_original": "",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "新模型探索更有效的人机协作",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "body": "报道讨论人机决策协作，强调理解双方已有信息的重要性。研究结论不代表任意人机组合都会提高准确度。",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "title_original": "A new model helps AI and humans team up effectively",
+      "body_original": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "editorial_date": "2026-11-30"
+    },
     {
       "title": "在 Trainium3 上用 LTX-2.5 生成视频",
       "url": "https://huggingface.co/blog/video-trainium3",
@@ -15,7 +79,7 @@
       "importance": "normal",
       "title_original": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "llama.cpp 与 AMD 发布本地推理性能看板",
@@ -31,23 +95,7 @@
       "importance": "normal",
       "title_original": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "body_original": "",
-      "editorial_date": "2026-11-29"
-    },
-    {
-      "title": "Nemotron 3.5 Parse 补充开放数据、微调与推理优化",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "body": "文章介绍文档图像到结构化内容模型的合成数据、训练配方和推理加速组件。表格结构与图表估读仍可能出错，下游检索和数据提取需要校验。",
-      "date": "2026-11-26",
-      "published_at": "2026-11-26T05:05:36+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-26"
-      ],
-      "importance": "normal",
-      "title_original": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "多智能体系统的构建、训练与评测教程",
@@ -63,7 +111,7 @@
       "importance": "normal",
       "title_original": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "科学家如何界定 AI 智能体的委托边界",
@@ -79,7 +127,7 @@
       "importance": "normal",
       "title_original": "Where scientists draw the line on AI agents",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "用多智能体模拟评测可验证的社会推理",
@@ -95,7 +143,7 @@
       "importance": "normal",
       "title_original": "Verifiable Social Reasoning for LLM Assistants",
       "body_original": "Generative AI",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "用 CUGA 构建印度地区语言语音助手",
@@ -111,7 +159,7 @@
       "importance": "normal",
       "title_original": "An Indic Voice Agent with CUGA",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "在单张 RTX PRO 6000 上优化 Inkling 2 Mini 推理",
@@ -127,7 +175,7 @@
       "importance": "normal",
       "title_original": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "TangiMap 用智能体个性化映射实体控件",
@@ -143,7 +191,7 @@
       "importance": "normal",
       "title_original": "Agentic system personalizes physical controls to help users “DJ their art”",
       "body_original": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "OpenAI 报告 GPT-6 系列的蛋白设计能力",
@@ -159,7 +207,7 @@
       "importance": "normal",
       "title_original": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "body_original": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "业余天文学家用 Astra 与 Codex 筛选行星信号",
@@ -175,7 +223,7 @@
       "importance": "normal",
       "title_original": "Searching for distant planets with Astra",
       "body_original": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "Intentful 用 dots 辅助研究与提案准备",
@@ -191,77 +239,208 @@
       "importance": "normal",
       "title_original": "How Intentful uses dots to make more time for growth",
       "body_original": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "editorial_date": "2026-11-29"
-    },
-    {
-      "title": "iFood 用远程平台扩展编码智能体任务",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "body": "案例介绍通过接口启动隔离环境中的维护任务，并返回合并请求，供团队处理跨仓库工作。自动化规模及成效为客户报告，不意味着可省略代码审查和安全验证。",
-      "date": "2026-11-24",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-11-24"
-      ],
-      "importance": "normal",
-      "title_original": "How iFood scales coding agents across 15,000 repositories",
-      "body_original": "",
-      "editorial_date": "2026-11-29"
-    },
-    {
-      "title": "Clay 将客户研究与销售工作流接入 Codex 和 ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "body": "案例介绍整合企业记录、代理检索和公开资料，用于客户研究及市场拓展流程。产品集成与用户反馈不等同于已经证明销售增长的独立因果效果。",
-      "date": "2026-11-24",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-11-24"
-      ],
-      "importance": "normal",
-      "title_original": "Clay helps sales teams win with Codex and ChatGPT",
-      "body_original": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "editorial_date": "2026-11-29"
-    },
-    {
-      "title": "OpenAI 与 Cisco 推出 Linux 运行时防护项目 Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "body": "项目探索在补丁部署期间，经操作员批准应用临时防护以阻断特定漏洞行为，同时维持服务。受控测试不代表对所有漏洞有效，临时防护也不能替代补丁与验证。",
-      "date": "2026-11-23",
-      "published_at": "2026-11-23T21:20:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-11-23"
-      ],
-      "importance": "normal",
-      "title_original": "OpenAI and Cisco introduce Shirudo",
-      "body_original": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "title": "用智能体从振动光谱推断催化表面吸附构型",
+      "url": "https://arxiv.org/abs/2611.36367",
+      "body": "arXiv:2611.36367v1 Announce Type: new Abstract: Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations and feedback-guided refinement. SIREN employs a machine learning force field to calculate vibrational fingerprints of proposed adsorbate configurations",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+      "summary_original": "arXiv:2611.36367v1 Announce Type: new Abstract: Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations and feedback-guided refinement. SIREN employs a machine learning force field to calculate vibrational fingerprints of proposed adsorbate configurations",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "学习紧凑可迁移的电子空穴相互作用表示",
+      "url": "https://arxiv.org/abs/2611.35224",
+      "body": "arXiv:2611.35224v1 Announce Type: cross Abstract: Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid ti",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations",
+      "summary_original": "arXiv:2611.35224v1 Announce Type: cross Abstract: Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid ti",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "用无序感知引导扩散探索可实验实现的超导体",
+      "url": "https://arxiv.org/abs/2611.36615",
+      "body": "arXiv:2611.36615v1 Announce Type: cross Abstract: To address the disconnect between computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 metallic compounds with DFT-computed superconducting critical temperature ($T_c$) and predicted substitutional disorder probability, and employ classifier-free guidance to jointly steer generation toward ordered higher-$T_c$ superconductors. Relative to an unguided baseline, our joint guidance triples the fraction of unique generated structures predicted to be ordered and nearly triples their median predicted $T_c$. Structures generated from this model are ",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion",
+      "summary_original": "arXiv:2611.36615v1 Announce Type: cross Abstract: To address the disconnect between computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 metallic compounds with DFT-computed superconducting critical temperature ($T_c$) and predicted substitutional disorder probability, and employ classifier-free guidance to jointly steer generation toward ordered higher-$T_c$ superconductors. Relative to an unguided baseline, our joint guidance triples the fraction of unique generated structures predicted to be ordered and nearly triples their median predicted $T_c$. Structures generated from this model are ",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "通过显存受限 GPU 流式处理扩展电荷感知分子动力学",
+      "url": "https://arxiv.org/abs/2611.37665",
+      "body": "arXiv:2611.37665v1 Announce Type: cross Abstract: Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+      "summary_original": "arXiv:2611.37665v1 Announce Type: cross Abstract: Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "解释电池电解液机器学习势中的潜在静电表征",
+      "url": "https://arxiv.org/abs/2611.37847",
+      "body": "arXiv:2611.37847v1 Announce Type: cross Abstract: Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+      "summary_original": "arXiv:2611.37847v1 Announce Type: cross Abstract: Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "MANDALA：学习电子结构算符的等变图网络框架",
+      "url": "https://arxiv.org/abs/2607.24997",
+      "body": "arXiv:2607.24997v2 Announce Type: replace Abstract: Electronic-structure calculations based on Kohn-Sham density functional theory remain indispensable in computational materials science and chemistry. Their computational cost, however, limits accessible system sizes and simulation times. At the same time, conventional machine-learning interatomic potentials (MLIPs), which are becoming the workhorse of large-scale materials modeling, usually target only energies and forces. They therefore leave out the quantum-operator-level information required to reconstruct band structures, densities of states, spatial charge distributions, and other electronic observables. \\texttt{Mandala} fills this met",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "MANDALA: An E(3)-Equivariant Graph Neural Network Framework for Learning Electronic-Structure Operators with Observable Guidance",
+      "summary_original": "arXiv:2607.24997v2 Announce Type: replace Abstract: Electronic-structure calculations based on Kohn-Sham density functional theory remain indispensable in computational materials science and chemistry. Their computational cost, however, limits accessible system sizes and simulation times. At the same time, conventional machine-learning interatomic potentials (MLIPs), which are becoming the workhorse of large-scale materials modeling, usually target only energies and forces. They therefore leave out the quantum-operator-level information required to reconstruct band structures, densities of states, spatial charge distributions, and other electronic observables. \\texttt{Mandala} fills this met",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "PolymerGPT：以性质和骨架为条件生成聚合物",
+      "url": "https://arxiv.org/abs/2608.01431",
+      "body": "arXiv:2608.01431v2 Announce Type: replace-cross Abstract: Polymer property prediction and inverse generative design targeting desired properties are important components of machine learning-assisted polymer design. Inverse design is particularly challenging when candidate materials must meet several property requirements. In this paper, we present PolymerGPT, a decoder-only generative pre-trained transformer (GPT) model that generates polymer repeat units conditioned on property targets and, optionally, a specified scaffold. The model incorporates property information into the generative process through learned conditioning prefixes and accepts up to 37 property inputs. We evaluate unconditi",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-11-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "预印本标题译文；本条仅提供题名与原始链接，尚未完成方法和结果的深入核验。",
+      "authors": "作者见原文",
+      "is_week_pick": false,
+      "title_original": "PolymerGPT: A Decoder-Based Generative Model for Inverse Polymer Design Conditioned on Properties and Scaffolds",
+      "summary_original": "arXiv:2608.01431v2 Announce Type: replace-cross Abstract: Polymer property prediction and inverse generative design targeting desired properties are important components of machine learning-assisted polymer design. Inverse design is particularly challenging when candidate materials must meet several property requirements. In this paper, we present PolymerGPT, a decoder-only generative pre-trained transformer (GPT) model that generates polymer repeat units conditioned on property targets and, optionally, a specified scaffold. The model incorporates property information into the generative process through learned conditioning prefixes and accepts up to 37 property inputs. We evaluate unconditi",
+      "editorial_date": "2026-11-30"
+    }
+  ],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [],
+  "science": [
+    {
+      "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+      "body": "arXiv:2611.36367v1 Announce Type: new Abstract: Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations and feedback-guided refinement. SIREN employs a machine learning force field to calculate vibrational fingerprints of proposed adsorbate configurations",
+      "url": "https://arxiv.org/abs/2611.36367"
+    },
+    {
+      "title": "Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations",
+      "body": "arXiv:2611.35224v1 Announce Type: cross Abstract: Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid ti",
+      "url": "https://arxiv.org/abs/2611.35224"
+    },
+    {
+      "title": "Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion",
+      "body": "arXiv:2611.36615v1 Announce Type: cross Abstract: To address the disconnect between computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 metallic compounds with DFT-computed superconducting critical temperature ($T_c$) and predicted substitutional disorder probability, and employ classifier-free guidance to jointly steer generation toward ordered higher-$T_c$ superconductors. Relative to an unguided baseline, our joint guidance triples the fraction of unique generated structures predicted to be ordered and nearly triples their median predicted $T_c$. Structures generated from this model are ",
+      "url": "https://arxiv.org/abs/2611.36615"
+    },
+    {
+      "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+      "body": "arXiv:2611.37665v1 Announce Type: cross Abstract: Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one",
+      "url": "https://arxiv.org/abs/2611.37665"
+    },
+    {
+      "title": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+      "body": "arXiv:2611.37847v1 Announce Type: cross Abstract: Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born",
+      "url": "https://arxiv.org/abs/2611.37847"
+    },
+    {
+      "title": "MANDALA: An E(3)-Equivariant Graph Neural Network Framework for Learning Electronic-Structure Operators with Observable Guidance",
+      "body": "arXiv:2607.24997v2 Announce Type: replace Abstract: Electronic-structure calculations based on Kohn-Sham density functional theory remain indispensable in computational materials science and chemistry. Their computational cost, however, limits accessible system sizes and simulation times. At the same time, conventional machine-learning interatomic potentials (MLIPs), which are becoming the workhorse of large-scale materials modeling, usually target only energies and forces. They therefore leave out the quantum-operator-level information required to reconstruct band structures, densities of states, spatial charge distributions, and other electronic observables. \\texttt{Mandala} fills this met",
+      "url": "https://arxiv.org/abs/2607.24997"
+    }
+  ],
   "content_mode": "public",
-  "fetched_at": "2026-11-29T19:52:11.386108+00:00",
+  "fetched_at": "2026-11-30T15:31:49.853172+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 8
+      "items": 6
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 8
+      "items": 9
     },
     {
       "source": "MIT AI",
@@ -291,19 +470,19 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 0
+      "items": 103
     }
   ],
-  "editorial": {
-    "date": "2026-11-29",
-    "items_applied": 15,
-    "editor": "Codex",
-    "mode": "source_grounded_chinese"
-  },
   "stats": {
     "news_count": 15,
-    "paper_count": 0,
+    "paper_count": 7,
     "leader_count": 0,
-    "science_count": 0
+    "science_count": 6
+  },
+  "editorial": {
+    "date": "2026-11-30",
+    "items_applied": 22,
+    "editor": "Codex",
+    "mode": "source_grounded_chinese"
   }
 }
