@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-01",
+  "news": [
+    {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "Hugging Face 发布2026年秋季开源生态分析",
+      "body": "文章讨论平台社区活动、开放模型及相关出版趋势。平台指标反映特定生态，不能直接代表整个行业。"
+    },
+    {
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "title": "GenFocal 将粗尺度气候预测映射到区域天气风险",
+      "body": "Google 介绍概率机器学习降尺度方法及开源实现。区域风险仍受输入气候情景和模型不确定性约束。"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Olmicro：面向研究的小型开放混合模型系列",
+      "body": "发布方提供多种规模的基础模型，用一致训练配方支持学习机制研究。小型模型的任务表现仍需独立测试。"
+    },
+    {
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "title": "MIT 活动讨论计算技术对科研的影响",
+      "body": "报道介绍 Darío Gil 在 Nano Summit 对科研计算和国家计划的讨论。内容属于演讲观点，不是研究效果的独立验证。"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Granite Docling V2：小型视觉语言模型用于文档转换",
+      "body": "IBM 发布小型文档模型，将页面图像转换成保留结构的内容。发布方评测不能代替具体文档的准确性验证。"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "title": "AutoFA：面向定向改进的模型失败分析",
+      "body": "工具讨论如何区分模型失败机制，从而选择数据、训练或评测层面的改进。分类结果仍需人工核查。"
+    },
+    {
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "端侧 AI 的应用探索",
+      "body": "文章以手机端语音合成为例讨论离线 AI 的使用。表现取决于设备与模型配置。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi 探索企业智能体数字体验",
+      "body": "客户案例介绍按用户互动调整数字体验的产品方向，不能据此推断所有企业均有相同收益。"
+    },
+    {
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "title": "新模型探索更有效的人机协作",
+      "body": "报道讨论人机决策协作，强调理解双方已有信息的重要性。研究结论不代表任意人机组合都会提高准确度。"
+    },
+    {
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "OpenAI 主张人类应掌握未来的控制权",
+      "body": "文章阐述人工智能赋能、人类控制及能力边界的机构立场，属于政策主张。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "title": "Smart Biz iT 用 dots 辅助小企业网络安全工作",
+      "body": "客户案例介绍任务协调与产品开发辅助，个案反馈不构成安全能力或业务收益的普遍保证。"
+    },
+    {
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "title": "在 Trainium3 上用 LTX-2.5 生成视频",
+      "body": "作者介绍将分镜脚本接入视频与音频生成管线，并优化特定 Trainium3 配置下的推理。所报耗时是在模型加载后的测试结果，与其他平台的比较条件不完全一致，不能视为通用性能结论。"
+    },
+    {
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "title": "llama.cpp 与 AMD 发布本地推理性能看板",
+      "body": "看板按硬件、模型、构建版本和量化方式比较提示处理及文本生成吞吐，并公开流程和结果。标准测试与实际长上下文应用不同，性能判断需匹配具体配置。"
+    },
+    {
+      "url": "https://huggingface.co/blog/training-swarms",
+      "title": "多智能体系统的构建、训练与评测教程",
+      "body": "系列从共享模型和可验证任务出发，讨论智能体通信与训练。增加智能体会改变上下文、预算和复杂性，不能假定数量增加必然提高任务表现。"
+    },
+    {
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "title": "用多智能体模拟评测可验证的社会推理",
+      "body": "Google 为目标智能体设定隐藏动机，再让助手依据用户叙述进行推断，以构造可验证标签。模拟揭示叙述框架对推理的影响，但不直接代表真实人际关系中的准确度。"
+    }
+  ],
+  "papers": [
+    {
+      "url": "https://arxiv.org/abs/2611.39058",
+      "title": "OMNIA：跨热力学系综的神经平衡采样框架",
+      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.39533",
+      "title": "通用机器学习势能否替代二维材料同素异形体的经典势",
+      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41780",
+      "title": "极端限域与压力下从分子到原子超离子水",
+      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.39181",
+      "title": "X射线自由电子激光成像的非迭代相位恢复",
+      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41545",
+      "title": "从轴承钢光学显微图定量预测贝氏体比例",
+      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41809",
+      "title": "FormalGen：用智能体形式化与验证物理机制",
+      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。"
+    }
+  ]
+}

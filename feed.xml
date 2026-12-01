@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-01T00:53:22Z</updated>
+  <updated>2026-12-01T15:11:28Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年11月30日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-11-30.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-11-30.html</id>
-    <updated>2026-12-01T00:53:22Z</updated>
+    <title>每日汇总 2026年12月1日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-01.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-01.html</id>
+    <updated>2026-12-01T15:11:28Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>文章讨论平台社区活动、开放模型及相关出版趋势。平台指标反映特定生态，不能直接代表整个行业。…</title>
     <link href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"/>
     <id>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary></summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>文章讨论平台社区活动、开放模型及相关出版趋势。平台指标反映特定生态，不能直接代表整个行业。</summary>
   </entry>
   <entry>
-    <title>Climate &amp; Sustainability…</title>
+    <title>Google 介绍概率机器学习降尺度方法及开源实现。区域风险仍受输入气候情景和模型不确定性约束。…</title>
     <link href="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"/>
     <id>https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary>Climate &amp; Sustainability</summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>Google 介绍概率机器学习降尺度方法及开源实现。区域风险仍受输入气候情景和模型不确定性约束。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>发布方提供多种规模的基础模型，用一致训练配方支持学习机制研究。小型模型的任务表现仍需独立测试。…</title>
     <link href="https://huggingface.co/blog/allenai/olmicro"/>
     <id>https://huggingface.co/blog/allenai/olmicro</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary></summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>发布方提供多种规模的基础模型，用一致训练配方支持学习机制研究。小型模型的任务表现仍需独立测试。</summary>
   </entry>
   <entry>
-    <title>The U.S. under secretary for science spoke at the 2026 Nano Summit about the Gen…</title>
+    <title>报道介绍 Darío Gil 在 Nano Summit 对科研计算和国家计划的讨论。内容属于演讲观点，不是研究效果的独立验证。…</title>
     <link href="https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"/>
     <id>https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary>The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.</summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>报道介绍 Darío Gil 在 Nano Summit 对科研计算和国家计划的讨论。内容属于演讲观点，不是研究效果的独立验证。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>IBM 发布小型文档模型，将页面图像转换成保留结构的内容。发布方评测不能代替具体文档的准确性验证。…</title>
     <link href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"/>
     <id>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary></summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>IBM 发布小型文档模型，将页面图像转换成保留结构的内容。发布方评测不能代替具体文档的准确性验证。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>工具讨论如何区分模型失败机制，从而选择数据、训练或评测层面的改进。分类结果仍需人工核查。…</title>
     <link href="https://huggingface.co/blog/nvidia/autofa"/>
     <id>https://huggingface.co/blog/nvidia/autofa</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary></summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>工具讨论如何区分模型失败机制，从而选择数据、训练或评测层面的改进。分类结果仍需人工核查。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>文章以手机端语音合成为例讨论离线 AI 的使用。表现取决于设备与模型配置。…</title>
     <link href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"/>
     <id>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary></summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>文章以手机端语音合成为例讨论离线 AI 的使用。表现取决于设备与模型配置。</summary>
   </entry>
   <entry>
-    <title>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence t…</title>
+    <title>客户案例介绍按用户互动调整数字体验的产品方向，不能据此推断所有企业均有相同收益。…</title>
     <link href="https://openai.com/business/customer-stories/netomi-2026"/>
     <id>https://openai.com/business/customer-stories/netomi-2026</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>客户案例介绍按用户互动调整数字体验的产品方向，不能据此推断所有企业均有相同收益。</summary>
   </entry>
   <entry>
-    <title>MIT researchers developed a system that determines when AI assistance is likely …</title>
+    <title>报道讨论人机决策协作，强调理解双方已有信息的重要性。研究结论不代表任意人机组合都会提高准确度。…</title>
     <link href="https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"/>
     <id>https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary>MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.</summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>报道讨论人机决策协作，强调理解双方已有信息的重要性。研究结论不代表任意人机组合都会提高准确度。</summary>
   </entry>
   <entry>
-    <title>OpenAI proposes a starting point for shared AI safety standards to help ensure p…</title>
+    <title>文章阐述人工智能赋能、人类控制及能力边界的机构立场，属于政策主张。…</title>
     <link href="https://openai.com/index/people-must-remain-in-control-of-the-future"/>
     <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
-    <updated>2026-12-01T00:53:22Z</updated>
-    <summary>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
+    <updated>2026-12-01T15:11:28Z</updated>
+    <summary>文章阐述人工智能赋能、人类控制及能力边界的机构立场，属于政策主张。</summary>
   </entry>
 </feed>
