@@ -1,10 +1,75 @@
 {
-  "date": "2026年12月1日",
+  "date": "2026年12月2日",
   "news": [
     {
-      "title": "Hugging Face 发布2026年秋季开源生态分析",
+      "title": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "body": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T17:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "body": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T16:35:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "body": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "body": "",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "body": "",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "body": "文章讨论平台社区活动、开放模型及相关出版趋势。平台指标反映特定生态，不能直接代表整个行业。",
+      "body": "",
       "date": "2026-11-30",
       "published_at": "2026-11-30T22:15:02+00:00",
       "source": "Hugging Face",
@@ -12,15 +77,12 @@
         "Hugging Face",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "State of Open Source on Hugging Face: Fall 2026",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "GenFocal 将粗尺度气候预测映射到区域天气风险",
+      "title": "Bringing climate risk into focus with GenFocal",
       "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "body": "Google 介绍概率机器学习降尺度方法及开源实现。区域风险仍受输入气候情景和模型不确定性约束。",
+      "body": "Climate & Sustainability",
       "date": "2026-11-30",
       "published_at": "2026-11-30T19:25:53+00:00",
       "source": "Google Research",
@@ -28,31 +90,12 @@
         "Google Research",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "Bringing climate risk into focus with GenFocal",
-      "body_original": "Climate & Sustainability",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "Olmicro：面向研究的小型开放混合模型系列",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "body": "发布方提供多种规模的基础模型，用一致训练配方支持学习机制研究。小型模型的任务表现仍需独立测试。",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T16:17:39+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-30"
-      ],
-      "importance": "normal",
-      "title_original": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "MIT 活动讨论计算技术对科研的影响",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
       "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "body": "报道介绍 Darío Gil 在 Nano Summit 对科研计算和国家计划的讨论。内容属于演讲观点，不是研究效果的独立验证。",
+      "body": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
       "date": "2026-11-30",
       "published_at": "2026-11-30T16:00:00-05:00",
       "source": "MIT AI",
@@ -60,15 +103,12 @@
         "MIT AI",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "body_original": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "Granite Docling V2：小型视觉语言模型用于文档转换",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "body": "IBM 发布小型文档模型，将页面图像转换成保留结构的内容。发布方评测不能代替具体文档的准确性验证。",
+      "body": "",
       "date": "2026-11-30",
       "published_at": "2026-11-30T15:10:01+00:00",
       "source": "Hugging Face",
@@ -76,15 +116,12 @@
         "Hugging Face",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "AutoFA：面向定向改进的模型失败分析",
+      "title": "AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
-      "body": "工具讨论如何区分模型失败机制，从而选择数据、训练或评测层面的改进。分类结果仍需人工核查。",
+      "body": "",
       "date": "2026-11-30",
       "published_at": "2026-11-30T13:56:10+00:00",
       "source": "Hugging Face",
@@ -92,15 +129,12 @@
         "Hugging Face",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "AutoFA: Towards Targeted AI Improvement",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "端侧 AI 的应用探索",
+      "title": "Edge AI in wonderland",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "body": "文章以手机端语音合成为例讨论离线 AI 的使用。表现取决于设备与模型配置。",
+      "body": "",
       "date": "2026-11-30",
       "published_at": "2026-11-30T11:16:32+00:00",
       "source": "Hugging Face",
@@ -108,15 +142,12 @@
         "Hugging Face",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "Edge AI in wonderland",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "Netomi 探索企业智能体数字体验",
+      "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "body": "客户案例介绍按用户互动调整数字体验的产品方向，不能据此推断所有企业均有相同收益。",
+      "body": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "date": "2026-11-30",
       "published_at": "2026-11-30T08:00:00+00:00",
       "source": "OpenAI",
@@ -124,15 +155,12 @@
         "OpenAI",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "Netomi unlocks the agentic web for the enterprise",
-      "body_original": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "新模型探索更有效的人机协作",
+      "title": "A new model helps AI and humans team up effectively",
       "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "body": "报道讨论人机决策协作，强调理解双方已有信息的重要性。研究结论不代表任意人机组合都会提高准确度。",
+      "body": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
       "date": "2026-11-30",
       "published_at": "2026-11-30T00:00:00-05:00",
       "source": "MIT AI",
@@ -140,15 +168,12 @@
         "MIT AI",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "A new model helps AI and humans team up effectively",
-      "body_original": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "OpenAI 主张人类应掌握未来的控制权",
+      "title": "People must remain in control of the future",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "body": "文章阐述人工智能赋能、人类控制及能力边界的机构立场，属于政策主张。",
+      "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "date": "2026-11-30",
       "published_at": "2026-11-30T00:00:00+00:00",
       "source": "OpenAI",
@@ -156,15 +181,12 @@
         "OpenAI",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "People must remain in control of the future",
-      "body_original": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     },
     {
-      "title": "Smart Biz iT 用 dots 辅助小企业网络安全工作",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "body": "客户案例介绍任务协调与产品开发辅助，个案反馈不构成安全能力或业务收益的普遍保证。",
+      "body": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "date": "2026-11-30",
       "published_at": "2026-11-30T00:00:00+00:00",
       "source": "OpenAI",
@@ -172,202 +194,45 @@
         "OpenAI",
         "2026-11-30"
       ],
-      "importance": "normal",
-      "title_original": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "body_original": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "在 Trainium3 上用 LTX-2.5 生成视频",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "body": "作者介绍将分镜脚本接入视频与音频生成管线，并优化特定 Trainium3 配置下的推理。所报耗时是在模型加载后的测试结果，与其他平台的比较条件不完全一致，不能视为通用性能结论。",
-      "date": "2026-11-27",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-27"
-      ],
-      "importance": "normal",
-      "title_original": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "llama.cpp 与 AMD 发布本地推理性能看板",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "body": "看板按硬件、模型、构建版本和量化方式比较提示处理及文本生成吞吐，并公开流程和结果。标准测试与实际长上下文应用不同，性能判断需匹配具体配置。",
-      "date": "2026-11-26",
-      "published_at": "2026-11-26T11:37:17+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-26"
-      ],
-      "importance": "normal",
-      "title_original": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "多智能体系统的构建、训练与评测教程",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "body": "系列从共享模型和可验证任务出发，讨论智能体通信与训练。增加智能体会改变上下文、预算和复杂性，不能假定数量增加必然提高任务表现。",
-      "date": "2026-11-26",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-26"
-      ],
-      "importance": "normal",
-      "title_original": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "body_original": "",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "用多智能体模拟评测可验证的社会推理",
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-      "body": "Google 为目标智能体设定隐藏动机，再让助手依据用户叙述进行推断，以构造可验证标签。模拟揭示叙述框架对推理的影响，但不直接代表真实人际关系中的准确度。",
-      "date": "2026-11-25",
-      "published_at": "2026-11-25T17:10:27+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-11-25"
-      ],
-      "importance": "normal",
-      "title_original": "Verifiable Social Reasoning for LLM Assistants",
-      "body_original": "Generative AI",
-      "editorial_date": "2026-12-01"
+      "importance": "normal"
     }
   ],
   "papers": [
     {
-      "title": "OMNIA：跨热力学系综的神经平衡采样框架",
-      "url": "https://arxiv.org/abs/2611.39058",
-      "body": "arXiv:2611.39058v1 Announce Type: new Abstract: A central goal of atomistic simulation is to predict the equilibrium behavior of materials by sampling thermodynamic ensembles. Yet large free energy barriers can prevent conventional simulations from exploring relevant configurations and determining their equilibrium probabilities. Here we introduce OMNIA, a universal neural framework for equilibrium sampling across thermodynamic ensembles. By combining conditional sampling with thermodynamic weights, OMNIA unifies ensembles with fixed or fluctuating volume, composition and particle number, encompassing $NVT$, $NPT$, $\\Delta\\mu NPT$ and $\\mu VT$. OMNIA learns diffusion processes that transport",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T00:00:00-05:00",
+      "title": "NeXus as a Community Standard for Data Interoperability in Experimental Materials Science",
+      "url": "https://arxiv.org/abs/2612.02200",
+      "body": "arXiv:2612.02200v1 Announce Type: new Abstract: Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。",
+      "summary": "arXiv:2612.02200v1 Announce Type: new Abstract: Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to",
       "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "OMNIA: Universal Neural Samplers for Atomistic Simulation",
-      "summary_original": "arXiv:2611.39058v1 Announce Type: new Abstract: A central goal of atomistic simulation is to predict the equilibrium behavior of materials by sampling thermodynamic ensembles. Yet large free energy barriers can prevent conventional simulations from exploring relevant configurations and determining their equilibrium probabilities. Here we introduce OMNIA, a universal neural framework for equilibrium sampling across thermodynamic ensembles. By combining conditional sampling with thermodynamic weights, OMNIA unifies ensembles with fixed or fluctuating volume, composition and particle number, encompassing $NVT$, $NPT$, $\\Delta\\mu NPT$ and $\\mu VT$. OMNIA learns diffusion processes that transport",
-      "editorial_date": "2026-12-01"
+      "is_week_pick": false
     },
     {
-      "title": "通用机器学习势能否替代二维材料同素异形体的经典势",
-      "url": "https://arxiv.org/abs/2611.39533",
-      "body": "arXiv:2611.39533v1 Announce Type: new Abstract: Specialized machine-learning interatomic potentials (sMLIPs) have not per- formed well in describing two-dimensional (2D) material allotropes, indicating limited transferability in this domain. Comparisons of interatomic potentials typically focus on calculating the mean absolute error (MAE) against datasets derived from density functional theory (DFT) calculations, rather than assessing the physical correctness of the predictions or whether they satisfy Neumann?s principle. Would universal machine-learning interatomic potentials (uMLIPs) perform better in this context? Furthermore, how does their computational cost on a CPU compare with that o",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T00:00:00-05:00",
+      "title": "AMShortcut: An Inference- and Training-Efficient Inverse Design Model for Amorphous Materials",
+      "url": "https://arxiv.org/abs/2603.29812",
+      "body": "arXiv:2603.29812v2 Announce Type: replace-cross Abstract: Amorphous (disordered) materials are solids that lack long-range atomic order but possess complex short- and medium-range order, and require simulation cells with at least hundreds to thousands of atoms to accurately capture their diverse local atomic environments. To advance the design of amorphous materials with desired properties, inverse design with probabilistic generative models has emerged as a promising approach, which directly generates the atomic positions and elements of amorphous materials given a set of desired properties. In this paper, we focus on the computational efficiency of such models, introducing AMShortcut, an i",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。",
+      "summary": "arXiv:2603.29812v2 Announce Type: replace-cross Abstract: Amorphous (disordered) materials are solids that lack long-range atomic order but possess complex short- and medium-range order, and require simulation cells with at least hundreds to thousands of atoms to accurately capture their diverse local atomic environments. To advance the design of amorphous materials with desired properties, inverse design with probabilistic generative models has emerged as a promising approach, which directly generates the atomic positions and elements of amorphous materials given a set of desired properties. In this paper, we focus on the computational efficiency of such models, introducing AMShortcut, an i",
       "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "Are universal machine learning interatomic potentials (uMLIPs) a real alternative to classical interatomic potentials for the allotropes of 2D materials?",
-      "summary_original": "arXiv:2611.39533v1 Announce Type: new Abstract: Specialized machine-learning interatomic potentials (sMLIPs) have not per- formed well in describing two-dimensional (2D) material allotropes, indicating limited transferability in this domain. Comparisons of interatomic potentials typically focus on calculating the mean absolute error (MAE) against datasets derived from density functional theory (DFT) calculations, rather than assessing the physical correctness of the predictions or whether they satisfy Neumann?s principle. Would universal machine-learning interatomic potentials (uMLIPs) perform better in this context? Furthermore, how does their computational cost on a CPU compare with that o",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "极端限域与压力下从分子到原子超离子水",
-      "url": "https://arxiv.org/abs/2611.41780",
-      "body": "arXiv:2611.41780v1 Announce Type: new Abstract: Confined at the nanoscale, water forms phases with no bulk counterpart. It turns superionic at around 10 GPa, an order of magnitude below bulk, while preserving its molecular identity. In contrast, bulk water becomes superionic and non-molecular only under extreme conditions, beyond 100 GPa and thousands of kelvin. How these two superionic states connect, where confinement meets extreme pressure, remains unexplored. Here, using machine learning potentials at first-principles accuracy, we map the phase behaviour of water confined between idealised walls from ambient conditions to 550 GPa. We find that confined water hosts two distinct superionic",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "From molecular to atomic superionic water under extreme confinement and pressure",
-      "summary_original": "arXiv:2611.41780v1 Announce Type: new Abstract: Confined at the nanoscale, water forms phases with no bulk counterpart. It turns superionic at around 10 GPa, an order of magnitude below bulk, while preserving its molecular identity. In contrast, bulk water becomes superionic and non-molecular only under extreme conditions, beyond 100 GPa and thousands of kelvin. How these two superionic states connect, where confinement meets extreme pressure, remains unexplored. Here, using machine learning potentials at first-principles accuracy, we map the phase behaviour of water confined between idealised walls from ambient conditions to 550 GPa. We find that confined water hosts two distinct superionic",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "X射线自由电子激光成像的非迭代相位恢复",
-      "url": "https://arxiv.org/abs/2611.39181",
-      "body": "arXiv:2611.39181v1 Announce Type: cross Abstract: Time-resolved coherent diffraction imaging (CDI) with ultrashort, ultraintense X-ray pulses from X-ray free-electron lasers (XFELs) has enabled the ultrafast tracking of non-equilibrium nanoscale dynamics in various materials, opening a new horizon in ultrafast science. However, current studies rely heavily on extensive human effort to retrieve the phases of single-pulse diffraction patterns, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs r-space images from k-space patterns in a single step, together with Diffraction model V",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "Accurate non-iterative phase retrieval for time-resolved coherent diffraction imaging at X-ray free electron lasers",
-      "summary_original": "arXiv:2611.39181v1 Announce Type: cross Abstract: Time-resolved coherent diffraction imaging (CDI) with ultrashort, ultraintense X-ray pulses from X-ray free-electron lasers (XFELs) has enabled the ultrafast tracking of non-equilibrium nanoscale dynamics in various materials, opening a new horizon in ultrafast science. However, current studies rely heavily on extensive human effort to retrieve the phases of single-pulse diffraction patterns, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs r-space images from k-space patterns in a single step, together with Diffraction model V",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "从轴承钢光学显微图定量预测贝氏体比例",
-      "url": "https://arxiv.org/abs/2611.41545",
-      "body": "arXiv:2611.41545v1 Announce Type: cross Abstract: Quantifying the bainite fraction in mixed bainite-martensite microstructures in bearing steels is important for process and quality control in bearing manufacture. In such steels, bainite and martensite exhibit strongly overlapping features in light-optical micrographs, often precluding reliable manual assessment. We present a deep learning regression method that predicts a dilatometry-derived reference bainite fraction directly from unsegmented optical images. Reference bainite fractions spanning the transformation range were generated by interrupting the bainitic transformation at points identified from the dilatometer length-change respons",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
-      "summary_original": "arXiv:2611.41545v1 Announce Type: cross Abstract: Quantifying the bainite fraction in mixed bainite-martensite microstructures in bearing steels is important for process and quality control in bearing manufacture. In such steels, bainite and martensite exhibit strongly overlapping features in light-optical micrographs, often precluding reliable manual assessment. We present a deep learning regression method that predicts a dilatometry-derived reference bainite fraction directly from unsegmented optical images. Reference bainite fractions spanning the transformation range were generated by interrupting the bainitic transformation at points identified from the dilatometer length-change respons",
-      "editorial_date": "2026-12-01"
-    },
-    {
-      "title": "FormalGen：用智能体形式化与验证物理机制",
-      "url": "https://arxiv.org/abs/2611.41809",
-      "body": "arXiv:2611.41809v1 Announce Type: cross Abstract: Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to ba",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本题名译文；本条仅提供研究主题和原始链接，方法及结果尚未完成深入核验。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
-      "summary_original": "arXiv:2611.41809v1 Announce Type: cross Abstract: Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to ba",
-      "editorial_date": "2026-12-01"
+      "is_week_pick": false
     }
   ],
   "leaders": [],
@@ -376,56 +241,36 @@
   "conferences": [],
   "science": [
     {
-      "title": "OMNIA: Universal Neural Samplers for Atomistic Simulation",
-      "body": "arXiv:2611.39058v1 Announce Type: new Abstract: A central goal of atomistic simulation is to predict the equilibrium behavior of materials by sampling thermodynamic ensembles. Yet large free energy barriers can prevent conventional simulations from exploring relevant configurations and determining their equilibrium probabilities. Here we introduce OMNIA, a universal neural framework for equilibrium sampling across thermodynamic ensembles. By combining conditional sampling with thermodynamic weights, OMNIA unifies ensembles with fixed or fluctuating volume, composition and particle number, encompassing $NVT$, $NPT$, $\\Delta\\mu NPT$ and $\\mu VT$. OMNIA learns diffusion processes that transport",
-      "url": "https://arxiv.org/abs/2611.39058"
+      "title": "NeXus as a Community Standard for Data Interoperability in Experimental Materials Science",
+      "body": "arXiv:2612.02200v1 Announce Type: new Abstract: Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to",
+      "url": "https://arxiv.org/abs/2612.02200"
     },
     {
-      "title": "Are universal machine learning interatomic potentials (uMLIPs) a real alternative to classical interatomic potentials for the allotropes of 2D materials?",
-      "body": "arXiv:2611.39533v1 Announce Type: new Abstract: Specialized machine-learning interatomic potentials (sMLIPs) have not per- formed well in describing two-dimensional (2D) material allotropes, indicating limited transferability in this domain. Comparisons of interatomic potentials typically focus on calculating the mean absolute error (MAE) against datasets derived from density functional theory (DFT) calculations, rather than assessing the physical correctness of the predictions or whether they satisfy Neumann?s principle. Would universal machine-learning interatomic potentials (uMLIPs) perform better in this context? Furthermore, how does their computational cost on a CPU compare with that o",
-      "url": "https://arxiv.org/abs/2611.39533"
-    },
-    {
-      "title": "From molecular to atomic superionic water under extreme confinement and pressure",
-      "body": "arXiv:2611.41780v1 Announce Type: new Abstract: Confined at the nanoscale, water forms phases with no bulk counterpart. It turns superionic at around 10 GPa, an order of magnitude below bulk, while preserving its molecular identity. In contrast, bulk water becomes superionic and non-molecular only under extreme conditions, beyond 100 GPa and thousands of kelvin. How these two superionic states connect, where confinement meets extreme pressure, remains unexplored. Here, using machine learning potentials at first-principles accuracy, we map the phase behaviour of water confined between idealised walls from ambient conditions to 550 GPa. We find that confined water hosts two distinct superionic",
-      "url": "https://arxiv.org/abs/2611.41780"
-    },
-    {
-      "title": "Accurate non-iterative phase retrieval for time-resolved coherent diffraction imaging at X-ray free electron lasers",
-      "body": "arXiv:2611.39181v1 Announce Type: cross Abstract: Time-resolved coherent diffraction imaging (CDI) with ultrashort, ultraintense X-ray pulses from X-ray free-electron lasers (XFELs) has enabled the ultrafast tracking of non-equilibrium nanoscale dynamics in various materials, opening a new horizon in ultrafast science. However, current studies rely heavily on extensive human effort to retrieve the phases of single-pulse diffraction patterns, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs r-space images from k-space patterns in a single step, together with Diffraction model V",
-      "url": "https://arxiv.org/abs/2611.39181"
-    },
-    {
-      "title": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
-      "body": "arXiv:2611.41545v1 Announce Type: cross Abstract: Quantifying the bainite fraction in mixed bainite-martensite microstructures in bearing steels is important for process and quality control in bearing manufacture. In such steels, bainite and martensite exhibit strongly overlapping features in light-optical micrographs, often precluding reliable manual assessment. We present a deep learning regression method that predicts a dilatometry-derived reference bainite fraction directly from unsegmented optical images. Reference bainite fractions spanning the transformation range were generated by interrupting the bainitic transformation at points identified from the dilatometer length-change respons",
-      "url": "https://arxiv.org/abs/2611.41545"
-    },
-    {
-      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
-      "body": "arXiv:2611.41809v1 Announce Type: cross Abstract: Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to ba",
-      "url": "https://arxiv.org/abs/2611.41809"
+      "title": "AMShortcut: An Inference- and Training-Efficient Inverse Design Model for Amorphous Materials",
+      "body": "arXiv:2603.29812v2 Announce Type: replace-cross Abstract: Amorphous (disordered) materials are solids that lack long-range atomic order but possess complex short- and medium-range order, and require simulation cells with at least hundreds to thousands of atoms to accurately capture their diverse local atomic environments. To advance the design of amorphous materials with desired properties, inverse design with probabilistic generative models has emerged as a promising approach, which directly generates the atomic positions and elements of amorphous materials given a set of desired properties. In this paper, we focus on the computational efficiency of such models, introducing AMShortcut, an i",
+      "url": "https://arxiv.org/abs/2603.29812"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-01T15:10:46.975794+00:00",
+  "fetched_at": "2026-12-02T09:59:49.608325+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 10
+      "items": 9
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "Google Research",
@@ -449,19 +294,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 102
+      "items": 64
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 6,
+    "paper_count": 2,
     "leader_count": 0,
-    "science_count": 6
-  },
-  "editorial": {
-    "date": "2026-12-01",
-    "items_applied": 21,
-    "editor": "Codex",
-    "mode": "source_grounded_chinese"
+    "science_count": 2
   }
 }
