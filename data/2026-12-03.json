@@ -1,0 +1,306 @@
+{
+  "date": "2026年12月3日",
+  "news": [
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "body": "",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "body": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "body": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "body": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "body": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "body": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "body": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T17:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "body": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T16:35:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "body": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "body": "",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-01"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "topas-editor and TopasAiD: tools for AI-driven analysis of diffraction and total scattering data",
+      "url": "https://arxiv.org/abs/2610.23512",
+      "body": "arXiv:2610.23512v2 Announce Type: replace Abstract: This paper describes topas-editor and TopasAId, which provide a powerful interface to the TOPAS software suite and allow generative AI-driven automation of complex crystallographic tasks. topas-editor is a TOPAS-aware VS Code extension designed for the rapid creation and editing of TOPAS input files and for interacting with the software. It knows TOPAS syntax, has crystallographic-aware editing features and provides in-line user guidance via hover tips and automated links to reference manuals. TopasAId is a collection of Python routines and machine-accessible reference documents that allow AI-driven automated analysis in TOPAS. It uses a tr",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-03"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2610.23512v2 Announce Type: replace Abstract: This paper describes topas-editor and TopasAId, which provide a powerful interface to the TOPAS software suite and allow generative AI-driven automation of complex crystallographic tasks. topas-editor is a TOPAS-aware VS Code extension designed for the rapid creation and editing of TOPAS input files and for interacting with the software. It knows TOPAS syntax, has crystallographic-aware editing features and provides in-line user guidance via hover tips and automated links to reference manuals. TopasAId is a collection of Python routines and machine-accessible reference documents that allow AI-driven automated analysis in TOPAS. It uses a tr",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures",
+      "url": "https://arxiv.org/abs/2604.12140",
+      "body": "arXiv:2604.12140v2 Announce Type: replace-cross Abstract: Predicting X-ray absorption near-edge structure (XANES) across chemically and structurally diverse materials requires accurate spectral reconstruction alongside sensitivity to local atomic environments. We present XANE(3), an $E(3)$-equivariant graph neural network that combines absorber-conditioned representations, an element-routed mixture-of-experts readout, and a derivative-aware training objective. Trained on 617,203 Materials Project FEFF9 spectra spanning 88 elements and K, L$_2$, and L$_3$ edges, XANE(3) achieves a held-out intensity MSE of $2.38\\times10^{-3}$ and an absolute energy-origin MAE of 0.14~eV. Systematic ablations ",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-03"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2604.12140v2 Announce Type: replace-cross Abstract: Predicting X-ray absorption near-edge structure (XANES) across chemically and structurally diverse materials requires accurate spectral reconstruction alongside sensitivity to local atomic environments. We present XANE(3), an $E(3)$-equivariant graph neural network that combines absorber-conditioned representations, an element-routed mixture-of-experts readout, and a derivative-aware training objective. Trained on 617,203 Materials Project FEFF9 spectra spanning 88 elements and K, L$_2$, and L$_3$ edges, XANE(3) achieves a held-out intensity MSE of $2.38\\times10^{-3}$ and an absolute energy-origin MAE of 0.14~eV. Systematic ablations ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "topas-editor and TopasAiD: tools for AI-driven analysis of diffraction and total scattering data",
+      "body": "arXiv:2610.23512v2 Announce Type: replace Abstract: This paper describes topas-editor and TopasAId, which provide a powerful interface to the TOPAS software suite and allow generative AI-driven automation of complex crystallographic tasks. topas-editor is a TOPAS-aware VS Code extension designed for the rapid creation and editing of TOPAS input files and for interacting with the software. It knows TOPAS syntax, has crystallographic-aware editing features and provides in-line user guidance via hover tips and automated links to reference manuals. TopasAId is a collection of Python routines and machine-accessible reference documents that allow AI-driven automated analysis in TOPAS. It uses a tr",
+      "url": "https://arxiv.org/abs/2610.23512"
+    },
+    {
+      "title": "XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures",
+      "body": "arXiv:2604.12140v2 Announce Type: replace-cross Abstract: Predicting X-ray absorption near-edge structure (XANES) across chemically and structurally diverse materials requires accurate spectral reconstruction alongside sensitivity to local atomic environments. We present XANE(3), an $E(3)$-equivariant graph neural network that combines absorber-conditioned representations, an element-routed mixture-of-experts readout, and a derivative-aware training objective. Trained on 617,203 Materials Project FEFF9 spectra spanning 88 elements and K, L$_2$, and L$_3$ edges, XANE(3) achieves a held-out intensity MSE of $2.38\\times10^{-3}$ and an absolute energy-origin MAE of 0.14~eV. Systematic ablations ",
+      "url": "https://arxiv.org/abs/2604.12140"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-03T14:22:57.716355+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 66
+    }
+  ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 2,
+    "leader_count": 0,
+    "science_count": 2
+  }
+}

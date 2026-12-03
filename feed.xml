@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-02T09:59:51Z</updated>
+  <updated>2026-12-03T14:22:59Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月2日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-02.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-02.html</id>
-    <updated>2026-12-02T09:59:51Z</updated>
+    <title>每日汇总 2026年12月3日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-03.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-03.html</id>
+    <updated>2026-12-03T14:22:59Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
   </entry>
   <entry>
-    <title>During this year’s Arthur Miller Lecture on Science and Ethics, experts discusse…</title>
-    <link href="https://news.mit.edu/2026/children-ai-and-chatbots-1201"/>
-    <id>https://news.mit.edu/2026/children-ai-and-chatbots-1201</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary>During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.</summary>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
+    <id>https://huggingface.co/blog/qvac/visionpsy2-blog</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary></summary>
   </entry>
   <entry>
-    <title>The method uses large vision-language models to teach smaller models how to reme…</title>
-    <link href="https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"/>
-    <id>https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary>The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.</summary>
+    <title>OpenAI Economic Research examines how business use of frontier reasoning models …</title>
+    <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
+    <id>https://openai.com/index/the-demand-for-frontier-intelligence</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</summary>
   </entry>
   <entry>
-    <title>OpenAI and AWS are expanding their partnership to help enterprises strengthen cy…</title>
-    <link href="https://openai.com/index/openai-aws-reinvent-2026"/>
-    <id>https://openai.com/index/openai-aws-reinvent-2026</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</summary>
+    <title>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CI…</title>
+    <link href="https://openai.com/business/customer-stories/leave-a-nest"/>
+    <id>https://openai.com/business/customer-stories/leave-a-nest</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</summary>
   </entry>
   <entry>
     <title>…</title>
-    <link href="https://huggingface.co/blog/allenai/dr-tulu2"/>
-    <id>https://huggingface.co/blog/allenai/dr-tulu2</id>
-    <updated>2026-12-02T09:59:51Z</updated>
+    <link href="https://huggingface.co/blog/allenai/molmoweb2"/>
+    <id>https://huggingface.co/blog/allenai/molmoweb2</id>
+    <updated>2026-12-03T14:22:59Z</updated>
     <summary></summary>
   </entry>
   <entry>
     <title>…</title>
-    <link href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"/>
-    <id>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</id>
-    <updated>2026-12-02T09:59:51Z</updated>
+    <link href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"/>
+    <id>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</id>
+    <updated>2026-12-03T14:22:59Z</updated>
     <summary></summary>
   </entry>
   <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"/>
-    <id>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary></summary>
+    <title>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back…</title>
+    <link href="https://openai.com/index/joint-statement-post-quantum-cryptography"/>
+    <id>https://openai.com/index/joint-statement-post-quantum-cryptography</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</summary>
   </entry>
   <entry>
-    <title>Climate &amp; Sustainability…</title>
-    <link href="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"/>
-    <id>https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary>Climate &amp; Sustainability</summary>
+    <title>OpenAI and Salesforce expand their partnership to bring sales, marketing, and re…</title>
+    <link href="https://openai.com/index/expanding-our-salesforce-partnership"/>
+    <id>https://openai.com/index/expanding-our-salesforce-partnership</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</summary>
   </entry>
   <entry>
-    <title>The U.S. under secretary for science spoke at the 2026 Nano Summit about the Gen…</title>
-    <link href="https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"/>
-    <id>https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary>The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.</summary>
+    <title>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage,…</title>
+    <link href="https://openai.com/business/customer-stories/godaddy"/>
+    <id>https://openai.com/business/customer-stories/godaddy</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</summary>
   </entry>
   <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"/>
-    <id>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary></summary>
+    <title>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash app…</title>
+    <link href="https://openai.com/business/customer-stories/momentic"/>
+    <id>https://openai.com/business/customer-stories/momentic</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</summary>
   </entry>
   <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/nvidia/autofa"/>
-    <id>https://huggingface.co/blog/nvidia/autofa</id>
-    <updated>2026-12-02T09:59:51Z</updated>
-    <summary></summary>
+    <title>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant th…</title>
+    <link href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
+    <id>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</id>
+    <updated>2026-12-03T14:22:59Z</updated>
+    <summary>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</summary>
   </entry>
 </feed>

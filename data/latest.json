@@ -1,6 +1,149 @@
 {
-  "date": "2026年12月2日",
+  "date": "2026年12月3日",
   "news": [
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "body": "",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "body": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "body": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "body": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "body": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "body": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "body": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-02"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Children, AI, and chatbots",
       "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
@@ -41,19 +184,6 @@
       "importance": "normal"
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "body": "",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01T15:56:55+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-01"
-      ],
-      "importance": "normal"
-    },
-    {
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
       "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "body": "",
@@ -65,172 +195,42 @@
         "2026-12-01"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "body": "",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T22:15:02+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Bringing climate risk into focus with GenFocal",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "body": "Climate & Sustainability",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T19:25:53+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "body": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T16:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "body": "",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T15:10:01+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "body": "",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T13:56:10+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "body": "",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T11:16:32+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "body": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "A new model helps AI and humans team up effectively",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "body": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T00:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-11-30"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "body": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-11-30"
-      ],
-      "importance": "normal"
     }
   ],
   "papers": [
     {
-      "title": "NeXus as a Community Standard for Data Interoperability in Experimental Materials Science",
-      "url": "https://arxiv.org/abs/2612.02200",
-      "body": "arXiv:2612.02200v1 Announce Type: new Abstract: Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T00:00:00-05:00",
+      "title": "topas-editor and TopasAiD: tools for AI-driven analysis of diffraction and total scattering data",
+      "url": "https://arxiv.org/abs/2610.23512",
+      "body": "arXiv:2610.23512v2 Announce Type: replace Abstract: This paper describes topas-editor and TopasAId, which provide a powerful interface to the TOPAS software suite and allow generative AI-driven automation of complex crystallographic tasks. topas-editor is a TOPAS-aware VS Code extension designed for the rapid creation and editing of TOPAS input files and for interacting with the software. It knows TOPAS syntax, has crystallographic-aware editing features and provides in-line user guidance via hover tips and automated links to reference manuals. TopasAId is a collection of Python routines and machine-accessible reference documents that allow AI-driven automated analysis in TOPAS. It uses a tr",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-02"
+        "2026-12-03"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.02200v1 Announce Type: new Abstract: Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to",
+      "summary": "arXiv:2610.23512v2 Announce Type: replace Abstract: This paper describes topas-editor and TopasAId, which provide a powerful interface to the TOPAS software suite and allow generative AI-driven automation of complex crystallographic tasks. topas-editor is a TOPAS-aware VS Code extension designed for the rapid creation and editing of TOPAS input files and for interacting with the software. It knows TOPAS syntax, has crystallographic-aware editing features and provides in-line user guidance via hover tips and automated links to reference manuals. TopasAId is a collection of Python routines and machine-accessible reference documents that allow AI-driven automated analysis in TOPAS. It uses a tr",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "AMShortcut: An Inference- and Training-Efficient Inverse Design Model for Amorphous Materials",
-      "url": "https://arxiv.org/abs/2603.29812",
-      "body": "arXiv:2603.29812v2 Announce Type: replace-cross Abstract: Amorphous (disordered) materials are solids that lack long-range atomic order but possess complex short- and medium-range order, and require simulation cells with at least hundreds to thousands of atoms to accurately capture their diverse local atomic environments. To advance the design of amorphous materials with desired properties, inverse design with probabilistic generative models has emerged as a promising approach, which directly generates the atomic positions and elements of amorphous materials given a set of desired properties. In this paper, we focus on the computational efficiency of such models, introducing AMShortcut, an i",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T00:00:00-05:00",
+      "title": "XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures",
+      "url": "https://arxiv.org/abs/2604.12140",
+      "body": "arXiv:2604.12140v2 Announce Type: replace-cross Abstract: Predicting X-ray absorption near-edge structure (XANES) across chemically and structurally diverse materials requires accurate spectral reconstruction alongside sensitivity to local atomic environments. We present XANE(3), an $E(3)$-equivariant graph neural network that combines absorber-conditioned representations, an element-routed mixture-of-experts readout, and a derivative-aware training objective. Trained on 617,203 Materials Project FEFF9 spectra spanning 88 elements and K, L$_2$, and L$_3$ edges, XANE(3) achieves a held-out intensity MSE of $2.38\\times10^{-3}$ and an absolute energy-origin MAE of 0.14~eV. Systematic ablations ",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-02"
+        "2026-12-03"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2603.29812v2 Announce Type: replace-cross Abstract: Amorphous (disordered) materials are solids that lack long-range atomic order but possess complex short- and medium-range order, and require simulation cells with at least hundreds to thousands of atoms to accurately capture their diverse local atomic environments. To advance the design of amorphous materials with desired properties, inverse design with probabilistic generative models has emerged as a promising approach, which directly generates the atomic positions and elements of amorphous materials given a set of desired properties. In this paper, we focus on the computational efficiency of such models, introducing AMShortcut, an i",
+      "summary": "arXiv:2604.12140v2 Announce Type: replace-cross Abstract: Predicting X-ray absorption near-edge structure (XANES) across chemically and structurally diverse materials requires accurate spectral reconstruction alongside sensitivity to local atomic environments. We present XANE(3), an $E(3)$-equivariant graph neural network that combines absorber-conditioned representations, an element-routed mixture-of-experts readout, and a derivative-aware training objective. Trained on 617,203 Materials Project FEFF9 spectra spanning 88 elements and K, L$_2$, and L$_3$ edges, XANE(3) achieves a held-out intensity MSE of $2.38\\times10^{-3}$ and an absolute energy-origin MAE of 0.14~eV. Systematic ablations ",
       "authors": "作者见原文",
       "is_week_pick": false
     }
@@ -241,30 +241,30 @@
   "conferences": [],
   "science": [
     {
-      "title": "NeXus as a Community Standard for Data Interoperability in Experimental Materials Science",
-      "body": "arXiv:2612.02200v1 Announce Type: new Abstract: Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to",
-      "url": "https://arxiv.org/abs/2612.02200"
+      "title": "topas-editor and TopasAiD: tools for AI-driven analysis of diffraction and total scattering data",
+      "body": "arXiv:2610.23512v2 Announce Type: replace Abstract: This paper describes topas-editor and TopasAId, which provide a powerful interface to the TOPAS software suite and allow generative AI-driven automation of complex crystallographic tasks. topas-editor is a TOPAS-aware VS Code extension designed for the rapid creation and editing of TOPAS input files and for interacting with the software. It knows TOPAS syntax, has crystallographic-aware editing features and provides in-line user guidance via hover tips and automated links to reference manuals. TopasAId is a collection of Python routines and machine-accessible reference documents that allow AI-driven automated analysis in TOPAS. It uses a tr",
+      "url": "https://arxiv.org/abs/2610.23512"
     },
     {
-      "title": "AMShortcut: An Inference- and Training-Efficient Inverse Design Model for Amorphous Materials",
-      "body": "arXiv:2603.29812v2 Announce Type: replace-cross Abstract: Amorphous (disordered) materials are solids that lack long-range atomic order but possess complex short- and medium-range order, and require simulation cells with at least hundreds to thousands of atoms to accurately capture their diverse local atomic environments. To advance the design of amorphous materials with desired properties, inverse design with probabilistic generative models has emerged as a promising approach, which directly generates the atomic positions and elements of amorphous materials given a set of desired properties. In this paper, we focus on the computational efficiency of such models, introducing AMShortcut, an i",
-      "url": "https://arxiv.org/abs/2603.29812"
+      "title": "XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures",
+      "body": "arXiv:2604.12140v2 Announce Type: replace-cross Abstract: Predicting X-ray absorption near-edge structure (XANES) across chemically and structurally diverse materials requires accurate spectral reconstruction alongside sensitivity to local atomic environments. We present XANE(3), an $E(3)$-equivariant graph neural network that combines absorber-conditioned representations, an element-routed mixture-of-experts readout, and a derivative-aware training objective. Trained on 617,203 Materials Project FEFF9 spectra spanning 88 elements and K, L$_2$, and L$_3$ edges, XANE(3) achieves a held-out intensity MSE of $2.38\\times10^{-3}$ and an absolute energy-origin MAE of 0.14~eV. Systematic ablations ",
+      "url": "https://arxiv.org/abs/2604.12140"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-02T09:59:49.608325+00:00",
+  "fetched_at": "2026-12-03T14:22:57.716355+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 4
+      "items": 11
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 9
+      "items": 11
     },
     {
       "source": "MIT AI",
@@ -276,7 +276,7 @@
       "source": "Google Research",
       "url": "https://research.google/blog/rss/",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Nature Materials",
@@ -294,7 +294,7 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 64
+      "items": 66
     }
   ],
   "stats": {
