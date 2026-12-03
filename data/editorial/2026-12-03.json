@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-03",
+  "news": [
+    {
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "VisionPsy2 发布面向端侧的轻量视觉语言模型",
+      "body": "Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务。"
+    },
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "OpenAI 报告分析企业对前沿推理模型的需求",
+      "body": "报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "Leave a Nest 案例：主动助手发现演示文稿过时信息",
+      "body": "OpenAI 客户案例称，助手对照 Slack 讨论发现幻灯片描述不一致，提出替换文字，并在用户指示下调整使用额度。该案例展示跨工具核查流程，未提供普遍效果的独立评估。"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "MolmoWeb 2 开放视觉网页智能体模型与训练数据",
+      "body": "Allen AI 发布多种规模的模型权重和训练数据，通过强化学习、更难的训练样例及安全训练改进长流程网页操作。开发方评测结果仍需结合具体网站和任务检验。"
+    },
+    {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench 扩展多语言语音智能体评测",
+      "body": "EVA-Multilingual 将企业场景扩展至多种语言，考察实体识别、语法一致性和跨语言名称处理等问题。文章强调英文成绩难以充分反映其他语言中的可靠性。"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "多家科技公司联合支持迁移至后量子密码标准",
+      "body": "联合声明支持美国政府关于采用 NIST 后量子密码标准的指导，并表示将帮助组织和政府推进互联网相关迁移。声明本身不代表各系统已经完成迁移。"
+    },
+    {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI 与 Salesforce 扩大工作流合作",
+      "body": "双方宣布扩展 ChatGPT 和 dots 中的销售、营销及收入运营工作流，并扩大 Salesforce 内部对 ChatGPT 和 Codex 的使用。增强插件仍处于测试阶段。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "title": "GoDaddy 将 AI 辅助安全测试融入产品开发",
+      "body": "OpenAI 客户案例介绍 GoDaddy 使用 Daybreak 协助代码审查、漏洞分流和攻防测试，将安全检查纳入产品交付。案例来自供应商和客户陈述，不能替代独立安全验证。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic 用智能体维护随产品变化的软件测试",
+      "body": "客户案例介绍以自然语言描述预期行为，由智能体运行测试、诊断失败并更新流程。文章强调减少界面变化导致的测试维护负担，实际可靠性仍需项目验证。"
+    },
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "OpenAI 宣布扩大 ChatGPT dots 的可用范围",
+      "body": "公告称 dots 扩展至 Plus 用户及更多地区和套餐，用于持续跟进任务。文中举例属于产品能力说明，具体权限和可用性应以账户界面为准。"
+    },
+    {
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "title": "Voice Code Bench 加入开放语音识别榜单",
+      "body": "该基准关注命令参数、文件路径和电话号码等关键值是否准确保留，并将实体匹配与词错误率并列展示。文章指出相近的词错误率可能掩盖关键值识别差异。"
+    },
+    {
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "title": "MIT 讨论 AI 玩具与儿童成长的伦理问题",
+      "body": "MIT 讲座报道汇集研究者和业界对可交互 AI 玩具的讨论，关注其对儿童及社会的影响。活动讨论提供问题框架，不构成长期影响已经确定的证据。"
+    },
+    {
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "title": "Workspace Models 用紧凑记忆帮助机器人规划动作",
+      "body": "MIT 与卡内基梅隆研究者让大型视觉语言模型在训练阶段指导较小的记忆模块，压缩历史观察中的关键细节，以降低执行时的检索与反应负担。泛化表现仍需结合具体实验判断。"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI 与 AWS 扩展企业 AI 和网络安全合作",
+      "body": "公告介绍 Amazon Bedrock 上的安全模型、符合条件客户的云额度及联合工程支持。相关能力用于辅助漏洞分析和防御测试，变更决策仍由客户团队负责。"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "IBM CUGA 通过配置改进智能体工具选择与多步执行",
+      "body": "IBM Research 在保持底层模型不变的条件下，调整工具选择、多步执行及输出配置，并在 VAKRA 基准中报告提升。这说明运行框架会影响表现，不能直接推断到所有业务任务。"
+    }
+  ],
+  "papers": [
+    {
+      "url": "https://arxiv.org/abs/2610.23512",
+      "title": "topas-editor 与 TopasAiD：AI 辅助衍射及总散射数据分析工具",
+      "summary": "预印本介绍面向 TOPAS 的 VS Code 编辑扩展，以及供 AI 调用的 Python 工具和参考文档，展示精修、物相识别与结构求解等案例。摘要已核验；尚未独立复现，实际分析仍需检查模型输出和物理合理性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.12140",
+      "title": "XANE(3)：从原子结构预测 XANES 的等变图神经网络",
+      "summary": "预印本结合吸收原子条件表征、按元素分配的专家读出和导数约束训练，学习结构到 XANES 光谱的映射，并研究铁氧化物中的迁移适用性。摘要已核验；训练基于计算光谱，不能等同于实验普适精度。"
+    }
+  ]
+}

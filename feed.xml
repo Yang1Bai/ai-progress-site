@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-03T14:22:59Z</updated>
+  <updated>2026-12-03T14:51:17Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
     <title>每日汇总 2026年12月3日</title>
     <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-03.html"/>
     <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-03.html</id>
-    <updated>2026-12-03T14:22:59Z</updated>
+    <updated>2026-12-03T14:51:17Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务…</title>
     <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
     <id>https://huggingface.co/blog/qvac/visionpsy2-blog</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary></summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务。</summary>
   </entry>
   <entry>
-    <title>OpenAI Economic Research examines how business use of frontier reasoning models …</title>
+    <title>报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。…</title>
     <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
     <id>https://openai.com/index/the-demand-for-frontier-intelligence</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。</summary>
   </entry>
   <entry>
-    <title>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CI…</title>
+    <title>OpenAI 客户案例称，助手对照 Slack 讨论发现幻灯片描述不一致，提出替换文字，并在用户指示下调整使用额度。该案例展示跨工具核查流程，未提供普遍效果的独…</title>
     <link href="https://openai.com/business/customer-stories/leave-a-nest"/>
     <id>https://openai.com/business/customer-stories/leave-a-nest</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>OpenAI 客户案例称，助手对照 Slack 讨论发现幻灯片描述不一致，提出替换文字，并在用户指示下调整使用额度。该案例展示跨工具核查流程，未提供普遍效果的独立评估。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>Allen AI 发布多种规模的模型权重和训练数据，通过强化学习、更难的训练样例及安全训练改进长流程网页操作。开发方评测结果仍需结合具体网站和任务检验。…</title>
     <link href="https://huggingface.co/blog/allenai/molmoweb2"/>
     <id>https://huggingface.co/blog/allenai/molmoweb2</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary></summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>Allen AI 发布多种规模的模型权重和训练数据，通过强化学习、更难的训练样例及安全训练改进长流程网页操作。开发方评测结果仍需结合具体网站和任务检验。</summary>
   </entry>
   <entry>
-    <title>…</title>
+    <title>EVA-Multilingual 将企业场景扩展至多种语言，考察实体识别、语法一致性和跨语言名称处理等问题。文章强调英文成绩难以充分反映其他语言中的可靠性。…</title>
     <link href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"/>
     <id>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary></summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>EVA-Multilingual 将企业场景扩展至多种语言，考察实体识别、语法一致性和跨语言名称处理等问题。文章强调英文成绩难以充分反映其他语言中的可靠性。</summary>
   </entry>
   <entry>
-    <title>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back…</title>
+    <title>联合声明支持美国政府关于采用 NIST 后量子密码标准的指导，并表示将帮助组织和政府推进互联网相关迁移。声明本身不代表各系统已经完成迁移。…</title>
     <link href="https://openai.com/index/joint-statement-post-quantum-cryptography"/>
     <id>https://openai.com/index/joint-statement-post-quantum-cryptography</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>联合声明支持美国政府关于采用 NIST 后量子密码标准的指导，并表示将帮助组织和政府推进互联网相关迁移。声明本身不代表各系统已经完成迁移。</summary>
   </entry>
   <entry>
-    <title>OpenAI and Salesforce expand their partnership to bring sales, marketing, and re…</title>
+    <title>双方宣布扩展 ChatGPT 和 dots 中的销售、营销及收入运营工作流，并扩大 Salesforce 内部对 ChatGPT 和 Codex 的使用。增强插…</title>
     <link href="https://openai.com/index/expanding-our-salesforce-partnership"/>
     <id>https://openai.com/index/expanding-our-salesforce-partnership</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>双方宣布扩展 ChatGPT 和 dots 中的销售、营销及收入运营工作流，并扩大 Salesforce 内部对 ChatGPT 和 Codex 的使用。增强插件仍处于测试阶段。</summary>
   </entry>
   <entry>
-    <title>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage,…</title>
+    <title>OpenAI 客户案例介绍 GoDaddy 使用 Daybreak 协助代码审查、漏洞分流和攻防测试，将安全检查纳入产品交付。案例来自供应商和客户陈述，不能替代…</title>
     <link href="https://openai.com/business/customer-stories/godaddy"/>
     <id>https://openai.com/business/customer-stories/godaddy</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>OpenAI 客户案例介绍 GoDaddy 使用 Daybreak 协助代码审查、漏洞分流和攻防测试，将安全检查纳入产品交付。案例来自供应商和客户陈述，不能替代独立安全验证。</summary>
   </entry>
   <entry>
-    <title>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash app…</title>
+    <title>客户案例介绍以自然语言描述预期行为，由智能体运行测试、诊断失败并更新流程。文章强调减少界面变化导致的测试维护负担，实际可靠性仍需项目验证。…</title>
     <link href="https://openai.com/business/customer-stories/momentic"/>
     <id>https://openai.com/business/customer-stories/momentic</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>客户案例介绍以自然语言描述预期行为，由智能体运行测试、诊断失败并更新流程。文章强调减少界面变化导致的测试维护负担，实际可靠性仍需项目验证。</summary>
   </entry>
   <entry>
-    <title>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant th…</title>
+    <title>公告称 dots 扩展至 Plus 用户及更多地区和套餐，用于持续跟进任务。文中举例属于产品能力说明，具体权限和可用性应以账户界面为准。…</title>
     <link href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
     <id>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</id>
-    <updated>2026-12-03T14:22:59Z</updated>
-    <summary>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</summary>
+    <updated>2026-12-03T14:51:17Z</updated>
+    <summary>公告称 dots 扩展至 Plus 用户及更多地区和套餐，用于持续跟进任务。文中举例属于产品能力说明，具体权限和可用性应以账户界面为准。</summary>
   </entry>
 </feed>
