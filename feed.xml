@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-03T14:51:17Z</updated>
+  <updated>2026-12-04T14:46:33Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月3日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-03.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-03.html</id>
-    <updated>2026-12-03T14:51:17Z</updated>
+    <title>每日汇总 2026年12月4日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-04.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-04.html</id>
+    <updated>2026-12-04T14:46:33Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>Hugging Face 介绍 Qwen4-35B-A3B 的混合架构、长上下文及图像和视频输入，并说明推理和微调工具支持。端侧运行的实际资源需求仍取决于量化方…</title>
+    <link href="https://huggingface.co/blog/qwen4"/>
+    <id>https://huggingface.co/blog/qwen4</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>Hugging Face 介绍 Qwen4-35B-A3B 的混合架构、长上下文及图像和视频输入，并说明推理和微调工具支持。端侧运行的实际资源需求仍取决于量化方式、上下文长度和硬件。</summary>
+  </entry>
+  <entry>
+    <title>Google Research 介绍基于 Gemma 4 的开放模型，增加医疗工具调用与信息定位能力，并提供服务器和边缘设备方案。模型用于开发下游应用，不能据此…</title>
+    <link href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"/>
+    <id>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>Google Research 介绍基于 Gemma 4 的开放模型，增加医疗工具调用与信息定位能力，并提供服务器和边缘设备方案。模型用于开发下游应用，不能据此认定已完成临床验证或监管审批。</summary>
+  </entry>
+  <entry>
+    <title>MIT 与 Kaiser Permanente Northern California 利用长期妊娠数据研究多类不良结局风险，关注既有模型泛化有限及预测时点的问…</title>
+    <link href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"/>
+    <id>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>MIT 与 Kaiser Permanente Northern California 利用长期妊娠数据研究多类不良结局风险，关注既有模型泛化有限及预测时点的问题。报道为初步研究介绍，不能替代个体临床评估。</summary>
+  </entry>
+  <entry>
+    <title>报道回顾 Kalyan Veeramachaneni 团队与食品、银行及采矿等行业合作，借助自动特征工程、合成数据和预测工具处理业务问题。文章强调从实际部署困难…</title>
+    <link href="https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"/>
+    <id>https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>报道回顾 Kalyan Veeramachaneni 团队与食品、银行及采矿等行业合作，借助自动特征工程、合成数据和预测工具处理业务问题。文章强调从实际部署困难中形成研究问题。</summary>
+  </entry>
+  <entry>
+    <title>Allen AI 发布模型权重、数据和代码，将深度、表面方向、多视角定位及空间推理结合到视觉语言模型中。开发方报告的基准表现仍需结合机器人等具体场景验证。…</title>
+    <link href="https://huggingface.co/blog/allenai/molmo3"/>
+    <id>https://huggingface.co/blog/allenai/molmo3</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>Allen AI 发布模型权重、数据和代码，将深度、表面方向、多视角定位及空间推理结合到视觉语言模型中。开发方报告的基准表现仍需结合机器人等具体场景验证。</summary>
+  </entry>
+  <entry>
+    <title>客户案例介绍结合业务上下文检查多个服务和代码库中的权限与业务规则，并提供证据和复现步骤供工程师核查修复。文中效果来自 Intuit 自报，不能直接外推至其他系统…</title>
+    <link href="https://openai.com/business/customer-stories/intuit"/>
+    <id>https://openai.com/business/customer-stories/intuit</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>客户案例介绍结合业务上下文检查多个服务和代码库中的权限与业务规则，并提供证据和复现步骤供工程师核查修复。文中效果来自 Intuit 自报，不能直接外推至其他系统。</summary>
+  </entry>
+  <entry>
+    <title>文章讨论静态评测、生产环境行为观察和智能体对抗测试的互补作用，并指出评测覆盖有限、模型识别测试环境等问题。测量结果是有限证据，不能保证所有新环境中的行为。…</title>
+    <link href="https://openai.com/index/how-we-measure-alignment"/>
+    <id>https://openai.com/index/how-we-measure-alignment</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>文章讨论静态评测、生产环境行为观察和智能体对抗测试的互补作用，并指出评测覆盖有限、模型识别测试环境等问题。测量结果是有限证据，不能保证所有新环境中的行为。</summary>
+  </entry>
+  <entry>
+    <title>客户案例讨论检索历史交易与比较条款的潜在用途，同时将具体法律判断保留给律师。可追溯来源有助于核查，但来源可见本身不证明答案准确。…</title>
+    <link href="https://openai.com/business/customer-stories/pillsbury"/>
+    <id>https://openai.com/business/customer-stories/pillsbury</id>
+    <updated>2026-12-04T14:46:33Z</updated>
+    <summary>客户案例讨论检索历史交易与比较条款的潜在用途，同时将具体法律判断保留给律师。可追溯来源有助于核查，但来源可见本身不证明答案准确。</summary>
   </entry>
   <entry>
     <title>Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务…</title>
     <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
     <id>https://huggingface.co/blog/qvac/visionpsy2-blog</id>
-    <updated>2026-12-03T14:51:17Z</updated>
+    <updated>2026-12-04T14:46:33Z</updated>
     <summary>Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务。</summary>
   </entry>
   <entry>
     <title>报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。…</title>
     <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
     <id>https://openai.com/index/the-demand-for-frontier-intelligence</id>
-    <updated>2026-12-03T14:51:17Z</updated>
+    <updated>2026-12-04T14:46:33Z</updated>
     <summary>报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。</summary>
-  </entry>
-  <entry>
-    <title>OpenAI 客户案例称，助手对照 Slack 讨论发现幻灯片描述不一致，提出替换文字，并在用户指示下调整使用额度。该案例展示跨工具核查流程，未提供普遍效果的独…</title>
-    <link href="https://openai.com/business/customer-stories/leave-a-nest"/>
-    <id>https://openai.com/business/customer-stories/leave-a-nest</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>OpenAI 客户案例称，助手对照 Slack 讨论发现幻灯片描述不一致，提出替换文字，并在用户指示下调整使用额度。该案例展示跨工具核查流程，未提供普遍效果的独立评估。</summary>
-  </entry>
-  <entry>
-    <title>Allen AI 发布多种规模的模型权重和训练数据，通过强化学习、更难的训练样例及安全训练改进长流程网页操作。开发方评测结果仍需结合具体网站和任务检验。…</title>
-    <link href="https://huggingface.co/blog/allenai/molmoweb2"/>
-    <id>https://huggingface.co/blog/allenai/molmoweb2</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>Allen AI 发布多种规模的模型权重和训练数据，通过强化学习、更难的训练样例及安全训练改进长流程网页操作。开发方评测结果仍需结合具体网站和任务检验。</summary>
-  </entry>
-  <entry>
-    <title>EVA-Multilingual 将企业场景扩展至多种语言，考察实体识别、语法一致性和跨语言名称处理等问题。文章强调英文成绩难以充分反映其他语言中的可靠性。…</title>
-    <link href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"/>
-    <id>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>EVA-Multilingual 将企业场景扩展至多种语言，考察实体识别、语法一致性和跨语言名称处理等问题。文章强调英文成绩难以充分反映其他语言中的可靠性。</summary>
-  </entry>
-  <entry>
-    <title>联合声明支持美国政府关于采用 NIST 后量子密码标准的指导，并表示将帮助组织和政府推进互联网相关迁移。声明本身不代表各系统已经完成迁移。…</title>
-    <link href="https://openai.com/index/joint-statement-post-quantum-cryptography"/>
-    <id>https://openai.com/index/joint-statement-post-quantum-cryptography</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>联合声明支持美国政府关于采用 NIST 后量子密码标准的指导，并表示将帮助组织和政府推进互联网相关迁移。声明本身不代表各系统已经完成迁移。</summary>
-  </entry>
-  <entry>
-    <title>双方宣布扩展 ChatGPT 和 dots 中的销售、营销及收入运营工作流，并扩大 Salesforce 内部对 ChatGPT 和 Codex 的使用。增强插…</title>
-    <link href="https://openai.com/index/expanding-our-salesforce-partnership"/>
-    <id>https://openai.com/index/expanding-our-salesforce-partnership</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>双方宣布扩展 ChatGPT 和 dots 中的销售、营销及收入运营工作流，并扩大 Salesforce 内部对 ChatGPT 和 Codex 的使用。增强插件仍处于测试阶段。</summary>
-  </entry>
-  <entry>
-    <title>OpenAI 客户案例介绍 GoDaddy 使用 Daybreak 协助代码审查、漏洞分流和攻防测试，将安全检查纳入产品交付。案例来自供应商和客户陈述，不能替代…</title>
-    <link href="https://openai.com/business/customer-stories/godaddy"/>
-    <id>https://openai.com/business/customer-stories/godaddy</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>OpenAI 客户案例介绍 GoDaddy 使用 Daybreak 协助代码审查、漏洞分流和攻防测试，将安全检查纳入产品交付。案例来自供应商和客户陈述，不能替代独立安全验证。</summary>
-  </entry>
-  <entry>
-    <title>客户案例介绍以自然语言描述预期行为，由智能体运行测试、诊断失败并更新流程。文章强调减少界面变化导致的测试维护负担，实际可靠性仍需项目验证。…</title>
-    <link href="https://openai.com/business/customer-stories/momentic"/>
-    <id>https://openai.com/business/customer-stories/momentic</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>客户案例介绍以自然语言描述预期行为，由智能体运行测试、诊断失败并更新流程。文章强调减少界面变化导致的测试维护负担，实际可靠性仍需项目验证。</summary>
-  </entry>
-  <entry>
-    <title>公告称 dots 扩展至 Plus 用户及更多地区和套餐，用于持续跟进任务。文中举例属于产品能力说明，具体权限和可用性应以账户界面为准。…</title>
-    <link href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
-    <id>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</id>
-    <updated>2026-12-03T14:51:17Z</updated>
-    <summary>公告称 dots 扩展至 Plus 用户及更多地区和套餐，用于持续跟进任务。文中举例属于产品能力说明，具体权限和可用性应以账户界面为准。</summary>
   </entry>
 </feed>
