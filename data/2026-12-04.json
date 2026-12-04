@@ -2,6 +2,45 @@
   "date": "2026年12月4日",
   "news": [
     {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "body": "General Science",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "body": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "body": "",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
       "title": "Qwen 4 发布原生多模态混合专家模型",
       "url": "https://huggingface.co/blog/qwen4",
       "body": "Hugging Face 介绍 Qwen4-35B-A3B 的混合架构、长上下文及图像和视频输入，并说明推理和微调工具支持。端侧运行的实际资源需求仍取决于量化方式、上下文长度和硬件。",
@@ -192,54 +231,6 @@
       "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "body_original": "",
       "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "多家科技公司联合支持迁移至后量子密码标准",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "body": "联合声明支持美国政府关于采用 NIST 后量子密码标准的指导，并表示将帮助组织和政府推进互联网相关迁移。声明本身不代表各系统已经完成迁移。",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-02"
-      ],
-      "importance": "normal",
-      "title_original": "Joint statement on transition to post-quantum cryptography",
-      "body_original": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "OpenAI 与 Salesforce 扩大工作流合作",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "body": "双方宣布扩展 ChatGPT 和 dots 中的销售、营销及收入运营工作流，并扩大 Salesforce 内部对 ChatGPT 和 Codex 的使用。增强插件仍处于测试阶段。",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T01:05:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-02"
-      ],
-      "importance": "normal",
-      "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "body_original": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "GoDaddy 将 AI 辅助安全测试融入产品开发",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "body": "OpenAI 客户案例介绍 GoDaddy 使用 Daybreak 协助代码审查、漏洞分流和攻防测试，将安全检查纳入产品交付。案例来自供应商和客户陈述，不能替代独立安全验证。",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-02"
-      ],
-      "importance": "normal",
-      "title_original": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "body_original": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "editorial_date": "2026-12-04"
     }
   ],
   "papers": [
@@ -329,19 +320,19 @@
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-04T14:45:23.954603+00:00",
+  "fetched_at": "2026-12-04T20:14:41.424029+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 14
+      "items": 15
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 11
+      "items": 12
     },
     {
       "source": "MIT AI",
@@ -353,7 +344,7 @@
       "source": "Google Research",
       "url": "https://research.google/blog/rss/",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "Nature Materials",
@@ -374,16 +365,16 @@
       "items": 60
     }
   ],
+  "editorial": {
+    "date": "2026-12-04",
+    "items_applied": 15,
+    "editor": "Codex",
+    "mode": "source_grounded_chinese"
+  },
   "stats": {
     "news_count": 15,
     "paper_count": 3,
     "leader_count": 0,
     "science_count": 3
-  },
-  "editorial": {
-    "date": "2026-12-04",
-    "items_applied": 18,
-    "editor": "Codex",
-    "mode": "source_grounded_chinese"
   }
 }

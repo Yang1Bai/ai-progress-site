@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-04T14:46:33Z</updated>
+  <updated>2026-12-04T20:14:42Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
     <title>每日汇总 2026年12月4日</title>
     <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-04.html"/>
     <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-04.html</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>General Science…</title>
+    <link href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"/>
+    <id>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</id>
+    <updated>2026-12-04T20:14:42Z</updated>
+    <summary>General Science</summary>
+  </entry>
+  <entry>
+    <title>Eligible California state and local agencies can get ChatGPT Enterprise with no …</title>
+    <link href="https://openai.com/index/expanding-ai-access-california-government"/>
+    <id>https://openai.com/index/expanding-ai-access-california-government</id>
+    <updated>2026-12-04T20:14:42Z</updated>
+    <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"/>
+    <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</id>
+    <updated>2026-12-04T20:14:42Z</updated>
+    <summary></summary>
   </entry>
   <entry>
     <title>Hugging Face 介绍 Qwen4-35B-A3B 的混合架构、长上下文及图像和视频输入，并说明推理和微调工具支持。端侧运行的实际资源需求仍取决于量化方…</title>
     <link href="https://huggingface.co/blog/qwen4"/>
     <id>https://huggingface.co/blog/qwen4</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>Hugging Face 介绍 Qwen4-35B-A3B 的混合架构、长上下文及图像和视频输入，并说明推理和微调工具支持。端侧运行的实际资源需求仍取决于量化方式、上下文长度和硬件。</summary>
   </entry>
   <entry>
     <title>Google Research 介绍基于 Gemma 4 的开放模型，增加医疗工具调用与信息定位能力，并提供服务器和边缘设备方案。模型用于开发下游应用，不能据此…</title>
     <link href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"/>
     <id>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>Google Research 介绍基于 Gemma 4 的开放模型，增加医疗工具调用与信息定位能力，并提供服务器和边缘设备方案。模型用于开发下游应用，不能据此认定已完成临床验证或监管审批。</summary>
   </entry>
   <entry>
     <title>MIT 与 Kaiser Permanente Northern California 利用长期妊娠数据研究多类不良结局风险，关注既有模型泛化有限及预测时点的问…</title>
     <link href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"/>
     <id>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>MIT 与 Kaiser Permanente Northern California 利用长期妊娠数据研究多类不良结局风险，关注既有模型泛化有限及预测时点的问题。报道为初步研究介绍，不能替代个体临床评估。</summary>
   </entry>
   <entry>
     <title>报道回顾 Kalyan Veeramachaneni 团队与食品、银行及采矿等行业合作，借助自动特征工程、合成数据和预测工具处理业务问题。文章强调从实际部署困难…</title>
     <link href="https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"/>
     <id>https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>报道回顾 Kalyan Veeramachaneni 团队与食品、银行及采矿等行业合作，借助自动特征工程、合成数据和预测工具处理业务问题。文章强调从实际部署困难中形成研究问题。</summary>
   </entry>
   <entry>
     <title>Allen AI 发布模型权重、数据和代码，将深度、表面方向、多视角定位及空间推理结合到视觉语言模型中。开发方报告的基准表现仍需结合机器人等具体场景验证。…</title>
     <link href="https://huggingface.co/blog/allenai/molmo3"/>
     <id>https://huggingface.co/blog/allenai/molmo3</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>Allen AI 发布模型权重、数据和代码，将深度、表面方向、多视角定位及空间推理结合到视觉语言模型中。开发方报告的基准表现仍需结合机器人等具体场景验证。</summary>
   </entry>
   <entry>
     <title>客户案例介绍结合业务上下文检查多个服务和代码库中的权限与业务规则，并提供证据和复现步骤供工程师核查修复。文中效果来自 Intuit 自报，不能直接外推至其他系统…</title>
     <link href="https://openai.com/business/customer-stories/intuit"/>
     <id>https://openai.com/business/customer-stories/intuit</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>客户案例介绍结合业务上下文检查多个服务和代码库中的权限与业务规则，并提供证据和复现步骤供工程师核查修复。文中效果来自 Intuit 自报，不能直接外推至其他系统。</summary>
   </entry>
   <entry>
     <title>文章讨论静态评测、生产环境行为观察和智能体对抗测试的互补作用，并指出评测覆盖有限、模型识别测试环境等问题。测量结果是有限证据，不能保证所有新环境中的行为。…</title>
     <link href="https://openai.com/index/how-we-measure-alignment"/>
     <id>https://openai.com/index/how-we-measure-alignment</id>
-    <updated>2026-12-04T14:46:33Z</updated>
+    <updated>2026-12-04T20:14:42Z</updated>
     <summary>文章讨论静态评测、生产环境行为观察和智能体对抗测试的互补作用，并指出评测覆盖有限、模型识别测试环境等问题。测量结果是有限证据，不能保证所有新环境中的行为。</summary>
-  </entry>
-  <entry>
-    <title>客户案例讨论检索历史交易与比较条款的潜在用途，同时将具体法律判断保留给律师。可追溯来源有助于核查，但来源可见本身不证明答案准确。…</title>
-    <link href="https://openai.com/business/customer-stories/pillsbury"/>
-    <id>https://openai.com/business/customer-stories/pillsbury</id>
-    <updated>2026-12-04T14:46:33Z</updated>
-    <summary>客户案例讨论检索历史交易与比较条款的潜在用途，同时将具体法律判断保留给律师。可追溯来源有助于核查，但来源可见本身不证明答案准确。</summary>
-  </entry>
-  <entry>
-    <title>Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务…</title>
-    <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
-    <id>https://huggingface.co/blog/qvac/visionpsy2-blog</id>
-    <updated>2026-12-04T14:46:33Z</updated>
-    <summary>Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务。</summary>
-  </entry>
-  <entry>
-    <title>报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。…</title>
-    <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
-    <id>https://openai.com/index/the-demand-for-frontier-intelligence</id>
-    <updated>2026-12-04T14:46:33Z</updated>
-    <summary>报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。</summary>
   </entry>
 </feed>
