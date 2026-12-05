@@ -1,10 +1,10 @@
 {
-  "date": "2026年12月4日",
+  "date": "2026年12月5日",
   "news": [
     {
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "title": "Google 提出无需推理过程标注的 commitment tuning",
       "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "body": "General Science",
+      "body": "Google Research 介绍一组连接监督微调与可验证奖励强化学习的后训练损失，通过调整训练信号帮助模型仅从输入输出对学习推理。实验覆盖文本问答，向机器人和科学任务的扩展仍是设计目标，不能视为已验证。",
       "date": "2026-12-04",
       "published_at": "2026-12-04T16:05:12+00:00",
       "source": "Google Research",
@@ -12,12 +12,15 @@
         "Google Research",
         "2026-12-04"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Commitment tuning: Training reasoning models without annotated rationales",
+      "body_original": "General Science",
+      "editorial_date": "2026-12-05"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
+      "title": "OpenAI 与加州合作扩大公共部门 AI 工具访问",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "body": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "body": "公告介绍面向加州州及地方政府员工的协议，支持文档处理、预算和日常行政工作。服务改进属于预期用途，实际成效仍需各机构部署后评估。",
       "date": "2026-12-04",
       "published_at": "2026-12-04T16:00:00+00:00",
       "source": "OpenAI",
@@ -25,12 +28,15 @@
         "OpenAI",
         "2026-12-04"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Expanding AI access for California’s public servants",
+      "body_original": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "editorial_date": "2026-12-05"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
+      "title": "Ash 将视觉语言动作模型压缩至边缘设备",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "body": "",
+      "body": "开发方介绍以 π0.5 为基础压缩的 Ash-Droid 和 Ash-Libero，报告模型体积、内存及延迟下降。基准结果来自开发方自测，实际机器人表现仍依赖任务和硬件配置。",
       "date": "2026-12-04",
       "published_at": "2026-12-04T15:30:06+00:00",
       "source": "Hugging Face",
@@ -38,7 +44,26 @@
         "Hugging Face",
         "2026-12-04"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Ash: a leading Physical AI model built for the edge",
+      "body_original": "",
+      "editorial_date": "2026-12-05"
+    },
+    {
+      "title": "Sierra 案例：借助 Codex 加快内部 AI 平台开发",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "body": "OpenAI 客户案例介绍 Sierra 使用 Codex app server 构建内部平台及角色权限控制。标题中的工期对比来自团队估计，不能视为独立对照实验或通用效率保证。",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-04"
+      ],
+      "importance": "normal",
+      "title_original": "Sierra completes 3 months of work in 2 days with Codex",
+      "body_original": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "Qwen 4 发布原生多模态混合专家模型",
@@ -54,7 +79,7 @@
       "importance": "normal",
       "title_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "body_original": "",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "Google 发布面向医疗 AI 开发者的 MedGemma 2",
@@ -70,7 +95,7 @@
       "importance": "normal",
       "title_original": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "body_original": "Generative AI",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "MIT 团队研究用 AI 提前识别妊娠并发症风险",
@@ -86,7 +111,7 @@
       "importance": "normal",
       "title_original": "Could AI be used to predict pregnancy complications?",
       "body_original": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "MIT 介绍面向企业真实数据问题的 AI 研究",
@@ -102,7 +127,7 @@
       "importance": "normal",
       "title_original": "Seeing the future with enterprise AI",
       "body_original": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "Molmo 3 开放三维理解与空间定位模型",
@@ -118,7 +143,7 @@
       "importance": "normal",
       "title_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "body_original": "",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "Intuit 与 OpenAI 构建跨服务安全审查系统 NightFalcon",
@@ -134,7 +159,7 @@
       "importance": "normal",
       "title_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "body_original": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "OpenAI 介绍三类模型对齐测量方法",
@@ -150,7 +175,7 @@
       "importance": "normal",
       "title_original": "How we measure alignment",
       "body_original": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "Pillsbury 探索用 AI 调用律所集体法律知识",
@@ -166,7 +191,7 @@
       "importance": "normal",
       "title_original": "Pillsbury is rethinking access to its collective legal knowledge",
       "body_original": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "VisionPsy2 发布面向端侧的轻量视觉语言模型",
@@ -182,7 +207,7 @@
       "importance": "normal",
       "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "body_original": "",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "OpenAI 报告分析企业对前沿推理模型的需求",
@@ -198,7 +223,7 @@
       "importance": "normal",
       "title_original": "The demand for frontier intelligence",
       "body_original": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     },
     {
       "title": "Leave a Nest 案例：主动助手发现演示文稿过时信息",
@@ -214,125 +239,29 @@
       "importance": "normal",
       "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
       "body_original": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "EVA-Bench 扩展多语言语音智能体评测",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "body": "EVA-Multilingual 将企业场景扩展至多种语言，考察实体识别、语法一致性和跨语言名称处理等问题。文章强调英文成绩难以充分反映其他语言中的可靠性。",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T15:06:47+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-02"
-      ],
-      "importance": "normal",
-      "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "body_original": "",
-      "editorial_date": "2026-12-04"
+      "editorial_date": "2026-12-05"
     }
   ],
-  "papers": [
-    {
-      "title": "对称性约束机器学习识别三维差分对分布函数中的短程关联",
-      "url": "https://arxiv.org/abs/2612.04650",
-      "body": "arXiv:2612.04650v1 Announce Type: new Abstract: The three-dimensional difference pair distribution function (3D-$\\Delta$PDF) provides direct real-space access to short-range correlations in crystalline materials and is a powerful probe of structural inhomogeneity. Although 3D-$\\Delta$PDF maps can often be interpreted intuitively and used to guide the development of appropriate disorder models without computationally expensive modeling, a detailed visual analysis is hindered by the difficulty of interpreting high-dimensional data, the loss of phase information in the measured scattering data, and the uncertainty of embedded local disorder orientations. To address these challenges, we have dev",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-04"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本以物理前向模型生成训练图，利用对称性约束的卷积网络识别局域畸变，并在 MAPsymm 中实现。摘要报告两个实验案例与专家模型一致；样本范围有限，尚未独立复现。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-$\\Delta$PDFs)",
-      "summary_original": "arXiv:2612.04650v1 Announce Type: new Abstract: The three-dimensional difference pair distribution function (3D-$\\Delta$PDF) provides direct real-space access to short-range correlations in crystalline materials and is a powerful probe of structural inhomogeneity. Although 3D-$\\Delta$PDF maps can often be interpreted intuitively and used to guide the development of appropriate disorder models without computationally expensive modeling, a detailed visual analysis is hindered by the difficulty of interpreting high-dimensional data, the loss of phase information in the measured scattering data, and the uncertainty of embedded local disorder orientations. To address these challenges, we have dev",
-      "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "归一化流与微调机器学习势计算分子晶体非谐自由能",
-      "url": "https://arxiv.org/abs/2612.05888",
-      "body": "arXiv:2612.05888v1 Announce Type: new Abstract: Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normaliz",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-04"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本结合微调 MACE 势的分子动力学采样与归一化流估计熵贡献，讨论 X23 分子晶体中的非谐自由能修正。摘要已核验；计算结果依赖所用势能面和采样，不能等同于实验稳定性结论。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
-      "summary_original": "arXiv:2612.05888v1 Announce Type: new Abstract: Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normaliz",
-      "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "傅里叶神经算子用于按组成发现晶体结构",
-      "url": "https://arxiv.org/abs/2609.00900",
-      "body": "arXiv:2609.00900v2 Announce Type: replace Abstract: Crystalline materials discovery is essential for energy, electronics, and catalysis, but the vast chemical and structural space makes exhaustive screening infeasible. Existing voxel-based methods are limited by the local receptive fields of three-dimensional convolutional neural networks and the posterior collapse of high-dimensional variational autoencoders. Here, we develop a Fourier Neural Operator (FNO)-based crystal-field solver that maps a prescribed chemical formula and lattice parameters to periodic number-density and electron-density fields. By operating on global Fourier modes, the solver captures long-range correlations in period",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-04"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "预印本将化学式与晶格参数映射为周期密度场，结合条件生成、原子重建及机器学习势弛豫筛选候选结构。摘要已核验；得到计算候选并不证明其可合成或达到热力学稳定。",
-      "authors": "作者见原文",
-      "is_week_pick": false,
-      "title_original": "Fourier Neural Operators for Composition-Driven Crystal Structure Discovery",
-      "summary_original": "arXiv:2609.00900v2 Announce Type: replace Abstract: Crystalline materials discovery is essential for energy, electronics, and catalysis, but the vast chemical and structural space makes exhaustive screening infeasible. Existing voxel-based methods are limited by the local receptive fields of three-dimensional convolutional neural networks and the posterior collapse of high-dimensional variational autoencoders. Here, we develop a Fourier Neural Operator (FNO)-based crystal-field solver that maps a prescribed chemical formula and lattice parameters to periodic number-density and electron-density fields. By operating on global Fourier modes, the solver captures long-range correlations in period",
-      "editorial_date": "2026-12-04"
-    }
-  ],
+  "papers": [],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [
-    {
-      "title": "Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-$\\Delta$PDFs)",
-      "body": "arXiv:2612.04650v1 Announce Type: new Abstract: The three-dimensional difference pair distribution function (3D-$\\Delta$PDF) provides direct real-space access to short-range correlations in crystalline materials and is a powerful probe of structural inhomogeneity. Although 3D-$\\Delta$PDF maps can often be interpreted intuitively and used to guide the development of appropriate disorder models without computationally expensive modeling, a detailed visual analysis is hindered by the difficulty of interpreting high-dimensional data, the loss of phase information in the measured scattering data, and the uncertainty of embedded local disorder orientations. To address these challenges, we have dev",
-      "url": "https://arxiv.org/abs/2612.04650"
-    },
-    {
-      "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
-      "body": "arXiv:2612.05888v1 Announce Type: new Abstract: Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normaliz",
-      "url": "https://arxiv.org/abs/2612.05888"
-    },
-    {
-      "title": "Fourier Neural Operators for Composition-Driven Crystal Structure Discovery",
-      "body": "arXiv:2609.00900v2 Announce Type: replace Abstract: Crystalline materials discovery is essential for energy, electronics, and catalysis, but the vast chemical and structural space makes exhaustive screening infeasible. Existing voxel-based methods are limited by the local receptive fields of three-dimensional convolutional neural networks and the posterior collapse of high-dimensional variational autoencoders. Here, we develop a Fourier Neural Operator (FNO)-based crystal-field solver that maps a prescribed chemical formula and lattice parameters to periodic number-density and electron-density fields. By operating on global Fourier modes, the solver captures long-range correlations in period",
-      "url": "https://arxiv.org/abs/2609.00900"
-    }
-  ],
+  "science": [],
   "content_mode": "public",
-  "fetched_at": "2026-12-04T20:14:41.424029+00:00",
+  "fetched_at": "2026-12-05T14:10:44.500242+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 15
+      "items": 16
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 12
+      "items": 11
     },
     {
       "source": "MIT AI",
@@ -362,19 +291,19 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 60
+      "items": 0
     }
   ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 0,
+    "leader_count": 0,
+    "science_count": 0
+  },
   "editorial": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "items_applied": 15,
     "editor": "Codex",
     "mode": "source_grounded_chinese"
-  },
-  "stats": {
-    "news_count": 15,
-    "paper_count": 3,
-    "leader_count": 0,
-    "science_count": 3
   }
 }
