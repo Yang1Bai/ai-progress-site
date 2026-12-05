@@ -2,6 +2,19 @@
   "date": "2026年12月5日",
   "news": [
     {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "body": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-05"
+      ],
+      "importance": "normal"
+    },
+    {
       "title": "Google 提出无需推理过程标注的 commitment tuning",
       "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
       "body": "Google Research 介绍一组连接监督微调与可验证奖励强化学习的后训练损失，通过调整训练信号帮助模型仅从输入输出对学习推理。实验覆盖文本问答，向机器人和科学任务的扩展仍是设计目标，不能视为已验证。",
@@ -224,22 +237,6 @@
       "title_original": "The demand for frontier intelligence",
       "body_original": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "editorial_date": "2026-12-05"
-    },
-    {
-      "title": "Leave a Nest 案例：主动助手发现演示文稿过时信息",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "body": "OpenAI 客户案例称，助手对照 Slack 讨论发现幻灯片描述不一致，提出替换文字，并在用户指示下调整使用额度。该案例展示跨工具核查流程，未提供普遍效果的独立评估。",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T20:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-02"
-      ],
-      "importance": "normal",
-      "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "body_original": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "editorial_date": "2026-12-05"
     }
   ],
   "papers": [],
@@ -249,13 +246,13 @@
   "conferences": [],
   "science": [],
   "content_mode": "public",
-  "fetched_at": "2026-12-05T14:10:44.500242+00:00",
+  "fetched_at": "2026-12-05T19:48:27.469657+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 16
+      "items": 17
     },
     {
       "source": "Hugging Face",
@@ -294,16 +291,16 @@
       "items": 0
     }
   ],
+  "editorial": {
+    "date": "2026-12-05",
+    "items_applied": 14,
+    "editor": "Codex",
+    "mode": "source_grounded_chinese"
+  },
   "stats": {
     "news_count": 15,
     "paper_count": 0,
     "leader_count": 0,
     "science_count": 0
-  },
-  "editorial": {
-    "date": "2026-12-05",
-    "items_applied": 15,
-    "editor": "Codex",
-    "mode": "source_grounded_chinese"
   }
 }
