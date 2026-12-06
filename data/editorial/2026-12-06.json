@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-06",
+  "news": [
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "OpenAI 与 Anthropic 就密码学进展发表联合声明",
+      "body": "联合声明称，两家公司在未发布模型测试中发现部分互联网密码方案的数学弱点，已向美国政府报告，并将加快自身系统向后量子密码迁移。发布方表示发现不影响 NIST 后量子标准，且不构成对公众的即时威胁；这些判断来自联合声明，本文未独立验证。"
+    },
+    {
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "title": "Google 提出无需推理过程标注的 commitment tuning",
+      "body": "Google Research 介绍一组连接监督微调与可验证奖励强化学习的后训练损失，通过调整训练信号帮助模型仅从输入输出对学习推理。实验覆盖文本问答，向机器人和科学任务的扩展仍是设计目标，不能视为已验证。"
+    },
+    {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "OpenAI 与加州合作扩大公共部门 AI 工具访问",
+      "body": "公告介绍面向加州州及地方政府员工的协议，支持文档处理、预算和日常行政工作。服务改进属于预期用途，实际成效仍需各机构部署后评估。"
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash 将视觉语言动作模型压缩至边缘设备",
+      "body": "开发方介绍以 π0.5 为基础压缩的 Ash-Droid 和 Ash-Libero，报告模型体积、内存及延迟下降。基准结果来自开发方自测，实际机器人表现仍依赖任务和硬件配置。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra 案例：借助 Codex 加快内部 AI 平台开发",
+      "body": "OpenAI 客户案例介绍 Sierra 使用 Codex app server 构建内部平台及角色权限控制。标题中的工期对比来自团队估计，不能视为独立对照实验或通用效率保证。"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Qwen 4 发布原生多模态混合专家模型",
+      "body": "Hugging Face 介绍 Qwen4-35B-A3B 的混合架构、长上下文及图像和视频输入，并说明推理和微调工具支持。端侧运行的实际资源需求仍取决于量化方式、上下文长度和硬件。"
+    },
+    {
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "title": "Google 发布面向医疗 AI 开发者的 MedGemma 2",
+      "body": "Google Research 介绍基于 Gemma 4 的开放模型，增加医疗工具调用与信息定位能力，并提供服务器和边缘设备方案。模型用于开发下游应用，不能据此认定已完成临床验证或监管审批。"
+    },
+    {
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "title": "MIT 团队研究用 AI 提前识别妊娠并发症风险",
+      "body": "MIT 与 Kaiser Permanente Northern California 利用长期妊娠数据研究多类不良结局风险，关注既有模型泛化有限及预测时点的问题。报道为初步研究介绍，不能替代个体临床评估。"
+    },
+    {
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "title": "MIT 介绍面向企业真实数据问题的 AI 研究",
+      "body": "报道回顾 Kalyan Veeramachaneni 团队与食品、银行及采矿等行业合作，借助自动特征工程、合成数据和预测工具处理业务问题。文章强调从实际部署困难中形成研究问题。"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3 开放三维理解与空间定位模型",
+      "body": "Allen AI 发布模型权重、数据和代码，将深度、表面方向、多视角定位及空间推理结合到视觉语言模型中。开发方报告的基准表现仍需结合机器人等具体场景验证。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit 与 OpenAI 构建跨服务安全审查系统 NightFalcon",
+      "body": "客户案例介绍结合业务上下文检查多个服务和代码库中的权限与业务规则，并提供证据和复现步骤供工程师核查修复。文中效果来自 Intuit 自报，不能直接外推至其他系统。"
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "OpenAI 介绍三类模型对齐测量方法",
+      "body": "文章讨论静态评测、生产环境行为观察和智能体对抗测试的互补作用，并指出评测覆盖有限、模型识别测试环境等问题。测量结果是有限证据，不能保证所有新环境中的行为。"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "title": "Pillsbury 探索用 AI 调用律所集体法律知识",
+      "body": "客户案例讨论检索历史交易与比较条款的潜在用途，同时将具体法律判断保留给律师。可追溯来源有助于核查，但来源可见本身不证明答案准确。"
+    },
+    {
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "VisionPsy2 发布面向端侧的轻量视觉语言模型",
+      "body": "Tether AI Research 介绍 850M 和 490M 两种模型，强调在设备本地处理图像。端侧性能与隐私优势为开发方报告，实际效果仍取决于设备及任务。"
+    },
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "OpenAI 报告分析企业对前沿推理模型的需求",
+      "body": "报告研究企业用户在新模型发布前后的使用变化，发现推理模型请求增长较快，技术部门使用更频繁。这是特定平台样本中的观察，不能直接代表所有企业。"
+    }
+  ],
+  "papers": []
+}
