@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-08T01:09:18Z</updated>
+  <updated>2026-12-08T22:59:27Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月7日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-07.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-07.html</id>
-    <updated>2026-12-08T01:09:18Z</updated>
+    <title>每日汇总 2026年12月8日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-08.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-08.html</id>
+    <updated>2026-12-08T22:59:27Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>Climate &amp; Sustainability…</title>
+    <link href="https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"/>
+    <id>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary>Climate &amp; Sustainability</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/allenai/specter3"/>
+    <id>https://huggingface.co/blog/allenai/specter3</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks a…</title>
+    <link href="https://openai.com/index/vulnerability-response-with-ai"/>
+    <id>https://openai.com/index/vulnerability-response-with-ai</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</summary>
+  </entry>
+  <entry>
+    <title>The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows f…</title>
+    <link href="https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"/>
+    <id>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary>The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.</summary>
+  </entry>
+  <entry>
+    <title>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, …</title>
+    <link href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"/>
+    <id>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</summary>
+  </entry>
+  <entry>
+    <title>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.…</title>
+    <link href="https://openai.com/index/millennium-expands-openai-access"/>
+    <id>https://openai.com/index/millennium-expands-openai-access</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/ssh-post-quantum"/>
+    <id>https://huggingface.co/blog/ssh-post-quantum</id>
+    <updated>2026-12-08T22:59:27Z</updated>
+    <summary></summary>
   </entry>
   <entry>
     <title>Nobel laureate Demis Hassabis discussed the technology’s potential to transform …</title>
     <link href="https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"/>
     <id>https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207</id>
-    <updated>2026-12-08T01:09:18Z</updated>
+    <updated>2026-12-08T22:59:27Z</updated>
     <summary>Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.</summary>
   </entry>
   <entry>
     <title>…</title>
     <link href="https://huggingface.co/blog/harness-adapters-for-all"/>
     <id>https://huggingface.co/blog/harness-adapters-for-all</id>
-    <updated>2026-12-08T01:09:18Z</updated>
+    <updated>2026-12-08T22:59:27Z</updated>
     <summary></summary>
   </entry>
   <entry>
     <title>OpenAI and Anthropic report weaknesses in some cryptography used online and supp…</title>
     <link href="https://openai.com/index/joint-statement-recent-advances-cryptography"/>
     <id>https://openai.com/index/joint-statement-recent-advances-cryptography</id>
-    <updated>2026-12-08T01:09:18Z</updated>
+    <updated>2026-12-08T22:59:27Z</updated>
     <summary>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</summary>
-  </entry>
-  <entry>
-    <title>General Science…</title>
-    <link href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"/>
-    <id>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary>General Science</summary>
-  </entry>
-  <entry>
-    <title>Eligible California state and local agencies can get ChatGPT Enterprise with no …</title>
-    <link href="https://openai.com/index/expanding-ai-access-california-government"/>
-    <id>https://openai.com/index/expanding-ai-access-california-government</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"/>
-    <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>Sierra uses Codex to build and scale an internal AI platform that helps employee…</title>
-    <link href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"/>
-    <id>https://openai.com/business/customer-stories/sierra-internal-ai-codex</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/qwen4"/>
-    <id>https://huggingface.co/blog/qwen4</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>Generative AI…</title>
-    <link href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"/>
-    <id>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary>Generative AI</summary>
-  </entry>
-  <entry>
-    <title>Using data routinely gathered during doctor’s visits, MIT researchers looked at …</title>
-    <link href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"/>
-    <id>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</id>
-    <updated>2026-12-08T01:09:18Z</updated>
-    <summary>Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.</summary>
   </entry>
 </feed>
