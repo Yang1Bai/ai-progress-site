@@ -1,0 +1,434 @@
+{
+  "date": "2026年12月7日",
+  "news": [
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "body": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T09:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-07"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "body": "",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-07"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "body": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-05"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "body": "General Science",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T16:05:12+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "body": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "body": "",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "body": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "body": "",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-04"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "body": "Generative AI",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T17:11:00+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "body": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T17:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "body": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T16:35:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "body": "",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "body": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "body": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "body": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-03"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks",
+      "url": "https://arxiv.org/abs/2612.06822",
+      "body": "arXiv:2612.06822v1 Announce Type: new Abstract: Generative models could accelerate the discovery of metal-organic frameworks (MOFs), but generating a MOF atom by atom requires many coupled bonding decisions to agree, and errors compound in unit cells of hundreds of atoms. We introduce LoopMOF, a two-stage all-atom model in which a small causal transformer writes the composition and cell and a looped diffusion model places the atoms. Within each sampling step, a weight-tied network loops four times over the atoms and an explicit bond graph. Each loop revises the bonds proposed by the previous one before the sampler commits them. We use this model to build the LoopMOF database of 300,000 disti",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.06822v1 Announce Type: new Abstract: Generative models could accelerate the discovery of metal-organic frameworks (MOFs), but generating a MOF atom by atom requires many coupled bonding decisions to agree, and errors compound in unit cells of hundreds of atoms. We introduce LoopMOF, a two-stage all-atom model in which a small causal transformer writes the composition and cell and a looped diffusion model places the atoms. Within each sampling step, a weight-tied network loops four times over the atoms and an explicit bond graph. Each loop revises the bonds proposed by the previous one before the sampler commits them. We use this model to build the LoopMOF database of 300,000 disti",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design",
+      "url": "https://arxiv.org/abs/2612.07165",
+      "body": "arXiv:2612.07165v1 Announce Type: new Abstract: Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become available. Here we present SiliCatrix, a closed-loop computational framework integrating conditional crystal generation, machine-learning force-field relaxation, density functional theory (DFT) feedback, and a scientific agent to connect phase discovery in calcium silicates and calcium aluminosilicates with targeted doping design. During iteration, first-principles feedback updates the generative distribution and refines the force field; after exploration,",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.07165v1 Announce Type: new Abstract: Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become available. Here we present SiliCatrix, a closed-loop computational framework integrating conditional crystal generation, machine-learning force-field relaxation, density functional theory (DFT) feedback, and a scientific agent to connect phase discovery in calcium silicates and calcium aluminosilicates with targeted doping design. During iteration, first-principles feedback updates the generative distribution and refines the force field; after exploration,",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+      "url": "https://arxiv.org/abs/2612.07458",
+      "body": "arXiv:2612.07458v1 Announce Type: new Abstract: Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal site",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.07458v1 Announce Type: new Abstract: Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal site",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Helium Trapping in Mg-Silicates at Multi-Megabar Pressures",
+      "url": "https://arxiv.org/abs/2612.07763",
+      "body": "arXiv:2612.07763v1 Announce Type: new Abstract: Mg-silicates are among the most abundant minerals in planetary interiors and may represent potential hosts for helium incorporation. However, how helium interacts with dense silicate frameworks and the mechanisms enabling its incorporation remain largely unknown. Here, combining machine learning-accelerated crystal structure searches with first-principles calculations, we investigate helium-silicate system to explore material physics underlying this problem and finally identify two remarkable stable helium silicates, Mg$_2$SiO$_4$He and Mg$_2$SiO$_4$He$_2$, at 250-930 GPa and 0 K. Quasi-harmonic free-energy calculations further show that the st",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.07763v1 Announce Type: new Abstract: Mg-silicates are among the most abundant minerals in planetary interiors and may represent potential hosts for helium incorporation. However, how helium interacts with dense silicate frameworks and the mechanisms enabling its incorporation remain largely unknown. Here, combining machine learning-accelerated crystal structure searches with first-principles calculations, we investigate helium-silicate system to explore material physics underlying this problem and finally identify two remarkable stable helium silicates, Mg$_2$SiO$_4$He and Mg$_2$SiO$_4$He$_2$, at 250-930 GPa and 0 K. Quasi-harmonic free-energy calculations further show that the st",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+      "url": "https://arxiv.org/abs/2612.07979",
+      "body": "arXiv:2612.07979v1 Announce Type: new Abstract: Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural arc",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.07979v1 Announce Type: new Abstract: Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural arc",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials",
+      "url": "https://arxiv.org/abs/2612.06801",
+      "body": "arXiv:2612.06801v1 Announce Type: cross Abstract: Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size extrapolation, the ability to learn transferable structural principles from small systems and generalize to substantially larger ones, the central challenge for generative modeling of amorphous structures. We propose SEE, a generative model built on a unified locality principle. A hierarchical geometric architecture combines cutoff-based message pas",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.06801v1 Announce Type: cross Abstract: Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size extrapolation, the ability to learn transferable structural principles from small systems and generalize to substantially larger ones, the central challenge for generative modeling of amorphous structures. We propose SEE, a generative model built on a unified locality principle. A hierarchical geometric architecture combines cutoff-based message pas",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+      "url": "https://arxiv.org/abs/2612.07616",
+      "body": "arXiv:2612.07616v1 Announce Type: cross Abstract: HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy ",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.07616v1 Announce Type: cross Abstract: HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Spin Dynamics from Atomistic Quantum Simulations",
+      "url": "https://arxiv.org/abs/2605.04294",
+      "body": "arXiv:2605.04294v2 Announce Type: replace Abstract: Optically active solid-state spin defects are promising candidates for quantum applications, however a unified theoretical framework to predict their spin dynamics at high temperatures is not yet available. Here, using Kubo linear--response theory, we derive expressions of spin-lattice and decoherence times \\(T_1\\) and \\(T_2\\) in terms of correlation functions of spin--lattice couplings. We then evaluate \\(T_1\\) and \\(T_2\\) from molecular dynamics and spin--lattice interaction time--series generated by state--of--the--art machine learning models trained on {\\it ab--initio} data. Finally we measure \\(T_1\\) times for the NV center in diamond ",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-07"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2605.04294v2 Announce Type: replace Abstract: Optically active solid-state spin defects are promising candidates for quantum applications, however a unified theoretical framework to predict their spin dynamics at high temperatures is not yet available. Here, using Kubo linear--response theory, we derive expressions of spin-lattice and decoherence times \\(T_1\\) and \\(T_2\\) in terms of correlation functions of spin--lattice couplings. We then evaluate \\(T_1\\) and \\(T_2\\) from molecular dynamics and spin--lattice interaction time--series generated by state--of--the--art machine learning models trained on {\\it ab--initio} data. Finally we measure \\(T_1\\) times for the NV center in diamond ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks",
+      "body": "arXiv:2612.06822v1 Announce Type: new Abstract: Generative models could accelerate the discovery of metal-organic frameworks (MOFs), but generating a MOF atom by atom requires many coupled bonding decisions to agree, and errors compound in unit cells of hundreds of atoms. We introduce LoopMOF, a two-stage all-atom model in which a small causal transformer writes the composition and cell and a looped diffusion model places the atoms. Within each sampling step, a weight-tied network loops four times over the atoms and an explicit bond graph. Each loop revises the bonds proposed by the previous one before the sampler commits them. We use this model to build the LoopMOF database of 300,000 disti",
+      "url": "https://arxiv.org/abs/2612.06822"
+    },
+    {
+      "title": "SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design",
+      "body": "arXiv:2612.07165v1 Announce Type: new Abstract: Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become available. Here we present SiliCatrix, a closed-loop computational framework integrating conditional crystal generation, machine-learning force-field relaxation, density functional theory (DFT) feedback, and a scientific agent to connect phase discovery in calcium silicates and calcium aluminosilicates with targeted doping design. During iteration, first-principles feedback updates the generative distribution and refines the force field; after exploration,",
+      "url": "https://arxiv.org/abs/2612.07165"
+    },
+    {
+      "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+      "body": "arXiv:2612.07458v1 Announce Type: new Abstract: Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal site",
+      "url": "https://arxiv.org/abs/2612.07458"
+    },
+    {
+      "title": "Helium Trapping in Mg-Silicates at Multi-Megabar Pressures",
+      "body": "arXiv:2612.07763v1 Announce Type: new Abstract: Mg-silicates are among the most abundant minerals in planetary interiors and may represent potential hosts for helium incorporation. However, how helium interacts with dense silicate frameworks and the mechanisms enabling its incorporation remain largely unknown. Here, combining machine learning-accelerated crystal structure searches with first-principles calculations, we investigate helium-silicate system to explore material physics underlying this problem and finally identify two remarkable stable helium silicates, Mg$_2$SiO$_4$He and Mg$_2$SiO$_4$He$_2$, at 250-930 GPa and 0 K. Quasi-harmonic free-energy calculations further show that the st",
+      "url": "https://arxiv.org/abs/2612.07763"
+    },
+    {
+      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+      "body": "arXiv:2612.07979v1 Announce Type: new Abstract: Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural arc",
+      "url": "https://arxiv.org/abs/2612.07979"
+    },
+    {
+      "title": "SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials",
+      "body": "arXiv:2612.06801v1 Announce Type: cross Abstract: Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size extrapolation, the ability to learn transferable structural principles from small systems and generalize to substantially larger ones, the central challenge for generative modeling of amorphous structures. We propose SEE, a generative model built on a unified locality principle. A hierarchical geometric architecture combines cutoff-based message pas",
+      "url": "https://arxiv.org/abs/2612.06801"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-08T01:09:16.845688+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 14
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 73
+    }
+  ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 8,
+    "leader_count": 0,
+    "science_count": 6
+  }
+}
