@@ -1,6 +1,162 @@
 {
-  "date": "2026年12月8日",
+  "date": "2026年12月9日",
   "news": [
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "body": "",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "body": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+      "body": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T17:15:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "body": "",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "body": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "body": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T14:20:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "body": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T11:25:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "body": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "body": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T06:30:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "A better way to identify unknown molecules",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "body": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T05:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "body": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T00:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "body": "",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-09"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
       "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
@@ -39,306 +195,78 @@
         "2026-12-08"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-      "body": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T16:50:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-08"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "body": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-08"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "body": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-08"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "body": "",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-08"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "What does it mean to be a scientist in a world with AI?",
-      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "body": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-      "date": "2026-12-07",
-      "published_at": "2026-12-07T09:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-07"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "body": "",
-      "date": "2026-12-07",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-07"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "body": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "date": "2026-12-05",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-05"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "body": "General Science",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T16:05:12+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-04"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "body": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-04"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "body": "",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T15:30:06+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-04"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "body": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-04"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "body": "",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-04"
-      ],
-      "importance": "normal"
     }
   ],
   "papers": [
     {
-      "title": "From 36,383 Structures to a Short List: How We Predict the Spin-Orbit Spillage with OGCNN",
-      "url": "https://arxiv.org/abs/2612.08242",
-      "body": "arXiv:2612.08242v1 Announce Type: new Abstract: Computing the spin-orbit spillage of one material with DFT takes two self-consistent calculations and a post-processing step; on a laptop this was about 20 minutes for BaMg2Bi2. That is fine for one material and impossible for tens of thousands. This note explains how we trained the Orbital Graph Convolutional Neural Network (OGCNN) to predict the spillage directly from a crystal structure, and then used it on a list of 36,383 Materials Project structures. The training data are the 11,376 materials in JARVIS-DFT that have a published spillage. On 1,139 materials the model never saw, the regression error (MAE) is 0.41 and the classifier's ROC AU",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
+      "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
+      "url": "https://arxiv.org/abs/2612.11853",
+      "body": "arXiv:2612.11853v1 Announce Type: new Abstract: Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trai",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.08242v1 Announce Type: new Abstract: Computing the spin-orbit spillage of one material with DFT takes two self-consistent calculations and a post-processing step; on a laptop this was about 20 minutes for BaMg2Bi2. That is fine for one material and impossible for tens of thousands. This note explains how we trained the Orbital Graph Convolutional Neural Network (OGCNN) to predict the spillage directly from a crystal structure, and then used it on a list of 36,383 Materials Project structures. The training data are the 11,376 materials in JARVIS-DFT that have a published spillage. On 1,139 materials the model never saw, the regression error (MAE) is 0.41 and the classifier's ROC AU",
+      "summary": "arXiv:2612.11853v1 Announce Type: new Abstract: Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trai",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
-      "url": "https://arxiv.org/abs/2612.09268",
-      "body": "arXiv:2612.09268v1 Announce Type: new Abstract: Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, captu",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
+      "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
+      "url": "https://arxiv.org/abs/2612.12548",
+      "body": "arXiv:2612.12548v1 Announce Type: new Abstract: The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates impr",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.09268v1 Announce Type: new Abstract: Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, captu",
+      "summary": "arXiv:2612.12548v1 Announce Type: new Abstract: The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates impr",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits",
-      "url": "https://arxiv.org/abs/2612.10416",
-      "body": "arXiv:2612.10416v1 Announce Type: new Abstract: Two-level system (TLS) defects in superconducting qubits contribute to dielectric loss and charge noise, limiting qubit coherence times. Josephson junction tunnel barriers are considered major host regions for these defects, yet identifying their atomistic structures remains challenging due to the rare-event nature of structural transitions. To overcome this bottleneck, we present a machine-learning-assisted simulated annealing approach that integrates on-the-fly machine learning force field molecular dynamics (MLFF-MD) with quantum mechanical calculations. Through nanosecond-scale simulated annealing of amorphous alumina generated from scratch",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
+      "title": "Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence",
+      "url": "https://arxiv.org/abs/2612.12608",
+      "body": "arXiv:2612.12608v1 Announce Type: new Abstract: Accurate prediction of reactor pressure vessel (RPV) steel embrittlement at high fluence is critical for informing life extension of existing reactors and design of RPVs for new reactors. Prediction of embrittlement under high-fluence conditions relevant to reactor life extension remains challenging because of the limited availability of service-relevant low-flux, high-fluence data. In this work, we compare four approaches for predicting RPV embrittlement at high fluence: a baseline, naive alloy-specific linear extrapolation model, the Odette-Wells-Almirall-Yamamoto (OWAY) model, a machine learning (ML) model based on an ensemble of neural netw",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.10416v1 Announce Type: new Abstract: Two-level system (TLS) defects in superconducting qubits contribute to dielectric loss and charge noise, limiting qubit coherence times. Josephson junction tunnel barriers are considered major host regions for these defects, yet identifying their atomistic structures remains challenging due to the rare-event nature of structural transitions. To overcome this bottleneck, we present a machine-learning-assisted simulated annealing approach that integrates on-the-fly machine learning force field molecular dynamics (MLFF-MD) with quantum mechanical calculations. Through nanosecond-scale simulated annealing of amorphous alumina generated from scratch",
+      "summary": "arXiv:2612.12608v1 Announce Type: new Abstract: Accurate prediction of reactor pressure vessel (RPV) steel embrittlement at high fluence is critical for informing life extension of existing reactors and design of RPVs for new reactors. Prediction of embrittlement under high-fluence conditions relevant to reactor life extension remains challenging because of the limited availability of service-relevant low-flux, high-fluence data. In this work, we compare four approaches for predicting RPV embrittlement at high fluence: a baseline, naive alloy-specific linear extrapolation model, the Odette-Wells-Almirall-Yamamoto (OWAY) model, a machine learning (ML) model based on an ensemble of neural netw",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction",
-      "url": "https://arxiv.org/abs/2612.11173",
-      "body": "arXiv:2612.11173v1 Announce Type: new Abstract: Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
+      "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
+      "url": "https://arxiv.org/abs/2612.12825",
+      "body": "arXiv:2612.12825v1 Announce Type: new Abstract: Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predicti",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.11173v1 Announce Type: new Abstract: Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Navigating the Kohn-Sham Energy Landscape with Neural Fock Flow",
-      "url": "https://arxiv.org/abs/2612.11410",
-      "body": "arXiv:2612.11410v1 Announce Type: new Abstract: Determining the ground-state (GS) electronic structure of solids can be regarded as a constrained variational problem, yet prevailing deep-learning methods for density functional theory remain confined to static inference from crystal structures. Here, we introduce NeurFock to shift toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers electronic states to SC solutions while resolving distinct local minima. Guided solely by this potential, converged flows faithfully reconstruct electronic proper",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-08"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.11410v1 Announce Type: new Abstract: Determining the ground-state (GS) electronic structure of solids can be regarded as a constrained variational problem, yet prevailing deep-learning methods for density functional theory remain confined to static inference from crystal structures. Here, we introduce NeurFock to shift toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers electronic states to SC solutions while resolving distinct local minima. Guided solely by this potential, converged flows faithfully reconstruct electronic proper",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
-      "url": "https://arxiv.org/abs/2612.09074",
-      "body": "arXiv:2612.09074v1 Announce Type: cross Abstract: Classical generative metrics (Frechet Inception Distance, kernel MMD, and related feature-space distances) score how well a model matches a target distribution. Discovery needs something else: valid samples that go beyond the training support. We call this tension the generative discovery dilemma: matching and discovery agree on what stability means, but disagree on the pass fraction they reward and on the desired shape of the distribution of crystals that pass those checks, so evaluation must declare the aim. Crystal stability itself has several forms (hull, phonons, finite temperature), yet common yields reduce it to one energy-above-hull b",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-08"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.09074v1 Announce Type: cross Abstract: Classical generative metrics (Frechet Inception Distance, kernel MMD, and related feature-space distances) score how well a model matches a target distribution. Discovery needs something else: valid samples that go beyond the training support. We call this tension the generative discovery dilemma: matching and discovery agree on what stability means, but disagree on the pass fraction they reward and on the desired shape of the distribution of crystals that pass those checks, so evaluation must declare the aim. Crystal stability itself has several forms (hull, phonons, finite temperature), yet common yields reduce it to one energy-above-hull b",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories",
-      "url": "https://arxiv.org/abs/2612.09154",
-      "body": "arXiv:2612.09154v1 Announce Type: cross Abstract: Machine learning can identify new materials, predict their properties, and propose synthesis and processing routes. Scientific discovery also requires accessing useful outcomes beyond initial observations. We introduce a likelihood-operations-reward (LOR) framework that distinguishes learned candidate distributions, operations that make new structures and processes accessible, and functional targets that guide or evaluate exploration. We investigate these relationships using FerroSim, a model of electric-field processing in a disordered ferroic lattice, with six representations of processing histories: Legendre, Fourier, and B-spline expansio",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-08"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.09154v1 Announce Type: cross Abstract: Machine learning can identify new materials, predict their properties, and propose synthesis and processing routes. Scientific discovery also requires accessing useful outcomes beyond initial observations. We introduce a likelihood-operations-reward (LOR) framework that distinguishes learned candidate distributions, operations that make new structures and processes accessible, and functional targets that guide or evaluate exploration. We investigate these relationships using FerroSim, a model of electric-field processing in a disordered ferroic lattice, with six representations of processing histories: Legendre, Fourier, and B-spline expansio",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Mining Artifacts in Mycelium SEM Micrographs",
-      "url": "https://arxiv.org/abs/2103.07573",
-      "body": "arXiv:2103.07573v3 Announce Type: replace-cross Abstract: Mycelium is a promising biomaterial based on fungal mycelium, a highly porous, nanofibrous structure. Scanning electron micrographs are used to characterize its network, but the currently available tools for nanofibrous microstructures do not contemplate the particularities of biomaterials. The adoption of a software for artificial nanofibrous in mycelium characterization adds the uncertainty of imaging artifact formation to the analysis. The reported work combines supervised and unsupervised machine learning methods to automate the identification of artifacts in the mapped pores of mycelium microstructure. Keywords: Machine learning;",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-08"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2103.07573v3 Announce Type: replace-cross Abstract: Mycelium is a promising biomaterial based on fungal mycelium, a highly porous, nanofibrous structure. Scanning electron micrographs are used to characterize its network, but the currently available tools for nanofibrous microstructures do not contemplate the particularities of biomaterials. The adoption of a software for artificial nanofibrous in mycelium characterization adds the uncertainty of imaging artifact formation to the analysis. The reported work combines supervised and unsupervised machine learning methods to automate the identification of artifacts in the mapped pores of mycelium microstructure. Keywords: Machine learning;",
+      "summary": "arXiv:2612.12825v1 Announce Type: new Abstract: Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predicti",
       "authors": "作者见原文",
       "is_week_pick": false
     }
@@ -349,56 +277,46 @@
   "conferences": [],
   "science": [
     {
-      "title": "From 36,383 Structures to a Short List: How We Predict the Spin-Orbit Spillage with OGCNN",
-      "body": "arXiv:2612.08242v1 Announce Type: new Abstract: Computing the spin-orbit spillage of one material with DFT takes two self-consistent calculations and a post-processing step; on a laptop this was about 20 minutes for BaMg2Bi2. That is fine for one material and impossible for tens of thousands. This note explains how we trained the Orbital Graph Convolutional Neural Network (OGCNN) to predict the spillage directly from a crystal structure, and then used it on a list of 36,383 Materials Project structures. The training data are the 11,376 materials in JARVIS-DFT that have a published spillage. On 1,139 materials the model never saw, the regression error (MAE) is 0.41 and the classifier's ROC AU",
-      "url": "https://arxiv.org/abs/2612.08242"
+      "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
+      "body": "arXiv:2612.11853v1 Announce Type: new Abstract: Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trai",
+      "url": "https://arxiv.org/abs/2612.11853"
     },
     {
-      "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
-      "body": "arXiv:2612.09268v1 Announce Type: new Abstract: Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, captu",
-      "url": "https://arxiv.org/abs/2612.09268"
+      "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
+      "body": "arXiv:2612.12548v1 Announce Type: new Abstract: The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates impr",
+      "url": "https://arxiv.org/abs/2612.12548"
     },
     {
-      "title": "Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits",
-      "body": "arXiv:2612.10416v1 Announce Type: new Abstract: Two-level system (TLS) defects in superconducting qubits contribute to dielectric loss and charge noise, limiting qubit coherence times. Josephson junction tunnel barriers are considered major host regions for these defects, yet identifying their atomistic structures remains challenging due to the rare-event nature of structural transitions. To overcome this bottleneck, we present a machine-learning-assisted simulated annealing approach that integrates on-the-fly machine learning force field molecular dynamics (MLFF-MD) with quantum mechanical calculations. Through nanosecond-scale simulated annealing of amorphous alumina generated from scratch",
-      "url": "https://arxiv.org/abs/2612.10416"
+      "title": "Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence",
+      "body": "arXiv:2612.12608v1 Announce Type: new Abstract: Accurate prediction of reactor pressure vessel (RPV) steel embrittlement at high fluence is critical for informing life extension of existing reactors and design of RPVs for new reactors. Prediction of embrittlement under high-fluence conditions relevant to reactor life extension remains challenging because of the limited availability of service-relevant low-flux, high-fluence data. In this work, we compare four approaches for predicting RPV embrittlement at high fluence: a baseline, naive alloy-specific linear extrapolation model, the Odette-Wells-Almirall-Yamamoto (OWAY) model, a machine learning (ML) model based on an ensemble of neural netw",
+      "url": "https://arxiv.org/abs/2612.12608"
     },
     {
-      "title": "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction",
-      "body": "arXiv:2612.11173v1 Announce Type: new Abstract: Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs",
-      "url": "https://arxiv.org/abs/2612.11173"
-    },
-    {
-      "title": "Navigating the Kohn-Sham Energy Landscape with Neural Fock Flow",
-      "body": "arXiv:2612.11410v1 Announce Type: new Abstract: Determining the ground-state (GS) electronic structure of solids can be regarded as a constrained variational problem, yet prevailing deep-learning methods for density functional theory remain confined to static inference from crystal structures. Here, we introduce NeurFock to shift toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers electronic states to SC solutions while resolving distinct local minima. Guided solely by this potential, converged flows faithfully reconstruct electronic proper",
-      "url": "https://arxiv.org/abs/2612.11410"
-    },
-    {
-      "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
-      "body": "arXiv:2612.09074v1 Announce Type: cross Abstract: Classical generative metrics (Frechet Inception Distance, kernel MMD, and related feature-space distances) score how well a model matches a target distribution. Discovery needs something else: valid samples that go beyond the training support. We call this tension the generative discovery dilemma: matching and discovery agree on what stability means, but disagree on the pass fraction they reward and on the desired shape of the distribution of crystals that pass those checks, so evaluation must declare the aim. Crystal stability itself has several forms (hull, phonons, finite temperature), yet common yields reduce it to one energy-above-hull b",
-      "url": "https://arxiv.org/abs/2612.09074"
+      "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
+      "body": "arXiv:2612.12825v1 Announce Type: new Abstract: Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predicti",
+      "url": "https://arxiv.org/abs/2612.12825"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-08T22:59:25.724055+00:00",
+  "fetched_at": "2026-12-10T02:15:30.692857+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 16
+      "items": 12
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 8
+      "items": 9
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 4
+      "items": 10
     },
     {
       "source": "Google Research",
@@ -422,13 +340,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 109
+      "items": 78
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 8,
+    "paper_count": 4,
     "leader_count": 0,
-    "science_count": 6
+    "science_count": 4
   }
 }
