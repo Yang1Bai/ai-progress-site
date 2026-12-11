@@ -125,6 +125,51 @@
     ],
     "faculty": [
       {
+        "title": "Substantiation-Track Assistant / Associate / Full Professor - Chemical and Biological Engineering (196222)",
+        "org": "Hong Kong University of Science and Technology, Department of Chemical and Biological Engineering",
+        "location": "Hong Kong SAR, China",
+        "url": "https://apply.interfolio.com/198245",
+        "official_posting": "https://hkustcareers.hkust.edu.hk/join-us/current-opening/academic-careers",
+        "deadline": "No deadline specified in the December 10 posting",
+        "deadline_time_note": "HKUST job 196222. Submit through Interfolio 198245. This posting gives no priority date; the older AcademicJobsOnline posting has separate instructions. The number of distinct vacancies across the two notices is not specified.",
+        "rank": "Assistant, Associate or Full Professor, substantiation track",
+        "tags": [
+          "green catalysis",
+          "functional materials",
+          "energy conversion and storage",
+          "AI for chemical engineering"
+        ],
+        "fit": "The call welcomes functional materials, green catalysis, energy conversion and AI for chemical engineering. These priorities support an independent laboratory combining automated catalyst synthesis with electrochemical testing.",
+        "qs_world_rank": 33,
+        "ranking_source": "https://hkust.edu.hk/about/ranking",
+        "qs_ranking_year": 2027,
+        "source": "curated",
+        "verified_date": "2026-12-11",
+        "last_audited_date": "2026-12-11"
+      },
+      {
+        "title": "Tenure-Track Faculty Positions in Materials Science and Engineering",
+        "org": "National Taiwan University, Department of Materials Science and Engineering",
+        "location": "Taipei, Taiwan",
+        "url": "https://mse.ntu.edu.tw/web/news/news_in.jsp?np_id=NP1796094743480",
+        "deadline": "2027-02-15",
+        "deadline_time_note": "Hard deadline for submission by email to msentu@ntu.edu.tw; the department does not specify a clock time or time zone.",
+        "rank": "Assistant, Associate or Full Professor (2–4 tenure-track appointments)",
+        "tags": [
+          "energy materials",
+          "emerging materials",
+          "catalytic materials",
+          "AI in materials education"
+        ],
+        "fit": "Energy materials are an explicit research area; catalysis and AI in materials are among the teaching priorities. Automated synthesis and electrochemical screening of energy materials fit the call without assuming a dedicated AI research position.",
+        "qs_world_rank": 54,
+        "ranking_source": "https://www.topuniversities.com/universities/national-taiwan-university-ntu",
+        "qs_ranking_year": 2027,
+        "source": "curated",
+        "verified_date": "2026-12-11",
+        "last_audited_date": "2026-12-11"
+      },
+      {
         "title": "Tenure-Track Assistant / Associate Professor - Energy Materials, Materials Genome Engineering and AI for New Materials",
         "org": "Peking University Shenzhen Graduate School, School of Advanced Materials",
         "location": "Shenzhen, China",
@@ -262,7 +307,7 @@
         "location": "New York, New York, USA",
         "url": "https://apply.interfolio.com/197615",
         "official_posting": "https://www.engineering.columbia.edu/faculty-resources/engineering-faculty-positions",
-        "deadline": "Full consideration 2026-12-16; open until filled",
+        "deadline": "Full consideration 2027-01-01; open until filled",
         "rank": "Associate Professor without or with tenure, or Full Professor; no Assistant Professor rank",
         "tags": [
           "AI for materials",
@@ -274,8 +319,8 @@
         "qs_world_rank": 43,
         "ranking_source": "https://www.topuniversities.com/universities/columbia-university",
         "source": "curated",
-        "verified_date": "2026-11-27",
-        "last_audited_date": "2026-11-27",
+        "verified_date": "2026-12-11",
+        "last_audited_date": "2026-12-11",
         "qs_ranking_year": 2027
       },
       {
@@ -618,7 +663,7 @@
         "org": "Brown University, School of Engineering",
         "location": "Providence, Rhode Island, USA",
         "url": "https://apply.interfolio.com/190435",
-        "deadline": "Review begins 2026-10-15; open until filled",
+        "deadline": "Review begins 2026-10-15; priority for applications before 2026-12-08; open until filled",
         "tags": [
           "autonomous materials discovery",
           "automated characterization",
@@ -628,18 +673,18 @@
         "fit": "The materials search explicitly welcomes ML, autonomous workflows and automated characterization, while the chemical/environmental search highlights electrochemical separations and critical-mineral recovery. These align with Yang's autonomous inorganic materials program and proposed electrochemical recovery research.",
         "rank": "Assistant or Associate Professor (pre-tenure; tenure track)",
         "review_begins_date": "2026-10-15",
-        "deadline_time_note": "Review date only; time and timezone not specified.",
+        "deadline_time_note": "Review and priority dates only; clock time and time zone not specified.",
         "qs_world_rank": 66,
         "qs_ranking_year": 2027,
         "ranking_source": "https://www.topuniversities.com/universities/brown-university",
         "official_posting": "https://engineering.brown.edu/resources/employment",
         "announcement_source": "https://www.linkedin.com/pulse/multiple-tenure-track-faculty-positions-brown-chemical-nitin-padture-mbxve",
-        "date_source_note": "Official school page lists the position; date and full description cross-checked against Brown professor Nitin Padture's public announcement because Interfolio text was not readable.",
+        "date_source_note": "The official Interfolio posting confirms both review dates.",
         "source": "curated",
-        "verified_date": "2026-10-23",
-        "last_audited_date": "2026-10-30",
-        "audit_note": "Rechecked on 2026-10-30. Full current employer posting/date verification was limited by dynamic content or access errors; previous dates are retained as unverified, not treated as a newly confirmed deadline. Retained because closure was not confirmed.",
-        "audit_status": "verification_limited_retained"
+        "verified_date": "2026-12-11",
+        "last_audited_date": "2026-12-11",
+        "audit_note": "Applications remain open on the Interfolio posting.",
+        "audit_status": "verified_open"
       },
       {
         "title": "Tenure-Track Assistant Professor - Chemical Engineering",
