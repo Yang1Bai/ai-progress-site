@@ -1,6 +1,149 @@
 {
-  "date": "2026年12月9日",
+  "date": "2026年12月11日",
   "news": [
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "body": "",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "body": "",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T15:05:52+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "body": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "body": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "body": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "body": "",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "body": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "body": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "body": "",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "body": "",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "body": "",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-10"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -52,253 +195,16 @@
         "2026-12-09"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "body": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T16:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "body": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T14:20:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "body": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T11:25:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "body": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T09:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "body": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T06:30:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "A better way to identify unknown molecules",
-      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-      "body": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T05:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "body": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T00:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "body": "",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-      "body": "Climate & Sustainability",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T22:34:04+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-08"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "body": "",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T20:06:21+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-08"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "body": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-08"
-      ],
-      "importance": "normal"
     }
   ],
-  "papers": [
-    {
-      "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
-      "url": "https://arxiv.org/abs/2612.11853",
-      "body": "arXiv:2612.11853v1 Announce Type: new Abstract: Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trai",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-09"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.11853v1 Announce Type: new Abstract: Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trai",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
-      "url": "https://arxiv.org/abs/2612.12548",
-      "body": "arXiv:2612.12548v1 Announce Type: new Abstract: The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates impr",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-09"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.12548v1 Announce Type: new Abstract: The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates impr",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence",
-      "url": "https://arxiv.org/abs/2612.12608",
-      "body": "arXiv:2612.12608v1 Announce Type: new Abstract: Accurate prediction of reactor pressure vessel (RPV) steel embrittlement at high fluence is critical for informing life extension of existing reactors and design of RPVs for new reactors. Prediction of embrittlement under high-fluence conditions relevant to reactor life extension remains challenging because of the limited availability of service-relevant low-flux, high-fluence data. In this work, we compare four approaches for predicting RPV embrittlement at high fluence: a baseline, naive alloy-specific linear extrapolation model, the Odette-Wells-Almirall-Yamamoto (OWAY) model, a machine learning (ML) model based on an ensemble of neural netw",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-09"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.12608v1 Announce Type: new Abstract: Accurate prediction of reactor pressure vessel (RPV) steel embrittlement at high fluence is critical for informing life extension of existing reactors and design of RPVs for new reactors. Prediction of embrittlement under high-fluence conditions relevant to reactor life extension remains challenging because of the limited availability of service-relevant low-flux, high-fluence data. In this work, we compare four approaches for predicting RPV embrittlement at high fluence: a baseline, naive alloy-specific linear extrapolation model, the Odette-Wells-Almirall-Yamamoto (OWAY) model, a machine learning (ML) model based on an ensemble of neural netw",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
-      "url": "https://arxiv.org/abs/2612.12825",
-      "body": "arXiv:2612.12825v1 Announce Type: new Abstract: Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predicti",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-09"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.12825v1 Announce Type: new Abstract: Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predicti",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    }
-  ],
+  "papers": [],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [
-    {
-      "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
-      "body": "arXiv:2612.11853v1 Announce Type: new Abstract: Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trai",
-      "url": "https://arxiv.org/abs/2612.11853"
-    },
-    {
-      "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
-      "body": "arXiv:2612.12548v1 Announce Type: new Abstract: The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates impr",
-      "url": "https://arxiv.org/abs/2612.12548"
-    },
-    {
-      "title": "Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence",
-      "body": "arXiv:2612.12608v1 Announce Type: new Abstract: Accurate prediction of reactor pressure vessel (RPV) steel embrittlement at high fluence is critical for informing life extension of existing reactors and design of RPVs for new reactors. Prediction of embrittlement under high-fluence conditions relevant to reactor life extension remains challenging because of the limited availability of service-relevant low-flux, high-fluence data. In this work, we compare four approaches for predicting RPV embrittlement at high fluence: a baseline, naive alloy-specific linear extrapolation model, the Odette-Wells-Almirall-Yamamoto (OWAY) model, a machine learning (ML) model based on an ensemble of neural netw",
-      "url": "https://arxiv.org/abs/2612.12608"
-    },
-    {
-      "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
-      "body": "arXiv:2612.12825v1 Announce Type: new Abstract: Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV {\\AA}^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predicti",
-      "url": "https://arxiv.org/abs/2612.12825"
-    }
-  ],
+  "science": [],
   "content_mode": "public",
-  "fetched_at": "2026-12-10T02:15:30.692857+00:00",
+  "fetched_at": "2026-12-11T05:10:47.062217+00:00",
   "sources": [
     {
       "source": "OpenAI",
@@ -310,19 +216,19 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 9
+      "items": 12
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 10
+      "items": 9
     },
     {
       "source": "Google Research",
       "url": "https://research.google/blog/rss/",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "Nature Materials",
@@ -340,13 +246,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 78
+      "items": 0
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 4,
+    "paper_count": 0,
     "leader_count": 0,
-    "science_count": 4
+    "science_count": 0
   }
 }

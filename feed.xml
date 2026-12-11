@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-10T02:15:32Z</updated>
+  <updated>2026-12-11T05:10:48Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月9日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-09.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-09.html</id>
-    <updated>2026-12-10T02:15:32Z</updated>
+    <title>每日汇总 2026年12月11日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-11.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-11.html</id>
+    <updated>2026-12-11T05:10:48Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
   </entry>
   <entry>
     <title>…</title>
-    <link href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"/>
-    <id>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</id>
-    <updated>2026-12-10T02:15:32Z</updated>
+    <link href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"/>
+    <id>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</id>
+    <updated>2026-12-11T05:10:48Z</updated>
     <summary></summary>
-  </entry>
-  <entry>
-    <title>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat …</title>
-    <link href="https://openai.com/index/violence-interventions-in-chatgpt"/>
-    <id>https://openai.com/index/violence-interventions-in-chatgpt</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</summary>
-  </entry>
-  <entry>
-    <title>At an event marking 10 years of the Social and Engineering Systems PhD program, …</title>
-    <link href="https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209"/>
-    <id>https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.</summary>
   </entry>
   <entry>
     <title>…</title>
-    <link href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"/>
-    <id>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</id>
-    <updated>2026-12-10T02:15:32Z</updated>
+    <link href="https://huggingface.co/blog/allenai/google-cloud-neurips"/>
+    <id>https://huggingface.co/blog/allenai/google-cloud-neurips</id>
+    <updated>2026-12-11T05:10:48Z</updated>
     <summary></summary>
   </entry>
   <entry>
-    <title>Mazda and OpenAI explore AI agents for automotive design, using simulations to t…</title>
-    <link href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
-    <id>https://openai.com/index/mazda-openai-automotive-design-astra</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</summary>
+    <title>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund…</title>
+    <link href="https://openai.com/index/investing-in-san-francisco-housing"/>
+    <id>https://openai.com/index/investing-in-san-francisco-housing</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</summary>
   </entry>
   <entry>
-    <title>Engineers used satellite observations to show a significant spike in nitrogen ox…</title>
-    <link href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"/>
-    <id>https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.</summary>
+    <title>On Human Rights Day, OpenAI shares resources for human rights defenders who use …</title>
+    <link href="https://openai.com/index/honoring-human-rights-defenders"/>
+    <id>https://openai.com/index/honoring-human-rights-defenders</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</summary>
   </entry>
   <entry>
-    <title>An AI model from MIT CSAIL detects signs of antidepressant use from breathing du…</title>
-    <link href="https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"/>
-    <id>https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.</summary>
+    <title>Learn what personal information OpenAI’s computer programs may use to manage acc…</title>
+    <link href="https://openai.com/policies/au-privacy-information"/>
+    <id>https://openai.com/policies/au-privacy-information</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</summary>
   </entry>
   <entry>
-    <title>New research estimates the energy, water and emissions used to answer ChatGPT an…</title>
-    <link href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"/>
-    <id>https://openai.com/index/how-much-water-and-electricity-does-ai-use</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</summary>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/qvac/transcribepsy2"/>
+    <id>https://huggingface.co/blog/qvac/transcribepsy2</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary></summary>
   </entry>
   <entry>
-    <title>The quantum computing system will enable researchers to work with on-premises ha…</title>
-    <link href="https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"/>
-    <id>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.</summary>
+    <title>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM ta…</title>
+    <link href="https://openai.com/index/reconstructing-molecular-structures-with-ai"/>
+    <id>https://openai.com/index/reconstructing-molecular-structures-with-ai</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</summary>
   </entry>
   <entry>
-    <title>The “ICEBERG” deep-learning model could accelerate drug discovery, improve disea…</title>
-    <link href="https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"/>
-    <id>https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</id>
-    <updated>2026-12-10T02:15:32Z</updated>
-    <summary>The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.</summary>
+    <title>A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like …</title>
+    <link href="https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"/>
+    <id>https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary>A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/phonon-15-languages"/>
+    <id>https://huggingface.co/blog/phonon-15-languages</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/color-speech"/>
+    <id>https://huggingface.co/blog/color-speech</id>
+    <updated>2026-12-11T05:10:48Z</updated>
+    <summary></summary>
   </entry>
 </feed>
