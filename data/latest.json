@@ -2,6 +2,71 @@
   "date": "2026年12月11日",
   "news": [
     {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "body": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-11"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "body": "Health & Bioscience",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T17:00:02+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-11"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "body": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-11"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "body": "",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-11"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "body": "",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-11"
+      ],
+      "importance": "normal"
+    },
+    {
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "body": "",
@@ -130,93 +195,168 @@
         "2026-12-10"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "body": "",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-10"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "body": "",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T19:14:53+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "body": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T18:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-      "body": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T17:15:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-09"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "body": "",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T17:04:49+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-09"
-      ],
-      "importance": "normal"
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "title": "Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices",
+      "url": "https://arxiv.org/abs/2612.16514",
+      "body": "arXiv:2612.16514v1 Announce Type: new Abstract: Neuromorphic devices with the ability to mimic synaptic plasticity and associative learning of the human brain offer promising opportunities for design and fabrication of artificial intelligence-based hardware system. In this work, Ag/VO$_2$/Si devices are investigated for resistive switching and neuromorphic applications where VO$_2$ thin-films were grown using sol-gel route. The device exhibits bipolar analog resistive switching under consecutive voltage sweeps with SET and RESET transitions occurring under negative and positive bias, respectively. The switching characteristics remain reproducible over 200 cycles while retention measurements ",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-11"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.16514v1 Announce Type: new Abstract: Neuromorphic devices with the ability to mimic synaptic plasticity and associative learning of the human brain offer promising opportunities for design and fabrication of artificial intelligence-based hardware system. In this work, Ag/VO$_2$/Si devices are investigated for resistive switching and neuromorphic applications where VO$_2$ thin-films were grown using sol-gel route. The device exhibits bipolar analog resistive switching under consecutive voltage sweeps with SET and RESET transitions occurring under negative and positive bias, respectively. The switching characteristics remain reproducible over 200 cycles while retention measurements ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "url": "https://arxiv.org/abs/2612.17224",
+      "body": "arXiv:2612.17224v1 Announce Type: new Abstract: Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to ",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-11"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.17224v1 Announce Type: new Abstract: Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+      "url": "https://arxiv.org/abs/2612.15802",
+      "body": "arXiv:2612.15802v1 Announce Type: cross Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with predictors and optimizers confined to predefined data and search spaces and their combined reliability under-examined. We therefore present ReForge, a framework that couples these capabilities to r",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-11"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.15802v1 Announce Type: cross Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with predictors and optimizers confined to predefined data and search spaces and their combined reliability under-examined. We therefore present ReForge, a framework that couples these capabilities to r",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+      "url": "https://arxiv.org/abs/2612.17102",
+      "body": "arXiv:2612.17102v1 Announce Type: cross Abstract: Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths {\\lambda}_L e [248, 1030] nm and interpulse delays {\\Delta}{\\tau} e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion rel",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-11"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.17102v1 Announce Type: cross Abstract: Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths {\\lambda}_L e [248, 1030] nm and interpulse delays {\\Delta}{\\tau} e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion rel",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy",
+      "url": "https://arxiv.org/abs/2609.17063",
+      "body": "arXiv:2609.17063v2 Announce Type: replace Abstract: Muon-spin rotation and relaxation (muSR) is a sensitive local probe for investigating magnetic order, spin dynamics, superconductivity, and emergent electronic phases. Quantitative muSR analysis requires accurate knowledge of the implanted positive muon (mu+) stopping site, conventionally determined using computationally demanding density functional theory (DFT+mu) calculations. Here, we introduce MEOWN (Muon Engine for Optimized Weighted Networks), a Python-based, physics-informed framework for efficient muon-site prediction. MEOWN combines a Polarizable Unperturbed Electrostatic Potential (P-UEP) model, crystallographic space-group and Wy",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-11"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2609.17063v2 Announce Type: replace Abstract: Muon-spin rotation and relaxation (muSR) is a sensitive local probe for investigating magnetic order, spin dynamics, superconductivity, and emergent electronic phases. Quantitative muSR analysis requires accurate knowledge of the implanted positive muon (mu+) stopping site, conventionally determined using computationally demanding density functional theory (DFT+mu) calculations. Here, we introduce MEOWN (Muon Engine for Optimized Weighted Networks), a Python-based, physics-informed framework for efficient muon-site prediction. MEOWN combines a Polarizable Unperturbed Electrostatic Potential (P-UEP) model, crystallographic space-group and Wy",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Generative crystallographic phasing through invariant relationships",
+      "url": "https://arxiv.org/abs/2609.28987",
+      "body": "arXiv:2609.28987v2 Announce Type: replace Abstract: Crystal structure determines material properties, yet diffraction records intensities and leaves the phases needed for reconstruction undetermined. Classical direct methods exploit redundancy in diffraction data. Reflections from the same atoms obey statistical phase relationships that reinforce one another. Limited resolution, missing reflections, restricted angular coverage and powder peak overlap erode this redundancy. Phasing can then require additional measurements or a related structure. PhiGen learns the statistics of origin-independent phase triplets across crystals while enforcing exact space-group relations. Tests spanned 210 spac",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-11"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2609.28987v2 Announce Type: replace Abstract: Crystal structure determines material properties, yet diffraction records intensities and leaves the phases needed for reconstruction undetermined. Classical direct methods exploit redundancy in diffraction data. Reflections from the same atoms obey statistical phase relationships that reinforce one another. Limited resolution, missing reflections, restricted angular coverage and powder peak overlap erode this redundancy. Phasing can then require additional measurements or a related structure. PhiGen learns the statistics of origin-independent phase triplets across crystals while enforcing exact space-group relations. Tests spanned 210 spac",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [],
+  "science": [
+    {
+      "title": "Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices",
+      "body": "arXiv:2612.16514v1 Announce Type: new Abstract: Neuromorphic devices with the ability to mimic synaptic plasticity and associative learning of the human brain offer promising opportunities for design and fabrication of artificial intelligence-based hardware system. In this work, Ag/VO$_2$/Si devices are investigated for resistive switching and neuromorphic applications where VO$_2$ thin-films were grown using sol-gel route. The device exhibits bipolar analog resistive switching under consecutive voltage sweeps with SET and RESET transitions occurring under negative and positive bias, respectively. The switching characteristics remain reproducible over 200 cycles while retention measurements ",
+      "url": "https://arxiv.org/abs/2612.16514"
+    },
+    {
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "body": "arXiv:2612.17224v1 Announce Type: new Abstract: Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to ",
+      "url": "https://arxiv.org/abs/2612.17224"
+    },
+    {
+      "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+      "body": "arXiv:2612.15802v1 Announce Type: cross Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with predictors and optimizers confined to predefined data and search spaces and their combined reliability under-examined. We therefore present ReForge, a framework that couples these capabilities to r",
+      "url": "https://arxiv.org/abs/2612.15802"
+    },
+    {
+      "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+      "body": "arXiv:2612.17102v1 Announce Type: cross Abstract: Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths {\\lambda}_L e [248, 1030] nm and interpulse delays {\\Delta}{\\tau} e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion rel",
+      "url": "https://arxiv.org/abs/2612.17102"
+    },
+    {
+      "title": "Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy",
+      "body": "arXiv:2609.17063v2 Announce Type: replace Abstract: Muon-spin rotation and relaxation (muSR) is a sensitive local probe for investigating magnetic order, spin dynamics, superconductivity, and emergent electronic phases. Quantitative muSR analysis requires accurate knowledge of the implanted positive muon (mu+) stopping site, conventionally determined using computationally demanding density functional theory (DFT+mu) calculations. Here, we introduce MEOWN (Muon Engine for Optimized Weighted Networks), a Python-based, physics-informed framework for efficient muon-site prediction. MEOWN combines a Polarizable Unperturbed Electrostatic Potential (P-UEP) model, crystallographic space-group and Wy",
+      "url": "https://arxiv.org/abs/2609.17063"
+    },
+    {
+      "title": "Generative crystallographic phasing through invariant relationships",
+      "body": "arXiv:2609.28987v2 Announce Type: replace Abstract: Crystal structure determines material properties, yet diffraction records intensities and leaves the phases needed for reconstruction undetermined. Classical direct methods exploit redundancy in diffraction data. Reflections from the same atoms obey statistical phase relationships that reinforce one another. Limited resolution, missing reflections, restricted angular coverage and powder peak overlap erode this redundancy. Phasing can then require additional measurements or a related structure. PhiGen learns the statistics of origin-independent phase triplets across crystals while enforcing exact space-group relations. Tests spanned 210 spac",
+      "url": "https://arxiv.org/abs/2609.28987"
+    }
+  ],
   "content_mode": "public",
-  "fetched_at": "2026-12-11T05:10:47.062217+00:00",
+  "fetched_at": "2026-12-12T04:59:41.413487+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 12
+      "items": 13
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 12
+      "items": 13
     },
     {
       "source": "MIT AI",
@@ -246,13 +386,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 0
+      "items": 51
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 0,
+    "paper_count": 6,
     "leader_count": 0,
-    "science_count": 0
+    "science_count": 6
   }
 }

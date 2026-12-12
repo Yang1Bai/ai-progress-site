@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-11T05:10:48Z</updated>
+  <updated>2026-12-12T04:59:42Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
     <title>每日汇总 2026年12月11日</title>
     <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-11.html"/>
     <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-11.html</id>
-    <updated>2026-12-11T05:10:48Z</updated>
+    <updated>2026-12-12T04:59:42Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.…</title>
+    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+    <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
+    <updated>2026-12-12T04:59:42Z</updated>
+    <summary>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
+  </entry>
+  <entry>
+    <title>Health &amp; Bioscience…</title>
+    <link href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"/>
+    <id>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</id>
+    <updated>2026-12-12T04:59:42Z</updated>
+    <summary>Health &amp; Bioscience</summary>
+  </entry>
+  <entry>
+    <title>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with G…</title>
+    <link href="https://openai.com/business/customer-stories/mozilla-firefox-security"/>
+    <id>https://openai.com/business/customer-stories/mozilla-firefox-security</id>
+    <updated>2026-12-12T04:59:42Z</updated>
+    <summary>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/training-swarms-part-2"/>
+    <id>https://huggingface.co/blog/training-swarms-part-2</id>
+    <updated>2026-12-12T04:59:42Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/hf-s3ream"/>
+    <id>https://huggingface.co/blog/hf-s3ream</id>
+    <updated>2026-12-12T04:59:42Z</updated>
+    <summary></summary>
   </entry>
   <entry>
     <title>…</title>
     <link href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"/>
     <id>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</id>
-    <updated>2026-12-11T05:10:48Z</updated>
+    <updated>2026-12-12T04:59:42Z</updated>
     <summary></summary>
   </entry>
   <entry>
     <title>…</title>
     <link href="https://huggingface.co/blog/allenai/google-cloud-neurips"/>
     <id>https://huggingface.co/blog/allenai/google-cloud-neurips</id>
-    <updated>2026-12-11T05:10:48Z</updated>
+    <updated>2026-12-12T04:59:42Z</updated>
     <summary></summary>
   </entry>
   <entry>
     <title>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund…</title>
     <link href="https://openai.com/index/investing-in-san-francisco-housing"/>
     <id>https://openai.com/index/investing-in-san-francisco-housing</id>
-    <updated>2026-12-11T05:10:48Z</updated>
+    <updated>2026-12-12T04:59:42Z</updated>
     <summary>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</summary>
   </entry>
   <entry>
     <title>On Human Rights Day, OpenAI shares resources for human rights defenders who use …</title>
     <link href="https://openai.com/index/honoring-human-rights-defenders"/>
     <id>https://openai.com/index/honoring-human-rights-defenders</id>
-    <updated>2026-12-11T05:10:48Z</updated>
+    <updated>2026-12-12T04:59:42Z</updated>
     <summary>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</summary>
   </entry>
   <entry>
     <title>Learn what personal information OpenAI’s computer programs may use to manage acc…</title>
     <link href="https://openai.com/policies/au-privacy-information"/>
     <id>https://openai.com/policies/au-privacy-information</id>
-    <updated>2026-12-11T05:10:48Z</updated>
+    <updated>2026-12-12T04:59:42Z</updated>
     <summary>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/qvac/transcribepsy2"/>
-    <id>https://huggingface.co/blog/qvac/transcribepsy2</id>
-    <updated>2026-12-11T05:10:48Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM ta…</title>
-    <link href="https://openai.com/index/reconstructing-molecular-structures-with-ai"/>
-    <id>https://openai.com/index/reconstructing-molecular-structures-with-ai</id>
-    <updated>2026-12-11T05:10:48Z</updated>
-    <summary>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</summary>
-  </entry>
-  <entry>
-    <title>A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like …</title>
-    <link href="https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"/>
-    <id>https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210</id>
-    <updated>2026-12-11T05:10:48Z</updated>
-    <summary>A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/phonon-15-languages"/>
-    <id>https://huggingface.co/blog/phonon-15-languages</id>
-    <updated>2026-12-11T05:10:48Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/color-speech"/>
-    <id>https://huggingface.co/blog/color-speech</id>
-    <updated>2026-12-11T05:10:48Z</updated>
-    <summary></summary>
   </entry>
 </feed>
