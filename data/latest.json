@@ -1,5 +1,5 @@
 {
-  "date": "2026年12月12日",
+  "date": "2026年12月13日",
   "news": [
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -204,7 +204,7 @@
   "conferences": [],
   "science": [],
   "content_mode": "public",
-  "fetched_at": "2026-12-13T03:49:39.709354+00:00",
+  "fetched_at": "2026-12-14T03:07:35.513287+00:00",
   "sources": [
     {
       "source": "OpenAI",
@@ -216,7 +216,7 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 13
+      "items": 12
     },
     {
       "source": "MIT AI",
