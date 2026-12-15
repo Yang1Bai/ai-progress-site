@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-14T03:07:37Z</updated>
+  <updated>2026-12-15T09:23:06Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月13日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-13.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-13.html</id>
-    <updated>2026-12-14T03:07:37Z</updated>
+    <title>每日汇总 2026年12月15日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-15.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-15.html</id>
+    <updated>2026-12-15T09:23:06Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/ibm-research/programmatic-inference"/>
+    <id>https://huggingface.co/blog/ibm-research/programmatic-inference</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. …</title>
+    <link href="https://openai.com/index/norad-tracks-santa-2026"/>
+    <id>https://openai.com/index/norad-tracks-santa-2026</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</summary>
+  </entry>
+  <entry>
+    <title>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi…</title>
+    <link href="https://openai.com/index/meet-skydive"/>
+    <id>https://openai.com/index/meet-skydive</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</summary>
+  </entry>
+  <entry>
+    <title>Dean Ball explores how insurers could use independent assessments to price the r…</title>
+    <link href="https://openai.com/index/is-insurance-the-answer"/>
+    <id>https://openai.com/index/is-insurance-the-answer</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</summary>
+  </entry>
+  <entry>
+    <title>As the college’s inaugural dean, Huttenlocher advanced research and educational …</title>
+    <link href="https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"/>
+    <id>https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI outlines how it plans to keep AI research under human direction and why i…</title>
+    <link href="https://openai.com/index/preserving-human-understanding"/>
+    <id>https://openai.com/index/preserving-human-understanding</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</summary>
+  </entry>
+  <entry>
+    <title>MIXI uses Codex to test mobile games and build tools across teams. One employee …</title>
+    <link href="https://openai.com/business/customer-stories/mixi-codex"/>
+    <id>https://openai.com/business/customer-stories/mixi-codex</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</summary>
+  </entry>
+  <entry>
+    <title>From her first pull request to an animation that customers love, Isabella Wang u…</title>
+    <link href="https://openai.com/business/customer-stories/coderabbit-design-production-codex"/>
+    <id>https://openai.com/business/customer-stories/coderabbit-design-production-codex</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</summary>
+  </entry>
+  <entry>
+    <title>Ollive AI is building an insurance layer for AI liability using the Decisions AP…</title>
+    <link href="https://openai.com/business/customer-stories/ollive-ai-decisions-api"/>
+    <id>https://openai.com/business/customer-stories/ollive-ai-decisions-api</id>
+    <updated>2026-12-15T09:23:06Z</updated>
+    <summary>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</summary>
   </entry>
   <entry>
     <title>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.…</title>
     <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
     <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
-    <updated>2026-12-14T03:07:37Z</updated>
+    <updated>2026-12-15T09:23:06Z</updated>
     <summary>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
-  </entry>
-  <entry>
-    <title>Health &amp; Bioscience…</title>
-    <link href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"/>
-    <id>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary>Health &amp; Bioscience</summary>
-  </entry>
-  <entry>
-    <title>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with G…</title>
-    <link href="https://openai.com/business/customer-stories/mozilla-firefox-security"/>
-    <id>https://openai.com/business/customer-stories/mozilla-firefox-security</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/training-swarms-part-2"/>
-    <id>https://huggingface.co/blog/training-swarms-part-2</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/hf-s3ream"/>
-    <id>https://huggingface.co/blog/hf-s3ream</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"/>
-    <id>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/allenai/google-cloud-neurips"/>
-    <id>https://huggingface.co/blog/allenai/google-cloud-neurips</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund…</title>
-    <link href="https://openai.com/index/investing-in-san-francisco-housing"/>
-    <id>https://openai.com/index/investing-in-san-francisco-housing</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</summary>
-  </entry>
-  <entry>
-    <title>On Human Rights Day, OpenAI shares resources for human rights defenders who use …</title>
-    <link href="https://openai.com/index/honoring-human-rights-defenders"/>
-    <id>https://openai.com/index/honoring-human-rights-defenders</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</summary>
-  </entry>
-  <entry>
-    <title>Learn what personal information OpenAI’s computer programs may use to manage acc…</title>
-    <link href="https://openai.com/policies/au-privacy-information"/>
-    <id>https://openai.com/policies/au-privacy-information</id>
-    <updated>2026-12-14T03:07:37Z</updated>
-    <summary>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</summary>
   </entry>
 </feed>
