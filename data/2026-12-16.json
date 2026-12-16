@@ -2,6 +2,58 @@
   "date": "2026年12月16日",
   "news": [
     {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "body": "",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "body": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "body": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "body": "",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
       "body": "Algorithms & Theory",
@@ -28,9 +80,9 @@
       "importance": "normal"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "body": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "body": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "date": "2026-12-15",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI",
@@ -41,9 +93,9 @@
       "importance": "normal"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "body": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "body": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date": "2026-12-15",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI",
@@ -143,86 +195,174 @@
         "2026-12-14"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "body": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "body": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "body": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T13:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "body": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+      "url": "https://arxiv.org/abs/2612.23832",
+      "body": "arXiv:2612.23832v1 Announce Type: new Abstract: Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a loca",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-16"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.23832v1 Announce Type: new Abstract: Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a loca",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "The fate of a grain boundary is governed by its network environment",
+      "url": "https://arxiv.org/abs/2612.24899",
+      "body": "arXiv:2612.24899v1 Announce Type: new Abstract: Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon an",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-16"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.24899v1 Announce Type: new Abstract: Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon an",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Dispersion Programming of Three-Dimensional Architected Metamaterials",
+      "url": "https://arxiv.org/abs/2612.22989",
+      "body": "arXiv:2612.22989v1 Announce Type: cross Abstract: Elastic metamaterials unlock wave-manipulation functionalities beyond those of their constituents, including bandgaps, extreme anisotropy and tailored group velocities. Directly programming dispersion relations connects unit-cell architecture to wave propagation, but identifying three-dimensional structures with prescribed longitudinal and transverse responses remains challenging. Here, we introduce GraphPhononic, an autoregressive graph-based framework that designs truss metamaterials to match paired acoustic dispersion branches along a principal propagation direction. A physics-conditioned graph neural surrogate incorporates long-wavelength",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-16"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.22989v1 Announce Type: cross Abstract: Elastic metamaterials unlock wave-manipulation functionalities beyond those of their constituents, including bandgaps, extreme anisotropy and tailored group velocities. Directly programming dispersion relations connects unit-cell architecture to wave propagation, but identifying three-dimensional structures with prescribed longitudinal and transverse responses remains challenging. Here, we introduce GraphPhononic, an autoregressive graph-based framework that designs truss metamaterials to match paired acoustic dispersion branches along a principal propagation direction. A physics-conditioned graph neural surrogate incorporates long-wavelength",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks",
+      "url": "https://arxiv.org/abs/2612.23253",
+      "body": "arXiv:2612.23253v1 Announce Type: cross Abstract: The disordered molecular connectivity of crosslinks and entanglements governs polymer network mechanics, making their topology-to-constitutive-response relationship difficult to model and exploit for design. Molecular simulation can resolve this relationship but remains costly for design-scale exploration. Machine-learning models typically compress network structure into averaged variables or predict individual properties. We introduce TANGO, a topology-aware neural graph operator that learns from coarse-grained end-linked polymer mechanical deformation simulations to map an undeformed topology, conditioned on strain, to its stress response. ",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-16"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.23253v1 Announce Type: cross Abstract: The disordered molecular connectivity of crosslinks and entanglements governs polymer network mechanics, making their topology-to-constitutive-response relationship difficult to model and exploit for design. Molecular simulation can resolve this relationship but remains costly for design-scale exploration. Machine-learning models typically compress network structure into averaged variables or predict individual properties. We introduce TANGO, a topology-aware neural graph operator that learns from coarse-grained end-linked polymer mechanical deformation simulations to map an undeformed topology, conditioned on strain, to its stress response. ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+      "url": "https://arxiv.org/abs/2612.23354",
+      "body": "arXiv:2612.23354v1 Announce Type: cross Abstract: Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existi",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-16"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.23354v1 Announce Type: cross Abstract: Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existi",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+      "url": "https://arxiv.org/abs/2612.24484",
+      "body": "arXiv:2612.24484v1 Announce Type: cross Abstract: Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a sq",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-16"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.24484v1 Announce Type: cross Abstract: Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a sq",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [],
+  "science": [
+    {
+      "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+      "body": "arXiv:2612.23832v1 Announce Type: new Abstract: Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a loca",
+      "url": "https://arxiv.org/abs/2612.23832"
+    },
+    {
+      "title": "The fate of a grain boundary is governed by its network environment",
+      "body": "arXiv:2612.24899v1 Announce Type: new Abstract: Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon an",
+      "url": "https://arxiv.org/abs/2612.24899"
+    },
+    {
+      "title": "Dispersion Programming of Three-Dimensional Architected Metamaterials",
+      "body": "arXiv:2612.22989v1 Announce Type: cross Abstract: Elastic metamaterials unlock wave-manipulation functionalities beyond those of their constituents, including bandgaps, extreme anisotropy and tailored group velocities. Directly programming dispersion relations connects unit-cell architecture to wave propagation, but identifying three-dimensional structures with prescribed longitudinal and transverse responses remains challenging. Here, we introduce GraphPhononic, an autoregressive graph-based framework that designs truss metamaterials to match paired acoustic dispersion branches along a principal propagation direction. A physics-conditioned graph neural surrogate incorporates long-wavelength",
+      "url": "https://arxiv.org/abs/2612.22989"
+    },
+    {
+      "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks",
+      "body": "arXiv:2612.23253v1 Announce Type: cross Abstract: The disordered molecular connectivity of crosslinks and entanglements governs polymer network mechanics, making their topology-to-constitutive-response relationship difficult to model and exploit for design. Molecular simulation can resolve this relationship but remains costly for design-scale exploration. Machine-learning models typically compress network structure into averaged variables or predict individual properties. We introduce TANGO, a topology-aware neural graph operator that learns from coarse-grained end-linked polymer mechanical deformation simulations to map an undeformed topology, conditioned on strain, to its stress response. ",
+      "url": "https://arxiv.org/abs/2612.23253"
+    },
+    {
+      "title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+      "body": "arXiv:2612.23354v1 Announce Type: cross Abstract: Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existi",
+      "url": "https://arxiv.org/abs/2612.23354"
+    },
+    {
+      "title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+      "body": "arXiv:2612.24484v1 Announce Type: cross Abstract: Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a sq",
+      "url": "https://arxiv.org/abs/2612.24484"
+    }
+  ],
   "content_mode": "public",
-  "fetched_at": "2026-12-16T05:30:45.685147+00:00",
+  "fetched_at": "2026-12-16T20:43:17.508041+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 20
+      "items": 19
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 13
+      "items": 14
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 7
+      "items": 3
     },
     {
       "source": "Google Research",
@@ -246,13 +386,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 0
+      "items": 57
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 0,
+    "paper_count": 6,
     "leader_count": 0,
-    "science_count": 0
+    "science_count": 6
   }
 }
