@@ -1,16 +1,133 @@
 {
-  "date": "2026年12月15日",
+  "date": "2026年12月16日",
   "news": [
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "body": "Algorithms & Theory",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T20:59:02+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "body": "",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T21:49:44+00:00",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T18:00:53+00:00",
       "source": "Hugging Face",
       "tags": [
         "Hugging Face",
-        "2026-12-14"
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "body": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "body": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "body": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "body": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
       ],
       "importance": "normal"
     },
@@ -78,399 +195,34 @@
         "2026-12-14"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "body": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "body": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "body": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "date": "2026-12-14",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-14"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "body": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-11"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "body": "Health & Bioscience",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T17:00:02+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-11"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "body": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-11"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "body": "",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-11"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "body": "",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-11"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "body": "",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10T19:15:09+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-10"
-      ],
-      "importance": "normal"
     }
   ],
-  "papers": [
-    {
-      "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
-      "url": "https://arxiv.org/abs/2612.19205",
-      "body": "arXiv:2612.19205v1 Announce Type: new Abstract: Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.19205v1 Announce Type: new Abstract: Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces",
-      "url": "https://arxiv.org/abs/2612.19957",
-      "body": "arXiv:2612.19957v1 Announce Type: new Abstract: Understanding the microscopic mechanisms of thermal transport across Si/GaN heterointerfaces is critical to the development of high-performance and reliable Si-based GaN electronic devices. Here, we systematically investigate the interfacial thermal conductance (ITC) of Si/GaN heterostructures with different interface configurations using a neuroevolution machine learning potential in conjunction with nonequilibrium molecular dynamics simulations. The results show that interfacial bonding type plays the dominant role in determining the ITC. Si-N-bonded interfaces exhibit substantially higher ITC, ranging from 456 to 670 $\\mathrm{MW m^{-2}K^{-1}",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.19957v1 Announce Type: new Abstract: Understanding the microscopic mechanisms of thermal transport across Si/GaN heterointerfaces is critical to the development of high-performance and reliable Si-based GaN electronic devices. Here, we systematically investigate the interfacial thermal conductance (ITC) of Si/GaN heterostructures with different interface configurations using a neuroevolution machine learning potential in conjunction with nonequilibrium molecular dynamics simulations. The results show that interfacial bonding type plays the dominant role in determining the ITC. Si-N-bonded interfaces exhibit substantially higher ITC, ranging from 456 to 670 $\\mathrm{MW m^{-2}K^{-1}",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery",
-      "url": "https://arxiv.org/abs/2612.20764",
-      "body": "arXiv:2612.20764v1 Announce Type: new Abstract: The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young's modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analy",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.20764v1 Announce Type: new Abstract: The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young's modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analy",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity",
-      "url": "https://arxiv.org/abs/2612.20982",
-      "body": "arXiv:2612.20982v1 Announce Type: new Abstract: Half-Heusler compounds are promising candidates for thermoelectric applications, where low lattice thermal conductivity (LTC) is one of the key performance criteria. In this work, we perform a multistage search for half-Heusler compounds with intrinsically low LTC. First, we apply the SISSO algorithm to derive an analytical expression for rapid LTC estimation. Second, we generate a set of 23,769 half-Heusler compounds and prescreen them for potentially low LTC using the SISSO-derived expression. Third, we compute LTCs for the selected materials with higher accuracy using an approach based on the solution of the Boltzmann transport equation for ",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.20982v1 Announce Type: new Abstract: Half-Heusler compounds are promising candidates for thermoelectric applications, where low lattice thermal conductivity (LTC) is one of the key performance criteria. In this work, we perform a multistage search for half-Heusler compounds with intrinsically low LTC. First, we apply the SISSO algorithm to derive an analytical expression for rapid LTC estimation. Second, we generate a set of 23,769 half-Heusler compounds and prescreen them for potentially low LTC using the SISSO-derived expression. Third, we compute LTCs for the selected materials with higher accuracy using an approach based on the solution of the Boltzmann transport equation for ",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Automated Diffractometry Through Neuro-Symbolic Synergy",
-      "url": "https://arxiv.org/abs/2612.21215",
-      "body": "arXiv:2612.21215v1 Announce Type: new Abstract: Can a machine be trained effectively on simulated diffractograms to evaluate real ones, without a single labeled experimental frame? We hypothesize that a neural network combined with a physical model can perform comparably to conventional Rietveld refinement, achieving more than either part alone. A neural network is fast, but does not check the diffractograms that its predicted parameters imply. A physical model can calculate diffractograms and refine parameters, but needs starting values. To combine these strengths, we build a neuro-symbolic model. Its neural network (the encoder), trained on simulated diffractograms, predicts the physical p",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.21215v1 Announce Type: new Abstract: Can a machine be trained effectively on simulated diffractograms to evaluate real ones, without a single labeled experimental frame? We hypothesize that a neural network combined with a physical model can perform comparably to conventional Rietveld refinement, achieving more than either part alone. A neural network is fast, but does not check the diffractograms that its predicted parameters imply. A physical model can calculate diffractograms and refine parameters, but needs starting values. To combine these strengths, we build a neuro-symbolic model. Its neural network (the encoder), trained on simulated diffractograms, predicts the physical p",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "An atomic-wavefunction route to rapid screening of rare-earth magnetic anisotropy: Crystal-field levels and anisotropy in RCo$_5$",
-      "url": "https://arxiv.org/abs/2612.21351",
-      "body": "arXiv:2612.21351v1 Announce Type: new Abstract: Rare-earth (RE) crystal-field theory assumes integer $4f^n$ occupation, approximate $LS$ coupling, and Hund-rule atomic states. We propose, develop, and test a low-cost anisotropy add-on for high-throughput density-functional searches and artificial intelligence/machine learning (AI/ML) screening of structurally selected RE magnets. A collinear calculation with magnetic $4f$ electrons in the core supplies the nonspherical crystal potential. Direct integration with tabulated Dirac-Fock wavefunctions gives single-ion anisotropy, magnetic-dipole spectra, and temperature-dependent easy directions without repeated spin-orbit-coupled self-consistency",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.21351v1 Announce Type: new Abstract: Rare-earth (RE) crystal-field theory assumes integer $4f^n$ occupation, approximate $LS$ coupling, and Hund-rule atomic states. We propose, develop, and test a low-cost anisotropy add-on for high-throughput density-functional searches and artificial intelligence/machine learning (AI/ML) screening of structurally selected RE magnets. A collinear calculation with magnetic $4f$ electrons in the core supplies the nonspherical crystal potential. Direct integration with tabulated Dirac-Fock wavefunctions gives single-ion anisotropy, magnetic-dipole spectra, and temperature-dependent easy directions without repeated spin-orbit-coupled self-consistency",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials",
-      "url": "https://arxiv.org/abs/2612.21444",
-      "body": "arXiv:2612.21444v1 Announce Type: new Abstract: What do foundation machine-learned interatomic potentials learn beyond energies and forces? Here we investigate whether the information contained in these models can be used to predict properties for which they were not explicitly trained. We extract atomic embeddings from the energy prediction head of the Universal Model for Atoms (UMA) and use them to construct representations of molecules and materials without retraining the foundation model. Using a common strategy, we predict adsorption energies on metal surfaces, relaxed energies of high-entropy oxides, formation energies and bulk moduli of high-entropy alloys, and electronic properties a",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.21444v1 Announce Type: new Abstract: What do foundation machine-learned interatomic potentials learn beyond energies and forces? Here we investigate whether the information contained in these models can be used to predict properties for which they were not explicitly trained. We extract atomic embeddings from the energy prediction head of the Universal Model for Atoms (UMA) and use them to construct representations of molecules and materials without retraining the foundation model. Using a common strategy, we predict adsorption energies on metal surfaces, relaxed energies of high-entropy oxides, formation energies and bulk moduli of high-entropy alloys, and electronic properties a",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$",
-      "url": "https://arxiv.org/abs/2612.21778",
-      "body": "arXiv:2612.21778v1 Announce Type: new Abstract: A series of machine learning interatomic potentials (MLIPs) were trained by calculating energies, forces and stresses for BaTiO$_3$ configurations using density functional theory calculations and the PBEsol functional. These potentials have different effective interaction radii and some also include an explicit description of the electrostatic interaction. Metadynamics calculations performed using these potentials reveal that the transition temperature between the tetragonal and cubic phases of this material depends on the choice of potential. In particular, the shortest-ranged potentials without explicit electrostatics predict a $T_\\mathrm{C}$",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.21778v1 Announce Type: new Abstract: A series of machine learning interatomic potentials (MLIPs) were trained by calculating energies, forces and stresses for BaTiO$_3$ configurations using density functional theory calculations and the PBEsol functional. These potentials have different effective interaction radii and some also include an explicit description of the electrostatic interaction. Metadynamics calculations performed using these potentials reveal that the transition temperature between the tetragonal and cubic phases of this material depends on the choice of potential. In particular, the shortest-ranged potentials without explicit electrostatics predict a $T_\\mathrm{C}$",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "An Interpretable and Invertible Structure-Chemistry Distance for Crystals",
-      "url": "https://arxiv.org/abs/2612.22052",
-      "body": "arXiv:2612.22052v1 Announce Type: new Abstract: Evaluating generative models of crystals relies on a distance between structures, but the learned featurisers give distances that cannot be decomposed and representations that cannot be inverted. The augmented average minimum distance (AAMD) framework adds chemistry, a lattice block, and a scale-shape decomposition to the average minimum distance (AMD) while keeping its exact invariances, and resolves every distance into named blocks. Among crystals sharing a formula with training crystals, its metric representation R detects copies with a ROC AUC of 0.93 against StructureMatcher, above the pointwise distance distribution (0.89) and the AMD (0.",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.22052v1 Announce Type: new Abstract: Evaluating generative models of crystals relies on a distance between structures, but the learned featurisers give distances that cannot be decomposed and representations that cannot be inverted. The augmented average minimum distance (AAMD) framework adds chemistry, a lattice block, and a scale-shape decomposition to the average minimum distance (AMD) while keeping its exact invariances, and resolves every distance into named blocks. Among crystals sharing a formula with training crystals, its metric representation R detects copies with a ROC AUC of 0.93 against StructureMatcher, above the pointwise distance distribution (0.89) and the AMD (0.",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "FUSED: An electron-density foundation model for large-scale materials",
-      "url": "https://arxiv.org/abs/2612.22153",
-      "body": "arXiv:2612.22153v1 Announce Type: new Abstract: For large-scale materials, including twisted, incommensurate, and disordered systems, unit cells containing thousands of atoms make density functional theory computationally expensive and sometimes difficult even to reach self-consistency. Machine-learning electronic models have so far generally reached such cells one material at a time, whereas universal models have been benchmarked on small cells. To overcome this limitation, one needs a learned quantity that is sufficiently local to transfer from small cells to large ones, while still correcting the long-range electrostatics, together with a representation whose size is independent of the nu",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.22153v1 Announce Type: new Abstract: For large-scale materials, including twisted, incommensurate, and disordered systems, unit cells containing thousands of atoms make density functional theory computationally expensive and sometimes difficult even to reach self-consistency. Machine-learning electronic models have so far generally reached such cells one material at a time, whereas universal models have been benchmarked on small cells. To overcome this limitation, one needs a learned quantity that is sufficiently local to transfer from small cells to large ones, while still correcting the long-range electrostatics, together with a representation whose size is independent of the nu",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery",
-      "url": "https://arxiv.org/abs/2612.22296",
-      "body": "arXiv:2612.22296v1 Announce Type: new Abstract: Crystal generative models hold the potential to expand materials space, yet their overall capacity to translate plausible sampling into effective materials discovery remains unclear. Here we introduce CrystalGenBench, integrating yield, efficiency, predicted synthesizability, innovation and diversity (YESID) under unified energetic, harmonic-phonon and structural-matching protocols. Twelve representative models spanning major generative paradigms are trained from scratch on 1.16 million Crystoria structures screened for thermodynamic and dynamical viability and evaluated alongside a conventional substitution-relaxation method. Physical and stru",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.22296v1 Announce Type: new Abstract: Crystal generative models hold the potential to expand materials space, yet their overall capacity to translate plausible sampling into effective materials discovery remains unclear. Here we introduce CrystalGenBench, integrating yield, efficiency, predicted synthesizability, innovation and diversity (YESID) under unified energetic, harmonic-phonon and structural-matching protocols. Twelve representative models spanning major generative paradigms are trained from scratch on 1.16 million Crystoria structures screened for thermodynamic and dynamical viability and evaluated alongside a conventional substitution-relaxation method. Physical and stru",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
-      "url": "https://arxiv.org/abs/2612.22643",
-      "body": "arXiv:2612.22643v1 Announce Type: new Abstract: Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocryst",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-15"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.22643v1 Announce Type: new Abstract: Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocryst",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    }
-  ],
+  "papers": [],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [
-    {
-      "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
-      "body": "arXiv:2612.19205v1 Announce Type: new Abstract: Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three",
-      "url": "https://arxiv.org/abs/2612.19205"
-    },
-    {
-      "title": "Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces",
-      "body": "arXiv:2612.19957v1 Announce Type: new Abstract: Understanding the microscopic mechanisms of thermal transport across Si/GaN heterointerfaces is critical to the development of high-performance and reliable Si-based GaN electronic devices. Here, we systematically investigate the interfacial thermal conductance (ITC) of Si/GaN heterostructures with different interface configurations using a neuroevolution machine learning potential in conjunction with nonequilibrium molecular dynamics simulations. The results show that interfacial bonding type plays the dominant role in determining the ITC. Si-N-bonded interfaces exhibit substantially higher ITC, ranging from 456 to 670 $\\mathrm{MW m^{-2}K^{-1}",
-      "url": "https://arxiv.org/abs/2612.19957"
-    },
-    {
-      "title": "Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery",
-      "body": "arXiv:2612.20764v1 Announce Type: new Abstract: The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young's modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analy",
-      "url": "https://arxiv.org/abs/2612.20764"
-    },
-    {
-      "title": "Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity",
-      "body": "arXiv:2612.20982v1 Announce Type: new Abstract: Half-Heusler compounds are promising candidates for thermoelectric applications, where low lattice thermal conductivity (LTC) is one of the key performance criteria. In this work, we perform a multistage search for half-Heusler compounds with intrinsically low LTC. First, we apply the SISSO algorithm to derive an analytical expression for rapid LTC estimation. Second, we generate a set of 23,769 half-Heusler compounds and prescreen them for potentially low LTC using the SISSO-derived expression. Third, we compute LTCs for the selected materials with higher accuracy using an approach based on the solution of the Boltzmann transport equation for ",
-      "url": "https://arxiv.org/abs/2612.20982"
-    },
-    {
-      "title": "Automated Diffractometry Through Neuro-Symbolic Synergy",
-      "body": "arXiv:2612.21215v1 Announce Type: new Abstract: Can a machine be trained effectively on simulated diffractograms to evaluate real ones, without a single labeled experimental frame? We hypothesize that a neural network combined with a physical model can perform comparably to conventional Rietveld refinement, achieving more than either part alone. A neural network is fast, but does not check the diffractograms that its predicted parameters imply. A physical model can calculate diffractograms and refine parameters, but needs starting values. To combine these strengths, we build a neuro-symbolic model. Its neural network (the encoder), trained on simulated diffractograms, predicts the physical p",
-      "url": "https://arxiv.org/abs/2612.21215"
-    },
-    {
-      "title": "An atomic-wavefunction route to rapid screening of rare-earth magnetic anisotropy: Crystal-field levels and anisotropy in RCo$_5$",
-      "body": "arXiv:2612.21351v1 Announce Type: new Abstract: Rare-earth (RE) crystal-field theory assumes integer $4f^n$ occupation, approximate $LS$ coupling, and Hund-rule atomic states. We propose, develop, and test a low-cost anisotropy add-on for high-throughput density-functional searches and artificial intelligence/machine learning (AI/ML) screening of structurally selected RE magnets. A collinear calculation with magnetic $4f$ electrons in the core supplies the nonspherical crystal potential. Direct integration with tabulated Dirac-Fock wavefunctions gives single-ion anisotropy, magnetic-dipole spectra, and temperature-dependent easy directions without repeated spin-orbit-coupled self-consistency",
-      "url": "https://arxiv.org/abs/2612.21351"
-    }
-  ],
+  "science": [],
   "content_mode": "public",
-  "fetched_at": "2026-12-15T09:23:05.035370+00:00",
+  "fetched_at": "2026-12-16T05:30:45.685147+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 17
+      "items": 20
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 11
+      "items": 13
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 9
+      "items": 7
     },
     {
       "source": "Google Research",
@@ -494,13 +246,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 144
+      "items": 0
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 12,
+    "paper_count": 0,
     "leader_count": 0,
-    "science_count": 6
+    "science_count": 0
   }
 }
