@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-16T20:43:18Z</updated>
+  <updated>2026-12-17T17:35:05Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月16日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-16.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-16.html</id>
-    <updated>2026-12-16T20:43:18Z</updated>
+    <title>每日汇总 2026年12月17日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-17.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-17.html</id>
+    <updated>2026-12-17T17:35:05Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The …</title>
+    <link href="https://openai.com/index/global-post-election-report"/>
+    <id>https://openai.com/index/global-post-election-report</id>
+    <updated>2026-12-17T17:35:05Z</updated>
+    <summary>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</summary>
+  </entry>
+  <entry>
+    <title>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativ…</title>
+    <link href="https://openai.com/business/customer-stories/perfectted"/>
+    <id>https://openai.com/business/customer-stories/perfectted</id>
+    <updated>2026-12-17T17:35:05Z</updated>
+    <summary>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/mapping-evaluation-ecosystem"/>
+    <id>https://huggingface.co/blog/mapping-evaluation-ecosystem</id>
+    <updated>2026-12-17T17:35:05Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/smolswarm"/>
+    <id>https://huggingface.co/blog/smolswarm</id>
+    <updated>2026-12-17T17:35:05Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>Earth AI…</title>
+    <link href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"/>
+    <id>https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/</id>
+    <updated>2026-12-17T17:35:05Z</updated>
+    <summary>Earth AI</summary>
   </entry>
   <entry>
     <title>…</title>
     <link href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"/>
     <id>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</id>
-    <updated>2026-12-16T20:43:18Z</updated>
+    <updated>2026-12-17T17:35:05Z</updated>
     <summary></summary>
   </entry>
   <entry>
     <title>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI…</title>
     <link href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
     <id>https://openai.com/business/customer-stories/deutsche-telekom-iaw</id>
-    <updated>2026-12-16T20:43:18Z</updated>
+    <updated>2026-12-17T17:35:05Z</updated>
     <summary>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</summary>
   </entry>
   <entry>
     <title>Brex is testing Daybreak in application security. Its Head of Trust shares what …</title>
     <link href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"/>
     <id>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</id>
-    <updated>2026-12-16T20:43:18Z</updated>
+    <updated>2026-12-17T17:35:05Z</updated>
     <summary>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</summary>
   </entry>
   <entry>
     <title>…</title>
     <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
     <id>https://huggingface.co/blog/tokenizers-v1-release</id>
-    <updated>2026-12-16T20:43:18Z</updated>
+    <updated>2026-12-17T17:35:05Z</updated>
     <summary></summary>
   </entry>
   <entry>
     <title>Algorithms &amp; Theory…</title>
     <link href="https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"/>
     <id>https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/</id>
-    <updated>2026-12-16T20:43:18Z</updated>
+    <updated>2026-12-17T17:35:05Z</updated>
     <summary>Algorithms &amp; Theory</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"/>
-    <id>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</id>
-    <updated>2026-12-16T20:43:18Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX…</title>
-    <link href="https://openai.com/index/dynamic-weird-machine-programming"/>
-    <id>https://openai.com/index/dynamic-weird-machine-programming</id>
-    <updated>2026-12-16T20:43:18Z</updated>
-    <summary>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</summary>
-  </entry>
-  <entry>
-    <title>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav…</title>
-    <link href="https://openai.com/index/the-judgement-bubble"/>
-    <id>https://openai.com/index/the-judgement-bubble</id>
-    <updated>2026-12-16T20:43:18Z</updated>
-    <summary>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"/>
-    <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</id>
-    <updated>2026-12-16T20:43:18Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/ibm-research/rad-tfm"/>
-    <id>https://huggingface.co/blog/ibm-research/rad-tfm</id>
-    <updated>2026-12-16T20:43:18Z</updated>
-    <summary></summary>
   </entry>
 </feed>

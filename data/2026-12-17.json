@@ -1,0 +1,375 @@
+{
+  "date": "2026年12月17日",
+  "news": [
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "body": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "body": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "body": "Earth AI",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T21:50:44+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "body": "",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "body": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "body": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "body": "",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "body": "Algorithms & Theory",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T20:59:00+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "body": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "body": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "body": "",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-15"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+      "url": "https://arxiv.org/abs/2612.26436",
+      "body": "arXiv:2612.26436v1 Announce Type: new Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-17"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.26436v1 Announce Type: new Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
+      "url": "https://arxiv.org/abs/2612.26868",
+      "body": "arXiv:2612.26868v1 Announce Type: new Abstract: Grain-boundary (GB) migration during deformation is typically inferred from changes in average grain size, which obscure the kinetics of individual GBs. Here, we introduce a machine-learning-assisted framework integrating GB segmentation, temporal tracking, and image registration to quantify GB migration directly from in situ transmission electron microscopy (TEM) videos. Analysis of over 5,500 GB tracks in nanocrystalline Ni and Al films reveals that, during loading transients, GB migration velocities in Ni decrease with decreasing strain rate and increase upon reloading, whereas those in Al remain comparatively constant. GBs in the coarser-gr",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-17"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.26868v1 Announce Type: new Abstract: Grain-boundary (GB) migration during deformation is typically inferred from changes in average grain size, which obscure the kinetics of individual GBs. Here, we introduce a machine-learning-assisted framework integrating GB segmentation, temporal tracking, and image registration to quantify GB migration directly from in situ transmission electron microscopy (TEM) videos. Analysis of over 5,500 GB tracks in nanocrystalline Ni and Al films reveals that, during loading transients, GB migration velocities in Ni decrease with decreasing strain rate and increase upon reloading, whereas those in Al remain comparatively constant. GBs in the coarser-gr",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Reusable density control for inverse materials design with autoregressive models",
+      "url": "https://arxiv.org/abs/2612.25489",
+      "body": "arXiv:2612.25489v1 Announce Type: cross Abstract: Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candi",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-17"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.25489v1 Announce Type: cross Abstract: Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candi",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+      "url": "https://arxiv.org/abs/2612.25761",
+      "body": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials sys",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-17"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials sys",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Deep-learning-based direct imaging from coherent diffraction patterns",
+      "url": "https://arxiv.org/abs/2611.39181",
+      "body": "arXiv:2611.39181v2 Announce Type: replace-cross Abstract: Seeing how a single nanoparticle changes within picoseconds requires snapshots taken with ultrashort X-ray pulses. Time-resolved coherent diffraction imaging (CDI) at X-ray free-electron lasers (XFELs) captures such snapshots, but only as diffraction patterns whose phases are lost. Retrieving these phases still relies heavily on human effort, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs real-space images from diffraction patterns in a single step, together with Diffraction model V2, a physics model that generates re",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-17"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2611.39181v2 Announce Type: replace-cross Abstract: Seeing how a single nanoparticle changes within picoseconds requires snapshots taken with ultrashort X-ray pulses. Time-resolved coherent diffraction imaging (CDI) at X-ray free-electron lasers (XFELs) captures such snapshots, but only as diffraction patterns whose phases are lost. Retrieving these phases still relies heavily on human effort, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs real-space images from diffraction patterns in a single step, together with Diffraction model V2, a physics model that generates re",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+      "body": "arXiv:2612.26436v1 Announce Type: new Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training",
+      "url": "https://arxiv.org/abs/2612.26436"
+    },
+    {
+      "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
+      "body": "arXiv:2612.26868v1 Announce Type: new Abstract: Grain-boundary (GB) migration during deformation is typically inferred from changes in average grain size, which obscure the kinetics of individual GBs. Here, we introduce a machine-learning-assisted framework integrating GB segmentation, temporal tracking, and image registration to quantify GB migration directly from in situ transmission electron microscopy (TEM) videos. Analysis of over 5,500 GB tracks in nanocrystalline Ni and Al films reveals that, during loading transients, GB migration velocities in Ni decrease with decreasing strain rate and increase upon reloading, whereas those in Al remain comparatively constant. GBs in the coarser-gr",
+      "url": "https://arxiv.org/abs/2612.26868"
+    },
+    {
+      "title": "Reusable density control for inverse materials design with autoregressive models",
+      "body": "arXiv:2612.25489v1 Announce Type: cross Abstract: Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candi",
+      "url": "https://arxiv.org/abs/2612.25489"
+    },
+    {
+      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+      "body": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials sys",
+      "url": "https://arxiv.org/abs/2612.25761"
+    },
+    {
+      "title": "Deep-learning-based direct imaging from coherent diffraction patterns",
+      "body": "arXiv:2611.39181v2 Announce Type: replace-cross Abstract: Seeing how a single nanoparticle changes within picoseconds requires snapshots taken with ultrashort X-ray pulses. Time-resolved coherent diffraction imaging (CDI) at X-ray free-electron lasers (XFELs) captures such snapshots, but only as diffraction patterns whose phases are lost. Retrieving these phases still relies heavily on human effort, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs real-space images from diffraction patterns in a single step, together with Diffraction model V2, a physics model that generates re",
+      "url": "https://arxiv.org/abs/2611.39181"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-17T17:35:03.324627+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 11
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 84
+    }
+  ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 5,
+    "leader_count": 0,
+    "science_count": 5
+  }
+}
