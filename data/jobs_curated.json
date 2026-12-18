@@ -124,13 +124,58 @@
     ],
     "faculty": [
       {
+        "title": "Tenure-Track Assistant / Associate Professor - Energy Materials and Materials Genomics",
+        "org": "Shanghai Jiao Tong University, Zhangjiang Institute for Advanced Study, Center for Future Materials",
+        "location": "Shanghai, China",
+        "url": "https://zias.sjtu.edu.cn/info/1287/1524.htm",
+        "official_posting": "https://zias.sjtu.edu.cn/info/1287/1524.htm",
+        "deadline": "Year-round applications; no fixed deadline",
+        "deadline_time_note": "Apply via the talent pool QR code in the Center's notice. The notice specifies age 38 or below for the tenure-track ranks. A related standing call for a tenure-track associate professor in AI-assisted materials design and synthesis gives email instructions at https://zias.sjtu.edu.cn/info/1287/17168.htm. The notices do not establish separate vacancies.",
+        "rank": "Tenure-track Assistant or Associate Professor",
+        "tags": [
+          "high-throughput synthesis",
+          "materials informatics",
+          "catalysis",
+          "energy materials"
+        ],
+        "fit": "The center seeks high-throughput synthesis and characterization, materials informatics and catalytic materials. Its synchrotron and energy materials platforms support a closed loop between automated synthesis, structural analysis and electrocatalyst testing.",
+        "qs_world_rank": 36,
+        "ranking_source": "https://www.topuniversities.com/universities/shanghai-jiao-tong-university",
+        "qs_ranking_year": 2027,
+        "source": "curated",
+        "verified_date": "2026-12-18",
+        "last_audited_date": "2026-12-18"
+      },
+      {
+        "title": "Tenure-Track Faculty - Sustainable Energy (ENERGY-001)",
+        "org": "Shanghai Jiao Tong University, Global Institute of Future Technology (GIFT)",
+        "location": "Shanghai, China",
+        "url": "https://gift.sjtu.edu.cn/joinus/detail/1234",
+        "official_posting": "https://gift.sjtu.edu.cn/joinus/detail/1234",
+        "deadline": "Rolling review; open until filled",
+        "deadline_time_note": "Email a single PDF with a CV, three representative publications and contact details for five referees to gift-facultysearch@sjtu.edu.cn. No fixed deadline.",
+        "rank": "All ranks; tenure-track Assistant / Associate Professor route",
+        "tags": [
+          "sustainable energy",
+          "materials chemistry",
+          "AI for science"
+        ],
+        "fit": "The call welcomes materials and chemistry research at the intersection of sustainable energy and AI. Laboratory space and doctoral student support would enable an independent program in automated electrode preparation and testing for green hydrogen.",
+        "qs_world_rank": 36,
+        "ranking_source": "https://www.topuniversities.com/universities/shanghai-jiao-tong-university",
+        "qs_ranking_year": 2027,
+        "source": "curated",
+        "verified_date": "2026-12-18",
+        "last_audited_date": "2026-12-18"
+      },
+      {
         "title": "Substantiation-Track Assistant / Associate / Full Professor - Chemical and Biological Engineering (196222)",
         "org": "Hong Kong University of Science and Technology, Department of Chemical and Biological Engineering",
         "location": "Hong Kong SAR, China",
         "url": "https://apply.interfolio.com/198245",
         "official_posting": "https://hkustcareers.hkust.edu.hk/join-us/current-opening/academic-careers",
         "deadline": "No deadline specified in the December 10 posting",
-        "deadline_time_note": "HKUST job 196222. Submit through Interfolio 198245. This posting gives no priority date; the older AcademicJobsOnline posting has separate instructions. The number of distinct vacancies across the two notices is not specified.",
+        "deadline_time_note": "HKUST job 196222 and AJO 23970 both direct applicants to Interfolio 198245. AJO gives priority before February 1 without a year; the December 10 posting gives no date. The number of distinct vacancies is not specified.",
         "rank": "Assistant, Associate or Full Professor, substantiation track",
         "tags": [
           "green catalysis",
@@ -143,8 +188,8 @@
         "ranking_source": "https://hkust.edu.hk/about/ranking",
         "qs_ranking_year": 2027,
         "source": "curated",
-        "verified_date": "2026-12-11",
-        "last_audited_date": "2026-12-11"
+        "verified_date": "2026-12-18",
+        "last_audited_date": "2026-12-18"
       },
       {
         "title": "Tenure-Track Faculty Positions in Materials Science and Engineering",
@@ -207,28 +252,6 @@
         ],
         "fit": "The search explicitly welcomes experimental design, synthesis and processing of resource-efficient materials, including energy systems and corrosion-aware design. Autonomous screening of durable, earth-abundant electrocatalysts is a concrete route into this brief.",
         "qs_world_rank": 8,
-        "ranking_source": "https://www.topuniversities.com/qs-top-uni-wur",
-        "qs_ranking_year": 2027,
-        "source": "curated",
-        "verified_date": "2026-12-04",
-        "last_audited_date": "2026-12-04"
-      },
-      {
-        "title": "Assistant / Associate / Full Professor - AI and the Physical Sciences (BIDMaP)",
-        "org": "University of California, Berkeley, EECS / Statistics and BIDMaP",
-        "location": "Berkeley, California, USA",
-        "url": "https://aprecruit.berkeley.edu/JPF05619",
-        "deadline": "2026-12-11",
-        "deadline_time_note": "Final deadline and full-consideration date both December 11, 2026 at 11:59 p.m. Pacific time (PST).",
-        "rank": "Ladder-rank Assistant, Associate or Full Professor (two approved positions)",
-        "tags": [
-          "AI for science",
-          "active learning",
-          "robotic experimentation",
-          "materials discovery"
-        ],
-        "fit": "The institute combines materials synthesis and robotic experiments with machine learning. The home departments seek original AI or statistical methods motivated by physical-science problems, beyond applying existing models.",
-        "qs_world_rank": 20,
         "ranking_source": "https://www.topuniversities.com/qs-top-uni-wur",
         "qs_ranking_year": 2027,
         "source": "curated",
@@ -411,7 +434,7 @@
         "org": "Hong Kong University of Science and Technology, Chemical and Biological Engineering",
         "location": "Hong Kong SAR, China",
         "url": "https://academicjobsonline.org/ajo/jobs/23970",
-        "deadline": "Open until filled; February 1 priority date has no stated year",
+        "deadline": "Open until filled; February 1 priority year unspecified; same portal as 196222",
         "fit": "Functional materials, energy conversion and storage, and green catalysis fit experimental electrocatalyst discovery. Independent externally funded research and teaching are required.",
         "tags": [
           "energy conversion",
@@ -423,8 +446,9 @@
         "qs_ranking_year": 2027,
         "ranking_source": "https://www.topuniversities.com/qs-top-uni-wur",
         "official_posting": "https://cbeapp.hkust.edu.hk/job/documents/job_20231018100532_2_FacultyCBE%2Bhiring%2BAd.pdf",
-        "verified_date": "2026-11-13",
-        "last_audited_date": "2026-11-13"
+        "verified_date": "2026-12-18",
+        "last_audited_date": "2026-12-18",
+        "deadline_time_note": "HKUST job 196222 and AJO 23970 both direct applicants to Interfolio 198245. AJO gives priority before February 1 without a year; the December 10 posting gives no date. The number of distinct vacancies is not specified."
       },
       {
         "title": "Tenure-Track Faculty Positions in Chemistry (including Assistant / Associate Professor)",
@@ -871,7 +895,7 @@
         "org": "Carnegie Mellon University, Department of Chemistry",
         "location": "Pittsburgh, Pennsylvania, USA",
         "url": "https://apply.interfolio.com/191917",
-        "deadline": "Review begins 2026-09-30; open until filled",
+        "deadline": "Interfolio listing unavailable; closure not confirmed",
         "tags": [
           "chemistry",
           "materials discovery",
@@ -879,9 +903,9 @@
           "automation"
         ],
         "source": "curated",
-        "last_audited_date": "2026-10-30",
+        "last_audited_date": "2026-12-18",
         "verified_date": "2026-10-23",
-        "audit_note": "Rechecked on 2026-10-30. Full current employer posting/date verification was limited by dynamic content or access errors; previous dates are retained as unverified, not treated as a newly confirmed deadline. Retained because closure was not confirmed.",
+        "audit_note": "Interfolio 191917 reports an unavailable or unpublished listing. The previous notice stated review from 2026-09-30 until filled. No definitive closure notice was found.",
         "audit_status": "verification_limited_retained"
       },
       {
