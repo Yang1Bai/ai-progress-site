@@ -1,0 +1,352 @@
+{
+  "date": "2026年12月18日",
+  "news": [
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "body": "Health & Bioscience",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:53:57+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "body": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "body": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "body": "",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "body": "",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "body": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "body": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T16:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "body": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "body": "Earth AI",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T21:50:44+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "body": "",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "body": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-16"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "url": "https://arxiv.org/abs/2612.27316",
+      "body": "arXiv:2612.27316v1 Announce Type: new Abstract: Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-18"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.27316v1 Announce Type: new Abstract: Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain.",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+      "url": "https://arxiv.org/abs/2612.27987",
+      "body": "arXiv:2612.27987v1 Announce Type: new Abstract: In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials sel",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-18"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.27987v1 Announce Type: new Abstract: In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials sel",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Ab initio simulation of the first-order proton-ordering transition in water ice",
+      "url": "https://arxiv.org/abs/2603.09247",
+      "body": "arXiv:2603.09247v2 Announce Type: replace Abstract: Proton ordering in water ice is a paradigmatic order-disorder transition in a locally constrained system. The ice rules constrain proton disorder to an exponentially large yet strongly correlated manifold of hydrogen-bond configurations. Within this manifold, meV-scale energy differences drive the transition from disordered ice Ih to ordered ice XI, while eV-scale barriers separate distinct configurations. These barriers hinder equilibration in experiments, and efficient sampling with the required energy accuracy remains a long-standing challenge in simulation. We address this by combining a machine learning potential with loop updates that",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-18"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2603.09247v2 Announce Type: replace Abstract: Proton ordering in water ice is a paradigmatic order-disorder transition in a locally constrained system. The ice rules constrain proton disorder to an exponentially large yet strongly correlated manifold of hydrogen-bond configurations. Within this manifold, meV-scale energy differences drive the transition from disordered ice Ih to ordered ice XI, while eV-scale barriers separate distinct configurations. These barriers hinder equilibration in experiments, and efficient sampling with the required energy accuracy remains a long-standing challenge in simulation. We address this by combining a machine learning potential with loop updates that",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Element priors and target support shape chemical transfer in materials graph networks",
+      "url": "https://arxiv.org/abs/2609.00915",
+      "body": "arXiv:2609.00915v2 Announce Type: replace Abstract: Materials graph neural networks must often transfer to chemical regions weakly represented in training data. Such transfer can rely on predefined relations among elements or supervised evidence from target-containing structures, but these pathways are usually entangled. Here, held-out-element splits and incremental target support separate their roles. Without target-containing training structures, formation-energy errors depend strongly on the element representation, particularly for H, O and F. Matched perturbations show that representation-induced sharing matters beyond input dimension or numerical form, while a label-free similarity-grap",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-18"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2609.00915v2 Announce Type: replace Abstract: Materials graph neural networks must often transfer to chemical regions weakly represented in training data. Such transfer can rely on predefined relations among elements or supervised evidence from target-containing structures, but these pathways are usually entangled. Here, held-out-element splits and incremental target support separate their roles. Without target-containing training structures, formation-energy errors depend strongly on the element representation, particularly for H, O and F. Matched perturbations show that representation-induced sharing matters beyond input dimension or numerical form, while a label-free similarity-grap",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "body": "arXiv:2612.27316v1 Announce Type: new Abstract: Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain.",
+      "url": "https://arxiv.org/abs/2612.27316"
+    },
+    {
+      "title": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+      "body": "arXiv:2612.27987v1 Announce Type: new Abstract: In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials sel",
+      "url": "https://arxiv.org/abs/2612.27987"
+    },
+    {
+      "title": "Ab initio simulation of the first-order proton-ordering transition in water ice",
+      "body": "arXiv:2603.09247v2 Announce Type: replace Abstract: Proton ordering in water ice is a paradigmatic order-disorder transition in a locally constrained system. The ice rules constrain proton disorder to an exponentially large yet strongly correlated manifold of hydrogen-bond configurations. Within this manifold, meV-scale energy differences drive the transition from disordered ice Ih to ordered ice XI, while eV-scale barriers separate distinct configurations. These barriers hinder equilibration in experiments, and efficient sampling with the required energy accuracy remains a long-standing challenge in simulation. We address this by combining a machine learning potential with loop updates that",
+      "url": "https://arxiv.org/abs/2603.09247"
+    },
+    {
+      "title": "Element priors and target support shape chemical transfer in materials graph networks",
+      "body": "arXiv:2609.00915v2 Announce Type: replace Abstract: Materials graph neural networks must often transfer to chemical regions weakly represented in training data. Such transfer can rely on predefined relations among elements or supervised evidence from target-containing structures, but these pathways are usually entangled. Here, held-out-element splits and incremental target support separate their roles. Without target-containing training structures, formation-energy errors depend strongly on the element representation, particularly for H, O and F. Matched perturbations show that representation-induced sharing matters beyond input dimension or numerical form, while a label-free similarity-grap",
+      "url": "https://arxiv.org/abs/2609.00915"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-18T17:18:48.872555+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 68
+    }
+  ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 4,
+    "leader_count": 0,
+    "science_count": 4
+  }
+}

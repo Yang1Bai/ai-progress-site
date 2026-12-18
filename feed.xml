@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-17T17:35:05Z</updated>
+  <updated>2026-12-18T17:18:50Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月17日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-17.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-17.html</id>
-    <updated>2026-12-17T17:35:05Z</updated>
+    <title>每日汇总 2026年12月18日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-18.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-18.html</id>
+    <updated>2026-12-18T17:18:50Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>Health &amp; Bioscience…</title>
+    <link href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"/>
+    <id>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary>Health &amp; Bioscience</summary>
+  </entry>
+  <entry>
+    <title>The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct c…</title>
+    <link href="https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"/>
+    <id>https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary>The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.</summary>
+  </entry>
+  <entry>
+    <title>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see …</title>
+    <link href="https://openai.com/index/introducing-gpt-live-1-2"/>
+    <id>https://openai.com/index/introducing-gpt-live-1-2</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"/>
+    <id>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/qwen4-harness-adapters"/>
+    <id>https://huggingface.co/blog/qwen4-harness-adapters</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/allenai/molmo3-vllm"/>
+    <id>https://huggingface.co/blog/allenai/molmo3-vllm</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"/>
+    <id>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary></summary>
   </entry>
   <entry>
     <title>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The …</title>
     <link href="https://openai.com/index/global-post-election-report"/>
     <id>https://openai.com/index/global-post-election-report</id>
-    <updated>2026-12-17T17:35:05Z</updated>
+    <updated>2026-12-18T17:18:50Z</updated>
     <summary>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</summary>
+  </entry>
+  <entry>
+    <title>AI models tend to write out all their calculations during training, but a new me…</title>
+    <link href="https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"/>
+    <id>https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</id>
+    <updated>2026-12-18T17:18:50Z</updated>
+    <summary>AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.</summary>
   </entry>
   <entry>
     <title>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativ…</title>
     <link href="https://openai.com/business/customer-stories/perfectted"/>
     <id>https://openai.com/business/customer-stories/perfectted</id>
-    <updated>2026-12-17T17:35:05Z</updated>
+    <updated>2026-12-18T17:18:50Z</updated>
     <summary>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/mapping-evaluation-ecosystem"/>
-    <id>https://huggingface.co/blog/mapping-evaluation-ecosystem</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/smolswarm"/>
-    <id>https://huggingface.co/blog/smolswarm</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>Earth AI…</title>
-    <link href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"/>
-    <id>https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary>Earth AI</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"/>
-    <id>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI…</title>
-    <link href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
-    <id>https://openai.com/business/customer-stories/deutsche-telekom-iaw</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</summary>
-  </entry>
-  <entry>
-    <title>Brex is testing Daybreak in application security. Its Head of Trust shares what …</title>
-    <link href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"/>
-    <id>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
-    <id>https://huggingface.co/blog/tokenizers-v1-release</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>Algorithms &amp; Theory…</title>
-    <link href="https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"/>
-    <id>https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/</id>
-    <updated>2026-12-17T17:35:05Z</updated>
-    <summary>Algorithms &amp; Theory</summary>
   </entry>
 </feed>

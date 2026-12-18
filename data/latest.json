@@ -1,6 +1,97 @@
 {
-  "date": "2026年12月17日",
+  "date": "2026年12月18日",
   "news": [
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "body": "Health & Bioscience",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:53:57+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "body": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "body": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "body": "",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "body": "",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "body": "",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -10,6 +101,19 @@
       "source": "OpenAI",
       "tags": [
         "OpenAI",
+        "2026-12-17"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "body": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T16:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
         "2026-12-17"
       ],
       "importance": "normal"
@@ -91,200 +195,78 @@
         "2026-12-16"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "body": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-16"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "body": "",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-16"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-      "body": "Algorithms & Theory",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T20:59:00+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-15"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "body": "",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-15"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "body": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-15"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "body": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-15"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "body": "",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T15:47:52+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-15"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "body": "",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15T15:13:08+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-15"
-      ],
-      "importance": "normal"
     }
   ],
   "papers": [
     {
-      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
-      "url": "https://arxiv.org/abs/2612.26436",
-      "body": "arXiv:2612.26436v1 Announce Type: new Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T00:00:00-05:00",
+      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "url": "https://arxiv.org/abs/2612.27316",
+      "body": "arXiv:2612.27316v1 Announce Type: new Abstract: Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.26436v1 Announce Type: new Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training",
+      "summary": "arXiv:2612.27316v1 Announce Type: new Abstract: Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain.",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
-      "url": "https://arxiv.org/abs/2612.26868",
-      "body": "arXiv:2612.26868v1 Announce Type: new Abstract: Grain-boundary (GB) migration during deformation is typically inferred from changes in average grain size, which obscure the kinetics of individual GBs. Here, we introduce a machine-learning-assisted framework integrating GB segmentation, temporal tracking, and image registration to quantify GB migration directly from in situ transmission electron microscopy (TEM) videos. Analysis of over 5,500 GB tracks in nanocrystalline Ni and Al films reveals that, during loading transients, GB migration velocities in Ni decrease with decreasing strain rate and increase upon reloading, whereas those in Al remain comparatively constant. GBs in the coarser-gr",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T00:00:00-05:00",
+      "title": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+      "url": "https://arxiv.org/abs/2612.27987",
+      "body": "arXiv:2612.27987v1 Announce Type: new Abstract: In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials sel",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.26868v1 Announce Type: new Abstract: Grain-boundary (GB) migration during deformation is typically inferred from changes in average grain size, which obscure the kinetics of individual GBs. Here, we introduce a machine-learning-assisted framework integrating GB segmentation, temporal tracking, and image registration to quantify GB migration directly from in situ transmission electron microscopy (TEM) videos. Analysis of over 5,500 GB tracks in nanocrystalline Ni and Al films reveals that, during loading transients, GB migration velocities in Ni decrease with decreasing strain rate and increase upon reloading, whereas those in Al remain comparatively constant. GBs in the coarser-gr",
+      "summary": "arXiv:2612.27987v1 Announce Type: new Abstract: In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials sel",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Reusable density control for inverse materials design with autoregressive models",
-      "url": "https://arxiv.org/abs/2612.25489",
-      "body": "arXiv:2612.25489v1 Announce Type: cross Abstract: Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candi",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T00:00:00-05:00",
+      "title": "Ab initio simulation of the first-order proton-ordering transition in water ice",
+      "url": "https://arxiv.org/abs/2603.09247",
+      "body": "arXiv:2603.09247v2 Announce Type: replace Abstract: Proton ordering in water ice is a paradigmatic order-disorder transition in a locally constrained system. The ice rules constrain proton disorder to an exponentially large yet strongly correlated manifold of hydrogen-bond configurations. Within this manifold, meV-scale energy differences drive the transition from disordered ice Ih to ordered ice XI, while eV-scale barriers separate distinct configurations. These barriers hinder equilibration in experiments, and efficient sampling with the required energy accuracy remains a long-standing challenge in simulation. We address this by combining a machine learning potential with loop updates that",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.25489v1 Announce Type: cross Abstract: Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candi",
+      "summary": "arXiv:2603.09247v2 Announce Type: replace Abstract: Proton ordering in water ice is a paradigmatic order-disorder transition in a locally constrained system. The ice rules constrain proton disorder to an exponentially large yet strongly correlated manifold of hydrogen-bond configurations. Within this manifold, meV-scale energy differences drive the transition from disordered ice Ih to ordered ice XI, while eV-scale barriers separate distinct configurations. These barriers hinder equilibration in experiments, and efficient sampling with the required energy accuracy remains a long-standing challenge in simulation. We address this by combining a machine learning potential with loop updates that",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
-      "url": "https://arxiv.org/abs/2612.25761",
-      "body": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials sys",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T00:00:00-05:00",
+      "title": "Element priors and target support shape chemical transfer in materials graph networks",
+      "url": "https://arxiv.org/abs/2609.00915",
+      "body": "arXiv:2609.00915v2 Announce Type: replace Abstract: Materials graph neural networks must often transfer to chemical regions weakly represented in training data. Such transfer can rely on predefined relations among elements or supervised evidence from target-containing structures, but these pathways are usually entangled. Here, held-out-element splits and incremental target support separate their roles. Without target-containing training structures, formation-energy errors depend strongly on the element representation, particularly for H, O and F. Matched perturbations show that representation-induced sharing matters beyond input dimension or numerical form, while a label-free similarity-grap",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials sys",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Deep-learning-based direct imaging from coherent diffraction patterns",
-      "url": "https://arxiv.org/abs/2611.39181",
-      "body": "arXiv:2611.39181v2 Announce Type: replace-cross Abstract: Seeing how a single nanoparticle changes within picoseconds requires snapshots taken with ultrashort X-ray pulses. Time-resolved coherent diffraction imaging (CDI) at X-ray free-electron lasers (XFELs) captures such snapshots, but only as diffraction patterns whose phases are lost. Retrieving these phases still relies heavily on human effort, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs real-space images from diffraction patterns in a single step, together with Diffraction model V2, a physics model that generates re",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-17"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2611.39181v2 Announce Type: replace-cross Abstract: Seeing how a single nanoparticle changes within picoseconds requires snapshots taken with ultrashort X-ray pulses. Time-resolved coherent diffraction imaging (CDI) at X-ray free-electron lasers (XFELs) captures such snapshots, but only as diffraction patterns whose phases are lost. Retrieving these phases still relies heavily on human effort, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs real-space images from diffraction patterns in a single step, together with Diffraction model V2, a physics model that generates re",
+      "summary": "arXiv:2609.00915v2 Announce Type: replace Abstract: Materials graph neural networks must often transfer to chemical regions weakly represented in training data. Such transfer can rely on predefined relations among elements or supervised evidence from target-containing structures, but these pathways are usually entangled. Here, held-out-element splits and incremental target support separate their roles. Without target-containing training structures, formation-energy errors depend strongly on the element representation, particularly for H, O and F. Matched perturbations show that representation-induced sharing matters beyond input dimension or numerical form, while a label-free similarity-grap",
       "authors": "作者见原文",
       "is_week_pick": false
     }
@@ -295,33 +277,28 @@
   "conferences": [],
   "science": [
     {
-      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
-      "body": "arXiv:2612.26436v1 Announce Type: new Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training",
-      "url": "https://arxiv.org/abs/2612.26436"
+      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "body": "arXiv:2612.27316v1 Announce Type: new Abstract: Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain.",
+      "url": "https://arxiv.org/abs/2612.27316"
     },
     {
-      "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
-      "body": "arXiv:2612.26868v1 Announce Type: new Abstract: Grain-boundary (GB) migration during deformation is typically inferred from changes in average grain size, which obscure the kinetics of individual GBs. Here, we introduce a machine-learning-assisted framework integrating GB segmentation, temporal tracking, and image registration to quantify GB migration directly from in situ transmission electron microscopy (TEM) videos. Analysis of over 5,500 GB tracks in nanocrystalline Ni and Al films reveals that, during loading transients, GB migration velocities in Ni decrease with decreasing strain rate and increase upon reloading, whereas those in Al remain comparatively constant. GBs in the coarser-gr",
-      "url": "https://arxiv.org/abs/2612.26868"
+      "title": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+      "body": "arXiv:2612.27987v1 Announce Type: new Abstract: In this work, we use two tabular foundation models, TabPFN-3.5 and EpICL, as surrogates for multi-objective Bayesian optimization in materials design. By combining these models with the embeddings of three universal interatomic potentials, we exploit pre-training both in representing the materials and in predicting their properties. With EpICL, we estimated the epistemic and aleatoric contributions to the predictive uncertainty separately and used the former to identify materials whose evaluation might extend the Pareto front. We considered 12 problems for which the Pareto fronts were known a priori. After 50 iterations with three materials sel",
+      "url": "https://arxiv.org/abs/2612.27987"
     },
     {
-      "title": "Reusable density control for inverse materials design with autoregressive models",
-      "body": "arXiv:2612.25489v1 Announce Type: cross Abstract: Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candi",
-      "url": "https://arxiv.org/abs/2612.25489"
+      "title": "Ab initio simulation of the first-order proton-ordering transition in water ice",
+      "body": "arXiv:2603.09247v2 Announce Type: replace Abstract: Proton ordering in water ice is a paradigmatic order-disorder transition in a locally constrained system. The ice rules constrain proton disorder to an exponentially large yet strongly correlated manifold of hydrogen-bond configurations. Within this manifold, meV-scale energy differences drive the transition from disordered ice Ih to ordered ice XI, while eV-scale barriers separate distinct configurations. These barriers hinder equilibration in experiments, and efficient sampling with the required energy accuracy remains a long-standing challenge in simulation. We address this by combining a machine learning potential with loop updates that",
+      "url": "https://arxiv.org/abs/2603.09247"
     },
     {
-      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
-      "body": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials sys",
-      "url": "https://arxiv.org/abs/2612.25761"
-    },
-    {
-      "title": "Deep-learning-based direct imaging from coherent diffraction patterns",
-      "body": "arXiv:2611.39181v2 Announce Type: replace-cross Abstract: Seeing how a single nanoparticle changes within picoseconds requires snapshots taken with ultrashort X-ray pulses. Time-resolved coherent diffraction imaging (CDI) at X-ray free-electron lasers (XFELs) captures such snapshots, but only as diffraction patterns whose phases are lost. Retrieving these phases still relies heavily on human effort, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs real-space images from diffraction patterns in a single step, together with Diffraction model V2, a physics model that generates re",
-      "url": "https://arxiv.org/abs/2611.39181"
+      "title": "Element priors and target support shape chemical transfer in materials graph networks",
+      "body": "arXiv:2609.00915v2 Announce Type: replace Abstract: Materials graph neural networks must often transfer to chemical regions weakly represented in training data. Such transfer can rely on predefined relations among elements or supervised evidence from target-containing structures, but these pathways are usually entangled. Here, held-out-element splits and incremental target support separate their roles. Without target-containing training structures, formation-energy errors depend strongly on the element representation, particularly for H, O and F. Matched perturbations show that representation-induced sharing matters beyond input dimension or numerical form, while a label-free similarity-grap",
+      "url": "https://arxiv.org/abs/2609.00915"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-17T17:35:03.324627+00:00",
+  "fetched_at": "2026-12-18T17:18:48.872555+00:00",
   "sources": [
     {
       "source": "OpenAI",
@@ -333,13 +310,13 @@
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 11
+      "items": 12
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "Google Research",
@@ -363,13 +340,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 84
+      "items": 68
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 5,
+    "paper_count": 4,
     "leader_count": 0,
-    "science_count": 5
+    "science_count": 4
   }
 }
