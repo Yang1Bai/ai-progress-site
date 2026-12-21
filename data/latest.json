@@ -1,6 +1,71 @@
 {
-  "date": "2026年12月20日",
+  "date": "2026年12月21日",
   "news": [
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "body": "",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "body": "",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "body": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "body": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -93,14 +158,14 @@
       "importance": "normal"
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "body": "",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "body": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "date": "2026-12-18",
-      "published_at": "2026-12-18T05:00:13+00:00",
-      "source": "Hugging Face",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI",
       "tags": [
-        "Hugging Face",
+        "OpenAI",
         "2026-12-18"
       ],
       "importance": "normal"
@@ -130,99 +195,192 @@
         "2026-12-18"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "body": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "body": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "body": "",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "body": "",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-17"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "body": "",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-17"
-      ],
-      "importance": "normal"
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "title": "Deep machine learning interatomic potential for vanadium oxide",
+      "url": "https://arxiv.org/abs/2612.29459",
+      "body": "arXiv:2612.29459v1 Announce Type: new Abstract: Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expande",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.29459v1 Announce Type: new Abstract: Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expande",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "A machine-learned potential for charged defects in chalcogenide semiconductors",
+      "url": "https://arxiv.org/abs/2612.29862",
+      "body": "arXiv:2612.29862v1 Announce Type: new Abstract: Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.29862v1 Announce Type: new Abstract: Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
+      "url": "https://arxiv.org/abs/2612.30008",
+      "body": "arXiv:2612.30008v1 Announce Type: new Abstract: Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamilto",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.30008v1 Announce Type: new Abstract: Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamilto",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials",
+      "url": "https://arxiv.org/abs/2612.30420",
+      "body": "arXiv:2612.30420v1 Announce Type: new Abstract: We design spinodoid metamaterials inversely for fatigue resistance, using an improved Bayesian optimization (BO) framework for the small-data regime. Their smooth, bone-like morphologies vary widely within a design space that is only 4D, which makes them attractive for inverse design. Fatigue resistance is assessed by a ranking parameter based on fatigue indicator parameters, which is expensive to evaluate and thus calls for a data-efficient approach. To quantify the data efficiency of the BO, we compare it on 53 design goals with a global approach that trains a neural-network surrogate once and reuses it to solve any design goal. The BO design",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.30420v1 Announce Type: new Abstract: We design spinodoid metamaterials inversely for fatigue resistance, using an improved Bayesian optimization (BO) framework for the small-data regime. Their smooth, bone-like morphologies vary widely within a design space that is only 4D, which makes them attractive for inverse design. Fatigue resistance is assessed by a ranking parameter based on fatigue indicator parameters, which is expensive to evaluate and thus calls for a data-efficient approach. To quantify the data efficiency of the BO, we compare it on 53 design goals with a global approach that trains a neural-network surrogate once and reuses it to solve any design goal. The BO design",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+      "url": "https://arxiv.org/abs/2612.30432",
+      "body": "arXiv:2612.30432v1 Announce Type: cross Abstract: Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train th",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.30432v1 Announce Type: cross Abstract: Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train th",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption",
+      "url": "https://arxiv.org/abs/2612.31263",
+      "body": "arXiv:2612.31263v1 Announce Type: cross Abstract: Broadband low-frequency acoustic absorption is a fundamental challenge in underwater acoustic coating design due to the long wavelengths involved. While prior work has optimized the geometry of resonant inclusions, joint optimization of matrix viscoelastic behavior and inclusion geometry remains largely unexplored. We propose an inverse design framework that couples fractional Zener constitutive parameters with void geometry in polyurethane matrix composites. A finite element model, accelerated by a deep neural network surrogate was combined with a genetic algorithm to identify a hypothetical viscoelastic property target together with its opt",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.31263v1 Announce Type: cross Abstract: Broadband low-frequency acoustic absorption is a fundamental challenge in underwater acoustic coating design due to the long wavelengths involved. While prior work has optimized the geometry of resonant inclusions, joint optimization of matrix viscoelastic behavior and inclusion geometry remains largely unexplored. We propose an inverse design framework that couples fractional Zener constitutive parameters with void geometry in polyurethane matrix composites. A finite element model, accelerated by a deep neural network surrogate was combined with a genetic algorithm to identify a hypothetical viscoelastic property target together with its opt",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+      "url": "https://arxiv.org/abs/2612.25761",
+      "body": "arXiv:2612.25761v2 Announce Type: replace-cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic mater",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-21"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.25761v2 Announce Type: replace-cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic mater",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [],
+  "science": [
+    {
+      "title": "Deep machine learning interatomic potential for vanadium oxide",
+      "body": "arXiv:2612.29459v1 Announce Type: new Abstract: Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expande",
+      "url": "https://arxiv.org/abs/2612.29459"
+    },
+    {
+      "title": "A machine-learned potential for charged defects in chalcogenide semiconductors",
+      "body": "arXiv:2612.29862v1 Announce Type: new Abstract: Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting",
+      "url": "https://arxiv.org/abs/2612.29862"
+    },
+    {
+      "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
+      "body": "arXiv:2612.30008v1 Announce Type: new Abstract: Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamilto",
+      "url": "https://arxiv.org/abs/2612.30008"
+    },
+    {
+      "title": "Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials",
+      "body": "arXiv:2612.30420v1 Announce Type: new Abstract: We design spinodoid metamaterials inversely for fatigue resistance, using an improved Bayesian optimization (BO) framework for the small-data regime. Their smooth, bone-like morphologies vary widely within a design space that is only 4D, which makes them attractive for inverse design. Fatigue resistance is assessed by a ranking parameter based on fatigue indicator parameters, which is expensive to evaluate and thus calls for a data-efficient approach. To quantify the data efficiency of the BO, we compare it on 53 design goals with a global approach that trains a neural-network surrogate once and reuses it to solve any design goal. The BO design",
+      "url": "https://arxiv.org/abs/2612.30420"
+    },
+    {
+      "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+      "body": "arXiv:2612.30432v1 Announce Type: cross Abstract: Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train th",
+      "url": "https://arxiv.org/abs/2612.30432"
+    },
+    {
+      "title": "Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption",
+      "body": "arXiv:2612.31263v1 Announce Type: cross Abstract: Broadband low-frequency acoustic absorption is a fundamental challenge in underwater acoustic coating design due to the long wavelengths involved. While prior work has optimized the geometry of resonant inclusions, joint optimization of matrix viscoelastic behavior and inclusion geometry remains largely unexplored. We propose an inverse design framework that couples fractional Zener constitutive parameters with void geometry in polyurethane matrix composites. A finite element model, accelerated by a deep neural network surrogate was combined with a genetic algorithm to identify a hypothetical viscoelastic property target together with its opt",
+      "url": "https://arxiv.org/abs/2612.31263"
+    }
+  ],
   "content_mode": "public",
-  "fetched_at": "2026-12-20T16:44:07.917137+00:00",
+  "fetched_at": "2026-12-21T20:43:50.222565+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 22
+      "items": 18
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 12
+      "items": 13
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "Google Research",
@@ -246,13 +404,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 0
+      "items": 70
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 0,
+    "paper_count": 7,
     "leader_count": 0,
-    "science_count": 0
+    "science_count": 6
   }
 }

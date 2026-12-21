@@ -5,83 +5,83 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-20T16:44:09Z</updated>
+  <updated>2026-12-21T20:43:51Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月20日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-20.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-20.html</id>
-    <updated>2026-12-20T16:44:09Z</updated>
+    <title>每日汇总 2026年12月21日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-21.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-21.html</id>
+    <updated>2026-12-21T20:43:51Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"/>
+    <id>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</id>
+    <updated>2026-12-21T20:43:51Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"/>
+    <id>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</id>
+    <updated>2026-12-21T20:43:51Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>OpenAI Voyager is a new program giving companies and researchers access to the n…</title>
+    <link href="https://openai.com/index/voyager"/>
+    <id>https://openai.com/index/voyager</id>
+    <updated>2026-12-21T20:43:51Z</updated>
+    <summary>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
+  </entry>
+  <entry>
+    <title>In two preprints, physicists describe how GPT-Ada helped them model an accelerat…</title>
+    <link href="https://openai.com/index/gpt-ada-physics"/>
+    <id>https://openai.com/index/gpt-ada-physics</id>
+    <updated>2026-12-21T20:43:51Z</updated>
+    <summary>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with th…</title>
+    <link href="https://openai.com/index/next-generation-game-development"/>
+    <id>https://openai.com/index/next-generation-game-development</id>
+    <updated>2026-12-21T20:43:51Z</updated>
+    <summary>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</summary>
   </entry>
   <entry>
     <title>Machine Intelligence…</title>
     <link href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"/>
     <id>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</id>
-    <updated>2026-12-20T16:44:09Z</updated>
+    <updated>2026-12-21T20:43:51Z</updated>
     <summary>Machine Intelligence</summary>
   </entry>
   <entry>
     <title>Algorithms &amp; Theory…</title>
     <link href="https://research.google/blog/mathematical-proof-discovery-with-gemini/"/>
     <id>https://research.google/blog/mathematical-proof-discovery-with-gemini/</id>
-    <updated>2026-12-20T16:44:09Z</updated>
+    <updated>2026-12-21T20:43:51Z</updated>
     <summary>Algorithms &amp; Theory</summary>
   </entry>
   <entry>
     <title>Health &amp; Bioscience…</title>
     <link href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"/>
     <id>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</id>
-    <updated>2026-12-20T16:44:09Z</updated>
+    <updated>2026-12-21T20:43:51Z</updated>
     <summary>Health &amp; Bioscience</summary>
   </entry>
   <entry>
     <title>OpenAI measures human oversight in AI research, tracking the decisions Codex mak…</title>
     <link href="https://openai.com/index/human-oversight-of-ai-research"/>
     <id>https://openai.com/index/human-oversight-of-ai-research</id>
-    <updated>2026-12-20T16:44:09Z</updated>
+    <updated>2026-12-21T20:43:51Z</updated>
     <summary>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</summary>
   </entry>
   <entry>
     <title>The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct c…</title>
     <link href="https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"/>
     <id>https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</id>
-    <updated>2026-12-20T16:44:09Z</updated>
+    <updated>2026-12-21T20:43:51Z</updated>
     <summary>The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.</summary>
-  </entry>
-  <entry>
-    <title>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, se…</title>
-    <link href="https://openai.com/index/how-we-built-intelligent-ui"/>
-    <id>https://openai.com/index/how-we-built-intelligent-ui</id>
-    <updated>2026-12-20T16:44:09Z</updated>
-    <summary>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</summary>
-  </entry>
-  <entry>
-    <title>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see …</title>
-    <link href="https://openai.com/index/introducing-gpt-live-1-2"/>
-    <id>https://openai.com/index/introducing-gpt-live-1-2</id>
-    <updated>2026-12-20T16:44:09Z</updated>
-    <summary>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
-  </entry>
-  <entry>
-    <title>…</title>
-    <link href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"/>
-    <id>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</id>
-    <updated>2026-12-20T16:44:09Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>Abundance Wealth Counselors leverages AI to automate paperwork, build custom too…</title>
-    <link href="https://openai.com/business/customer-stories/abundance-wealth-counselors"/>
-    <id>https://openai.com/business/customer-stories/abundance-wealth-counselors</id>
-    <updated>2026-12-20T16:44:09Z</updated>
-    <summary>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</summary>
-  </entry>
-  <entry>
-    <title>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 …</title>
-    <link href="https://openai.com/business/customer-stories/qodo"/>
-    <id>https://openai.com/business/customer-stories/qodo</id>
-    <updated>2026-12-20T16:44:09Z</updated>
-    <summary>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</summary>
   </entry>
 </feed>
