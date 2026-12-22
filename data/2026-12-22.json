@@ -1,0 +1,506 @@
+{
+  "date": "2026年12月22日",
+  "news": [
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "body": "Machine Intelligence",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T15:57:40+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "body": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T05:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "body": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "body": "",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "body": "",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "body": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "body": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "body": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "body": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "body": "Machine Intelligence",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T22:05:00+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "body": "Algorithms & Theory",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T19:40:00+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "body": "Health & Bioscience",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:53:57+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "body": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "body": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-18"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials",
+      "url": "https://arxiv.org/abs/2612.31586",
+      "body": "arXiv:2612.31586v1 Announce Type: new Abstract: Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defec",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.31586v1 Announce Type: new Abstract: Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defec",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
+      "url": "https://arxiv.org/abs/2612.32238",
+      "body": "arXiv:2612.32238v1 Announce Type: new Abstract: In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal h",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.32238v1 Announce Type: new Abstract: In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal h",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Rank-optimal, spectrally controlled implicit neural representations of EBSD enable indexing-free subgrain analysis",
+      "url": "https://arxiv.org/abs/2612.34114",
+      "body": "arXiv:2612.34114v1 Announce Type: new Abstract: Tensor-factorized implicit neural representations (TF-INR) of electron backscatter diffraction (EBSD) scans were recently introduced to provide continuous, differentiable descriptions of diffraction patterns, enabling microstructural analysis beyond the discrete measurement grid. The original representations relied on manual selection of the factorization rank, were prone to spurious high-frequency fluctuations in their diffraction-gradient fields, and allowed only qualitative analysis of these fields. Here, we introduce a procedure based on principal component analysis (PCA) that determines the optimal rank before neural training and incorpora",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.34114v1 Announce Type: new Abstract: Tensor-factorized implicit neural representations (TF-INR) of electron backscatter diffraction (EBSD) scans were recently introduced to provide continuous, differentiable descriptions of diffraction patterns, enabling microstructural analysis beyond the discrete measurement grid. The original representations relied on manual selection of the factorization rank, were prone to spurious high-frequency fluctuations in their diffraction-gradient fields, and allowed only qualitative analysis of these fields. Here, we introduce a procedure based on principal component analysis (PCA) that determines the optimal rank before neural training and incorpora",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Ab initio learning of electronic ground states and responses",
+      "url": "https://arxiv.org/abs/2612.34181",
+      "body": "arXiv:2612.34181v1 Announce Type: new Abstract: Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the gover",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.34181v1 Announce Type: new Abstract: Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the gover",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
+      "url": "https://arxiv.org/abs/2612.34393",
+      "body": "arXiv:2612.34393v1 Announce Type: new Abstract: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.34393v1 Announce Type: new Abstract: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "A unifying approach to generative denoising and classical and quantum annealing",
+      "url": "https://arxiv.org/abs/2612.35169",
+      "body": "arXiv:2612.35169v1 Announce Type: new Abstract: Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the ",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.35169v1 Announce Type: new Abstract: Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "body": "arXiv:2612.31364v1 Announce Type: cross Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.31364v1 Announce Type: cross Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation",
+      "url": "https://arxiv.org/abs/2612.31873",
+      "body": "arXiv:2612.31873v1 Announce Type: cross Abstract: Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source dist",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.31873v1 Announce Type: cross Abstract: Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source dist",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials",
+      "url": "https://arxiv.org/abs/2612.34559",
+      "body": "arXiv:2612.34559v1 Announce Type: cross Abstract: Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural netwo",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.34559v1 Announce Type: cross Abstract: Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural netwo",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Universal Stability of Ga Split Vacancies across \\alpha-, \\beta-, and \\kappa-Ga2O3 Polymorphs: A Machine-Learning Accelerated Study",
+      "url": "https://arxiv.org/abs/2605.28743",
+      "body": "arXiv:2605.28743v2 Announce Type: replace Abstract: Split Ga vacancies are the dominant native acceptor in $\\beta$-$Ga_2O_3$; however, their role in $\\alpha$ and $\\kappa$ phases has been largely overlooked or assumed to be unfavorable. A detailed understanding of these defects is critical for tailoring the electrical conductivity and optical properties and optimising $Ga_2O_3$-based devices. In this work, we used machine learning interatomic potentials (MLIPs) to accelerate the discovery of non-local defect reconstructions, followed by HSE06 hybrid DFT to accurately quantify defect properties of single vacancy $V_{\\text{Ga}}$, split vacancy $V_{\\text{Ga}}^{\\text{i}}$ and substitutional donor",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2605.28743v2 Announce Type: replace Abstract: Split Ga vacancies are the dominant native acceptor in $\\beta$-$Ga_2O_3$; however, their role in $\\alpha$ and $\\kappa$ phases has been largely overlooked or assumed to be unfavorable. A detailed understanding of these defects is critical for tailoring the electrical conductivity and optical properties and optimising $Ga_2O_3$-based devices. In this work, we used machine learning interatomic potentials (MLIPs) to accelerate the discovery of non-local defect reconstructions, followed by HSE06 hybrid DFT to accurately quantify defect properties of single vacancy $V_{\\text{Ga}}$, split vacancy $V_{\\text{Ga}}^{\\text{i}}$ and substitutional donor",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Soft and chiral phonons in the chiral phase of K3NiO2",
+      "url": "https://arxiv.org/abs/2608.21025",
+      "body": "arXiv:2608.21025v2 Announce Type: replace Abstract: Raman scattering measurements confirmed the theoretical prediction that the structural phase transition from the achiral tetragonal to the chiral tetragonal phase, which occurs near 400 K, is induced by a doubly degenerate soft phonon at the Z point of the Brillouin zone. In the low-temperature chiral phase, the soft mode activates in Raman spectra, splits into two components with A1 and B2 symmetries and harden with cooling according to Cochrans law. Lattice dynamics were calculated using both DFT and machine learning interatomic potential in both crystal phases, which allowed us to determine the angular momenta of chiral phonons in indivi",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2608.21025v2 Announce Type: replace Abstract: Raman scattering measurements confirmed the theoretical prediction that the structural phase transition from the achiral tetragonal to the chiral tetragonal phase, which occurs near 400 K, is induced by a doubly degenerate soft phonon at the Z point of the Brillouin zone. In the low-temperature chiral phase, the soft mode activates in Raman spectra, splits into two components with A1 and B2 symmetries and harden with cooling according to Cochrans law. Lattice dynamics were calculated using both DFT and machine learning interatomic potential in both crystal phases, which allowed us to determine the angular momenta of chiral phonons in indivi",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Origins and limits of chemical extrapolation in materials graph neural networks",
+      "url": "https://arxiv.org/abs/2609.00915",
+      "body": "arXiv:2609.00915v3 Announce Type: replace Abstract: Graph neural networks can sometimes extrapolate surprisingly well to new chemistry yet fail severely in other cases, leaving the origins and limits of chemical generalization unclear. To understand what drives and constrains this extrapolation, we study representative leave-one-element-out tasks of varying difficulty. Manipulating element representations at zero shot shows that successful extrapolation relies largely on predefined human chemical priors that induce parameter sharing across elements. Conversely, where zero-shot extrapolation fails, even richer descriptors or oracle-like pretrained embeddings leave large errors, exposing a fun",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-22"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2609.00915v3 Announce Type: replace Abstract: Graph neural networks can sometimes extrapolate surprisingly well to new chemistry yet fail severely in other cases, leaving the origins and limits of chemical generalization unclear. To understand what drives and constrains this extrapolation, we study representative leave-one-element-out tasks of varying difficulty. Manipulating element representations at zero shot shows that successful extrapolation relies largely on predefined human chemical priors that induce parameter sharing across elements. Conversely, where zero-shot extrapolation fails, even richer descriptors or oracle-like pretrained embeddings leave large errors, exposing a fun",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials",
+      "body": "arXiv:2612.31586v1 Announce Type: new Abstract: Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defec",
+      "url": "https://arxiv.org/abs/2612.31586"
+    },
+    {
+      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
+      "body": "arXiv:2612.32238v1 Announce Type: new Abstract: In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal h",
+      "url": "https://arxiv.org/abs/2612.32238"
+    },
+    {
+      "title": "Rank-optimal, spectrally controlled implicit neural representations of EBSD enable indexing-free subgrain analysis",
+      "body": "arXiv:2612.34114v1 Announce Type: new Abstract: Tensor-factorized implicit neural representations (TF-INR) of electron backscatter diffraction (EBSD) scans were recently introduced to provide continuous, differentiable descriptions of diffraction patterns, enabling microstructural analysis beyond the discrete measurement grid. The original representations relied on manual selection of the factorization rank, were prone to spurious high-frequency fluctuations in their diffraction-gradient fields, and allowed only qualitative analysis of these fields. Here, we introduce a procedure based on principal component analysis (PCA) that determines the optimal rank before neural training and incorpora",
+      "url": "https://arxiv.org/abs/2612.34114"
+    },
+    {
+      "title": "Ab initio learning of electronic ground states and responses",
+      "body": "arXiv:2612.34181v1 Announce Type: new Abstract: Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the gover",
+      "url": "https://arxiv.org/abs/2612.34181"
+    },
+    {
+      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
+      "body": "arXiv:2612.34393v1 Announce Type: new Abstract: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an",
+      "url": "https://arxiv.org/abs/2612.34393"
+    },
+    {
+      "title": "A unifying approach to generative denoising and classical and quantum annealing",
+      "body": "arXiv:2612.35169v1 Announce Type: new Abstract: Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the ",
+      "url": "https://arxiv.org/abs/2612.35169"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-22T18:40:50.341397+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 17
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 9
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 131
+    }
+  ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 12,
+    "leader_count": 0,
+    "science_count": 6
+  }
+}
