@@ -1,6 +1,58 @@
 {
-  "date": "2026年12月22日",
+  "date": "2026年12月23日",
   "news": [
+    {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "body": "General Science",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T15:21:10+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "body": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T09:40:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "body": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "body": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Embedding-free topic discovery in Google Shopping",
       "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -10,6 +62,32 @@
       "source": "Google Research",
       "tags": [
         "Google Research",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "body": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T15:15:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
         "2026-12-22"
       ],
       "importance": "normal"
@@ -106,19 +184,6 @@
       "importance": "normal"
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "body": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-21"
-      ],
-      "importance": "normal"
-    },
-    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "body": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -130,287 +195,132 @@
         "2026-12-21"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "body": "Machine Intelligence",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T22:05:00+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Mathematical proof discovery with Gemini",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "body": "Algorithms & Theory",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T19:40:00+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "body": "Health & Bioscience",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T16:53:57+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "body": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T11:30:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-18"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "body": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T11:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-18"
-      ],
-      "importance": "normal"
     }
   ],
   "papers": [
     {
-      "title": "A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials",
-      "url": "https://arxiv.org/abs/2612.31586",
-      "body": "arXiv:2612.31586v1 Announce Type: new Abstract: Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defec",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
+      "title": "Phase-field modeling with a neural-network Landau functional links domain-wall diversity to heterogeneous switching in hafnia",
+      "url": "https://arxiv.org/abs/2612.36276",
+      "body": "arXiv:2612.36276v1 Announce Type: new Abstract: Ferroelectricity in HfO$_2$ involves coupled polar, antipolar, and tetragonal distortions, which can be accurately captured by a neural-network (NN) Landau potential trained on a large dataset of HfO$_2$ configurations. However, the Landau energy so far does not include gradient energy, limiting the description of complex multi-order parameter domain wall (DW) dynamics in phase-field modeling. Here, we extend the NN-Landau potential by incorporating multi-order-parameter gradient energy, with coefficients determined from local force balance in atomistically relaxed DW profiles. The model reproduces the mode-amplitude profiles of distinct DW typ",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.31586v1 Announce Type: new Abstract: Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defec",
+      "summary": "arXiv:2612.36276v1 Announce Type: new Abstract: Ferroelectricity in HfO$_2$ involves coupled polar, antipolar, and tetragonal distortions, which can be accurately captured by a neural-network (NN) Landau potential trained on a large dataset of HfO$_2$ configurations. However, the Landau energy so far does not include gradient energy, limiting the description of complex multi-order parameter domain wall (DW) dynamics in phase-field modeling. Here, we extend the NN-Landau potential by incorporating multi-order-parameter gradient energy, with coefficients determined from local force balance in atomistically relaxed DW profiles. The model reproduces the mode-amplitude profiles of distinct DW typ",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
-      "url": "https://arxiv.org/abs/2612.32238",
-      "body": "arXiv:2612.32238v1 Announce Type: new Abstract: In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal h",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
+      "title": "Material and chamber transferability of an unsupervised neural azimuth estimation framework calibrated with a single labeled RHEED video",
+      "url": "https://arxiv.org/abs/2612.36811",
+      "body": "arXiv:2612.36811v1 Announce Type: new Abstract: Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural framework achieves sub-degree accuracy for CdTe. Here, we retrain the framework, with the folding period as the only system-specific parameter, separately on 23 growth runs (structures) of (Bi,Sb)$_2$Te$_3$/Si(111) and 15 of ZnSe/GaAs(111)A. The latter were grown in a different molecular beam epitaxy (MBE) chamber from both (Bi,Sb)$_2$Te$_3$ and CdTe. With supervised training, mean errors under leave-one-structure-out evaluation reach $0.42^\\circ$ for (Bi,Sb)$_2$Te$_3",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.32238v1 Announce Type: new Abstract: In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal h",
+      "summary": "arXiv:2612.36811v1 Announce Type: new Abstract: Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural framework achieves sub-degree accuracy for CdTe. Here, we retrain the framework, with the folding period as the only system-specific parameter, separately on 23 growth runs (structures) of (Bi,Sb)$_2$Te$_3$/Si(111) and 15 of ZnSe/GaAs(111)A. The latter were grown in a different molecular beam epitaxy (MBE) chamber from both (Bi,Sb)$_2$Te$_3$ and CdTe. With supervised training, mean errors under leave-one-structure-out evaluation reach $0.42^\\circ$ for (Bi,Sb)$_2$Te$_3",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Rank-optimal, spectrally controlled implicit neural representations of EBSD enable indexing-free subgrain analysis",
-      "url": "https://arxiv.org/abs/2612.34114",
-      "body": "arXiv:2612.34114v1 Announce Type: new Abstract: Tensor-factorized implicit neural representations (TF-INR) of electron backscatter diffraction (EBSD) scans were recently introduced to provide continuous, differentiable descriptions of diffraction patterns, enabling microstructural analysis beyond the discrete measurement grid. The original representations relied on manual selection of the factorization rank, were prone to spurious high-frequency fluctuations in their diffraction-gradient fields, and allowed only qualitative analysis of these fields. Here, we introduce a procedure based on principal component analysis (PCA) that determines the optimal rank before neural training and incorpora",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
+      "title": "Analysis and modeling of velocity-field characteristics in nanoscale amorphous oxide Thin-Film-Transistors",
+      "url": "https://arxiv.org/abs/2604.21225",
+      "body": "arXiv:2604.21225v2 Announce Type: replace Abstract: The electron velocity-electric field characteristics in short channel length (50-100 nm) amorphous oxide field-effect transistors (FETs) are described using measured experimental data from indium gallium zinc oxide (IGZO) FETs in conjunction with a physics-based model. Such understanding is crucial for the design of FETs for emerging applications such as in back-end-of-line circuitry for advanced memories and artificial intelligence hardware. In such semiconductor systems, there is an interplay between trapping and extended state (band) transport that has to be considered in detail for a more complete physical understanding of device operat",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.34114v1 Announce Type: new Abstract: Tensor-factorized implicit neural representations (TF-INR) of electron backscatter diffraction (EBSD) scans were recently introduced to provide continuous, differentiable descriptions of diffraction patterns, enabling microstructural analysis beyond the discrete measurement grid. The original representations relied on manual selection of the factorization rank, were prone to spurious high-frequency fluctuations in their diffraction-gradient fields, and allowed only qualitative analysis of these fields. Here, we introduce a procedure based on principal component analysis (PCA) that determines the optimal rank before neural training and incorpora",
+      "summary": "arXiv:2604.21225v2 Announce Type: replace Abstract: The electron velocity-electric field characteristics in short channel length (50-100 nm) amorphous oxide field-effect transistors (FETs) are described using measured experimental data from indium gallium zinc oxide (IGZO) FETs in conjunction with a physics-based model. Such understanding is crucial for the design of FETs for emerging applications such as in back-end-of-line circuitry for advanced memories and artificial intelligence hardware. In such semiconductor systems, there is an interplay between trapping and extended state (band) transport that has to be considered in detail for a more complete physical understanding of device operat",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Ab initio learning of electronic ground states and responses",
-      "url": "https://arxiv.org/abs/2612.34181",
-      "body": "arXiv:2612.34181v1 Announce Type: new Abstract: Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the gover",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
+      "title": "Ionic Diffusion Properties of Rare-Earth High-Entropy Oxides from a Machine-Learned Interatomic Potential",
+      "url": "https://arxiv.org/abs/2607.21726",
+      "body": "arXiv:2607.21726v2 Announce Type: replace Abstract: Rare-earth high-entropy oxides (RE-HEOs) have emerged as a promising class of functional ceramics for solid-state electrochemical applications due to their chemical complexity, structural tunability, and potential for fast oxygen-ion transport. In this work, we investigate oxygen diffusion in ceria-based RE-HEOs of the form Ce$_x$(YLaPrSm)$_{1-x}$O$_{2-\\delta}$ using classical molecular dynamics simulations driven by the Crystal Hamiltonian Graph Neural Network (CHGNet) machine-learned interatomic potential. To improve predictive accuracy for lanthanide-containing systems, we benchmark three CHGNet variants, including a fine-tuned r$^2$SCAN",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.34181v1 Announce Type: new Abstract: Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the gover",
+      "summary": "arXiv:2607.21726v2 Announce Type: replace Abstract: Rare-earth high-entropy oxides (RE-HEOs) have emerged as a promising class of functional ceramics for solid-state electrochemical applications due to their chemical complexity, structural tunability, and potential for fast oxygen-ion transport. In this work, we investigate oxygen diffusion in ceria-based RE-HEOs of the form Ce$_x$(YLaPrSm)$_{1-x}$O$_{2-\\delta}$ using classical molecular dynamics simulations driven by the Crystal Hamiltonian Graph Neural Network (CHGNet) machine-learned interatomic potential. To improve predictive accuracy for lanthanide-containing systems, we benchmark three CHGNet variants, including a fine-tuned r$^2$SCAN",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
-      "url": "https://arxiv.org/abs/2612.34393",
-      "body": "arXiv:2612.34393v1 Announce Type: new Abstract: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
+      "title": "Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges",
+      "url": "https://arxiv.org/abs/2608.02858",
+      "body": "arXiv:2608.02858v3 Announce Type: replace Abstract: The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.34393v1 Announce Type: new Abstract: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an",
+      "summary": "arXiv:2608.02858v3 Announce Type: replace Abstract: The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "A unifying approach to generative denoising and classical and quantum annealing",
-      "url": "https://arxiv.org/abs/2612.35169",
-      "body": "arXiv:2612.35169v1 Announce Type: new Abstract: Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the ",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
+      "title": "Reusable density control for inverse materials design with materials language models",
+      "url": "https://arxiv.org/abs/2612.25489",
+      "body": "arXiv:2612.25489v2 Announce Type: replace-cross Abstract: Materials screening requires several chemically distinct candidates that meet a design requirement, so that further calculations can assess their suitability for an application. We introduce MatTune, a compact materials language model with 5.2 million neural parameters. MatTune combines density-conditioned generation guided by remaining mass and charge balance with optional bounded changes to integer atom counts. At fixed cell volume, these changes have a calculable effect on density, allowing the method to retain qualifying proposals and correct others while checking charge balance, electronegativity ordering and volume per atom. Bef",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.35169v1 Announce Type: new Abstract: Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the ",
+      "summary": "arXiv:2612.25489v2 Announce Type: replace-cross Abstract: Materials screening requires several chemically distinct candidates that meet a design requirement, so that further calculations can assess their suitability for an application. We introduce MatTune, a compact materials language model with 5.2 million neural parameters. MatTune combines density-conditioned generation guided by remaining mass and charge balance with optional bounded changes to integer atom counts. At fixed cell volume, these changes have a calculable effect on density, allowing the method to retain qualifying proposals and correct others while checking charge balance, electronegativity ordering and volume per atom. Bef",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "url": "https://arxiv.org/abs/2612.31364",
-      "body": "arXiv:2612.31364v1 Announce Type: cross Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
-      "source": "arXiv materials",
+      "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+      "url": "https://www.nature.com/articles/s41563-026-02842-w",
+      "body": "",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "Nature Materials",
       "tags": [
-        "arXiv materials",
-        "2026-12-22"
+        "Nature Materials",
+        "2026-12-23"
       ],
       "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.31364v1 Announce Type: cross Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation",
-      "url": "https://arxiv.org/abs/2612.31873",
-      "body": "arXiv:2612.31873v1 Announce Type: cross Abstract: Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source dist",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-22"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.31873v1 Announce Type: cross Abstract: Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source dist",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials",
-      "url": "https://arxiv.org/abs/2612.34559",
-      "body": "arXiv:2612.34559v1 Announce Type: cross Abstract: Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural netwo",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-22"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.34559v1 Announce Type: cross Abstract: Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural netwo",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Universal Stability of Ga Split Vacancies across \\alpha-, \\beta-, and \\kappa-Ga2O3 Polymorphs: A Machine-Learning Accelerated Study",
-      "url": "https://arxiv.org/abs/2605.28743",
-      "body": "arXiv:2605.28743v2 Announce Type: replace Abstract: Split Ga vacancies are the dominant native acceptor in $\\beta$-$Ga_2O_3$; however, their role in $\\alpha$ and $\\kappa$ phases has been largely overlooked or assumed to be unfavorable. A detailed understanding of these defects is critical for tailoring the electrical conductivity and optical properties and optimising $Ga_2O_3$-based devices. In this work, we used machine learning interatomic potentials (MLIPs) to accelerate the discovery of non-local defect reconstructions, followed by HSE06 hybrid DFT to accurately quantify defect properties of single vacancy $V_{\\text{Ga}}$, split vacancy $V_{\\text{Ga}}^{\\text{i}}$ and substitutional donor",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-22"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2605.28743v2 Announce Type: replace Abstract: Split Ga vacancies are the dominant native acceptor in $\\beta$-$Ga_2O_3$; however, their role in $\\alpha$ and $\\kappa$ phases has been largely overlooked or assumed to be unfavorable. A detailed understanding of these defects is critical for tailoring the electrical conductivity and optical properties and optimising $Ga_2O_3$-based devices. In this work, we used machine learning interatomic potentials (MLIPs) to accelerate the discovery of non-local defect reconstructions, followed by HSE06 hybrid DFT to accurately quantify defect properties of single vacancy $V_{\\text{Ga}}$, split vacancy $V_{\\text{Ga}}^{\\text{i}}$ and substitutional donor",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Soft and chiral phonons in the chiral phase of K3NiO2",
-      "url": "https://arxiv.org/abs/2608.21025",
-      "body": "arXiv:2608.21025v2 Announce Type: replace Abstract: Raman scattering measurements confirmed the theoretical prediction that the structural phase transition from the achiral tetragonal to the chiral tetragonal phase, which occurs near 400 K, is induced by a doubly degenerate soft phonon at the Z point of the Brillouin zone. In the low-temperature chiral phase, the soft mode activates in Raman spectra, splits into two components with A1 and B2 symmetries and harden with cooling according to Cochrans law. Lattice dynamics were calculated using both DFT and machine learning interatomic potential in both crystal phases, which allowed us to determine the angular momenta of chiral phonons in indivi",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-22"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2608.21025v2 Announce Type: replace Abstract: Raman scattering measurements confirmed the theoretical prediction that the structural phase transition from the achiral tetragonal to the chiral tetragonal phase, which occurs near 400 K, is induced by a doubly degenerate soft phonon at the Z point of the Brillouin zone. In the low-temperature chiral phase, the soft mode activates in Raman spectra, splits into two components with A1 and B2 symmetries and harden with cooling according to Cochrans law. Lattice dynamics were calculated using both DFT and machine learning interatomic potential in both crystal phases, which allowed us to determine the angular momenta of chiral phonons in indivi",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Origins and limits of chemical extrapolation in materials graph neural networks",
-      "url": "https://arxiv.org/abs/2609.00915",
-      "body": "arXiv:2609.00915v3 Announce Type: replace Abstract: Graph neural networks can sometimes extrapolate surprisingly well to new chemistry yet fail severely in other cases, leaving the origins and limits of chemical generalization unclear. To understand what drives and constrains this extrapolation, we study representative leave-one-element-out tasks of varying difficulty. Manipulating element representations at zero shot shows that successful extrapolation relies largely on predefined human chemical priors that induce parameter sharing across elements. Conversely, where zero-shot extrapolation fails, even richer descriptors or oracle-like pretrained embeddings leave large errors, exposing a fun",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-22"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2609.00915v3 Announce Type: replace Abstract: Graph neural networks can sometimes extrapolate surprisingly well to new chemistry yet fail severely in other cases, leaving the origins and limits of chemical generalization unclear. To understand what drives and constrains this extrapolation, we study representative leave-one-element-out tasks of varying difficulty. Manipulating element representations at zero shot shows that successful extrapolation relies largely on predefined human chemical priors that induce parameter sharing across elements. Conversely, where zero-shot extrapolation fails, even richer descriptors or oracle-like pretrained embeddings leave large errors, exposing a fun",
+      "venue": "Nature Materials",
+      "venue_type": "nature",
+      "summary": "",
       "authors": "作者见原文",
       "is_week_pick": false
     }
@@ -421,56 +331,56 @@
   "conferences": [],
   "science": [
     {
-      "title": "A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials",
-      "body": "arXiv:2612.31586v1 Announce Type: new Abstract: Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defec",
-      "url": "https://arxiv.org/abs/2612.31586"
+      "title": "Phase-field modeling with a neural-network Landau functional links domain-wall diversity to heterogeneous switching in hafnia",
+      "body": "arXiv:2612.36276v1 Announce Type: new Abstract: Ferroelectricity in HfO$_2$ involves coupled polar, antipolar, and tetragonal distortions, which can be accurately captured by a neural-network (NN) Landau potential trained on a large dataset of HfO$_2$ configurations. However, the Landau energy so far does not include gradient energy, limiting the description of complex multi-order parameter domain wall (DW) dynamics in phase-field modeling. Here, we extend the NN-Landau potential by incorporating multi-order-parameter gradient energy, with coefficients determined from local force balance in atomistically relaxed DW profiles. The model reproduces the mode-amplitude profiles of distinct DW typ",
+      "url": "https://arxiv.org/abs/2612.36276"
     },
     {
-      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
-      "body": "arXiv:2612.32238v1 Announce Type: new Abstract: In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal h",
-      "url": "https://arxiv.org/abs/2612.32238"
+      "title": "Material and chamber transferability of an unsupervised neural azimuth estimation framework calibrated with a single labeled RHEED video",
+      "body": "arXiv:2612.36811v1 Announce Type: new Abstract: Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural framework achieves sub-degree accuracy for CdTe. Here, we retrain the framework, with the folding period as the only system-specific parameter, separately on 23 growth runs (structures) of (Bi,Sb)$_2$Te$_3$/Si(111) and 15 of ZnSe/GaAs(111)A. The latter were grown in a different molecular beam epitaxy (MBE) chamber from both (Bi,Sb)$_2$Te$_3$ and CdTe. With supervised training, mean errors under leave-one-structure-out evaluation reach $0.42^\\circ$ for (Bi,Sb)$_2$Te$_3",
+      "url": "https://arxiv.org/abs/2612.36811"
     },
     {
-      "title": "Rank-optimal, spectrally controlled implicit neural representations of EBSD enable indexing-free subgrain analysis",
-      "body": "arXiv:2612.34114v1 Announce Type: new Abstract: Tensor-factorized implicit neural representations (TF-INR) of electron backscatter diffraction (EBSD) scans were recently introduced to provide continuous, differentiable descriptions of diffraction patterns, enabling microstructural analysis beyond the discrete measurement grid. The original representations relied on manual selection of the factorization rank, were prone to spurious high-frequency fluctuations in their diffraction-gradient fields, and allowed only qualitative analysis of these fields. Here, we introduce a procedure based on principal component analysis (PCA) that determines the optimal rank before neural training and incorpora",
-      "url": "https://arxiv.org/abs/2612.34114"
+      "title": "Analysis and modeling of velocity-field characteristics in nanoscale amorphous oxide Thin-Film-Transistors",
+      "body": "arXiv:2604.21225v2 Announce Type: replace Abstract: The electron velocity-electric field characteristics in short channel length (50-100 nm) amorphous oxide field-effect transistors (FETs) are described using measured experimental data from indium gallium zinc oxide (IGZO) FETs in conjunction with a physics-based model. Such understanding is crucial for the design of FETs for emerging applications such as in back-end-of-line circuitry for advanced memories and artificial intelligence hardware. In such semiconductor systems, there is an interplay between trapping and extended state (band) transport that has to be considered in detail for a more complete physical understanding of device operat",
+      "url": "https://arxiv.org/abs/2604.21225"
     },
     {
-      "title": "Ab initio learning of electronic ground states and responses",
-      "body": "arXiv:2612.34181v1 Announce Type: new Abstract: Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the gover",
-      "url": "https://arxiv.org/abs/2612.34181"
+      "title": "Ionic Diffusion Properties of Rare-Earth High-Entropy Oxides from a Machine-Learned Interatomic Potential",
+      "body": "arXiv:2607.21726v2 Announce Type: replace Abstract: Rare-earth high-entropy oxides (RE-HEOs) have emerged as a promising class of functional ceramics for solid-state electrochemical applications due to their chemical complexity, structural tunability, and potential for fast oxygen-ion transport. In this work, we investigate oxygen diffusion in ceria-based RE-HEOs of the form Ce$_x$(YLaPrSm)$_{1-x}$O$_{2-\\delta}$ using classical molecular dynamics simulations driven by the Crystal Hamiltonian Graph Neural Network (CHGNet) machine-learned interatomic potential. To improve predictive accuracy for lanthanide-containing systems, we benchmark three CHGNet variants, including a fine-tuned r$^2$SCAN",
+      "url": "https://arxiv.org/abs/2607.21726"
     },
     {
-      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
-      "body": "arXiv:2612.34393v1 Announce Type: new Abstract: Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an",
-      "url": "https://arxiv.org/abs/2612.34393"
+      "title": "Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges",
+      "body": "arXiv:2608.02858v3 Announce Type: replace Abstract: The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures",
+      "url": "https://arxiv.org/abs/2608.02858"
     },
     {
-      "title": "A unifying approach to generative denoising and classical and quantum annealing",
-      "body": "arXiv:2612.35169v1 Announce Type: new Abstract: Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the ",
-      "url": "https://arxiv.org/abs/2612.35169"
+      "title": "Reusable density control for inverse materials design with materials language models",
+      "body": "arXiv:2612.25489v2 Announce Type: replace-cross Abstract: Materials screening requires several chemically distinct candidates that meet a design requirement, so that further calculations can assess their suitability for an application. We introduce MatTune, a compact materials language model with 5.2 million neural parameters. MatTune combines density-conditioned generation guided by remaining mass and charge balance with optional bounded changes to integer atom counts. At fixed cell volume, these changes have a calculable effect on density, allowing the method to retain qualifying proposals and correct others while checking charge balance, electronegativity ordering and volume per atom. Bef",
+      "url": "https://arxiv.org/abs/2612.25489"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-22T18:40:50.341397+00:00",
+  "fetched_at": "2026-12-23T18:35:52.514155+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 17
+      "items": 18
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 9
+      "items": 7
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "Google Research",
@@ -494,12 +404,12 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 131
+      "items": 77
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 12,
+    "paper_count": 7,
     "leader_count": 0,
     "science_count": 6
   }
