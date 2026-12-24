@@ -1,6 +1,19 @@
 {
-  "date": "2026年12月23日",
+  "date": "2026年12月24日",
   "news": [
+    {
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "body": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T11:40:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-24"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Transforming raw NMR spectra into precise molecular structures",
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -31,6 +44,19 @@
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "body": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "body": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "date": "2026-12-23",
       "published_at": "2026-12-23T00:00:00+00:00",
       "source": "OpenAI",
@@ -169,158 +195,186 @@
         "2026-12-21"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "body": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T05:44:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-21"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "body": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-21"
-      ],
-      "importance": "normal"
     }
   ],
   "papers": [
     {
-      "title": "Phase-field modeling with a neural-network Landau functional links domain-wall diversity to heterogeneous switching in hafnia",
-      "url": "https://arxiv.org/abs/2612.36276",
-      "body": "arXiv:2612.36276v1 Announce Type: new Abstract: Ferroelectricity in HfO$_2$ involves coupled polar, antipolar, and tetragonal distortions, which can be accurately captured by a neural-network (NN) Landau potential trained on a large dataset of HfO$_2$ configurations. However, the Landau energy so far does not include gradient energy, limiting the description of complex multi-order parameter domain wall (DW) dynamics in phase-field modeling. Here, we extend the NN-Landau potential by incorporating multi-order-parameter gradient energy, with coefficients determined from local force balance in atomistically relaxed DW profiles. The model reproduces the mode-amplitude profiles of distinct DW typ",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00-05:00",
+      "title": "MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom probe tomography",
+      "url": "https://arxiv.org/abs/2612.37851",
+      "body": "arXiv:2612.37851v1 Announce Type: new Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-phas",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.36276v1 Announce Type: new Abstract: Ferroelectricity in HfO$_2$ involves coupled polar, antipolar, and tetragonal distortions, which can be accurately captured by a neural-network (NN) Landau potential trained on a large dataset of HfO$_2$ configurations. However, the Landau energy so far does not include gradient energy, limiting the description of complex multi-order parameter domain wall (DW) dynamics in phase-field modeling. Here, we extend the NN-Landau potential by incorporating multi-order-parameter gradient energy, with coefficients determined from local force balance in atomistically relaxed DW profiles. The model reproduces the mode-amplitude profiles of distinct DW typ",
+      "summary": "arXiv:2612.37851v1 Announce Type: new Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-phas",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Material and chamber transferability of an unsupervised neural azimuth estimation framework calibrated with a single labeled RHEED video",
-      "url": "https://arxiv.org/abs/2612.36811",
-      "body": "arXiv:2612.36811v1 Announce Type: new Abstract: Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural framework achieves sub-degree accuracy for CdTe. Here, we retrain the framework, with the folding period as the only system-specific parameter, separately on 23 growth runs (structures) of (Bi,Sb)$_2$Te$_3$/Si(111) and 15 of ZnSe/GaAs(111)A. The latter were grown in a different molecular beam epitaxy (MBE) chamber from both (Bi,Sb)$_2$Te$_3$ and CdTe. With supervised training, mean errors under leave-one-structure-out evaluation reach $0.42^\\circ$ for (Bi,Sb)$_2$Te$_3",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00-05:00",
+      "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2612.38088",
+      "body": "arXiv:2612.38088v1 Announce Type: new Abstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.36811v1 Announce Type: new Abstract: Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural framework achieves sub-degree accuracy for CdTe. Here, we retrain the framework, with the folding period as the only system-specific parameter, separately on 23 growth runs (structures) of (Bi,Sb)$_2$Te$_3$/Si(111) and 15 of ZnSe/GaAs(111)A. The latter were grown in a different molecular beam epitaxy (MBE) chamber from both (Bi,Sb)$_2$Te$_3$ and CdTe. With supervised training, mean errors under leave-one-structure-out evaluation reach $0.42^\\circ$ for (Bi,Sb)$_2$Te$_3",
+      "summary": "arXiv:2612.38088v1 Announce Type: new Abstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Analysis and modeling of velocity-field characteristics in nanoscale amorphous oxide Thin-Film-Transistors",
-      "url": "https://arxiv.org/abs/2604.21225",
-      "body": "arXiv:2604.21225v2 Announce Type: replace Abstract: The electron velocity-electric field characteristics in short channel length (50-100 nm) amorphous oxide field-effect transistors (FETs) are described using measured experimental data from indium gallium zinc oxide (IGZO) FETs in conjunction with a physics-based model. Such understanding is crucial for the design of FETs for emerging applications such as in back-end-of-line circuitry for advanced memories and artificial intelligence hardware. In such semiconductor systems, there is an interplay between trapping and extended state (band) transport that has to be considered in detail for a more complete physical understanding of device operat",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00-05:00",
+      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+      "url": "https://arxiv.org/abs/2612.38193",
+      "body": "arXiv:2612.38193v1 Announce Type: new Abstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left t",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2604.21225v2 Announce Type: replace Abstract: The electron velocity-electric field characteristics in short channel length (50-100 nm) amorphous oxide field-effect transistors (FETs) are described using measured experimental data from indium gallium zinc oxide (IGZO) FETs in conjunction with a physics-based model. Such understanding is crucial for the design of FETs for emerging applications such as in back-end-of-line circuitry for advanced memories and artificial intelligence hardware. In such semiconductor systems, there is an interplay between trapping and extended state (band) transport that has to be considered in detail for a more complete physical understanding of device operat",
+      "summary": "arXiv:2612.38193v1 Announce Type: new Abstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left t",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Ionic Diffusion Properties of Rare-Earth High-Entropy Oxides from a Machine-Learned Interatomic Potential",
-      "url": "https://arxiv.org/abs/2607.21726",
-      "body": "arXiv:2607.21726v2 Announce Type: replace Abstract: Rare-earth high-entropy oxides (RE-HEOs) have emerged as a promising class of functional ceramics for solid-state electrochemical applications due to their chemical complexity, structural tunability, and potential for fast oxygen-ion transport. In this work, we investigate oxygen diffusion in ceria-based RE-HEOs of the form Ce$_x$(YLaPrSm)$_{1-x}$O$_{2-\\delta}$ using classical molecular dynamics simulations driven by the Crystal Hamiltonian Graph Neural Network (CHGNet) machine-learned interatomic potential. To improve predictive accuracy for lanthanide-containing systems, we benchmark three CHGNet variants, including a fine-tuned r$^2$SCAN",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00-05:00",
+      "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+      "url": "https://arxiv.org/abs/2612.38605",
+      "body": "arXiv:2612.38605v1 Announce Type: new Abstract: Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved m",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2607.21726v2 Announce Type: replace Abstract: Rare-earth high-entropy oxides (RE-HEOs) have emerged as a promising class of functional ceramics for solid-state electrochemical applications due to their chemical complexity, structural tunability, and potential for fast oxygen-ion transport. In this work, we investigate oxygen diffusion in ceria-based RE-HEOs of the form Ce$_x$(YLaPrSm)$_{1-x}$O$_{2-\\delta}$ using classical molecular dynamics simulations driven by the Crystal Hamiltonian Graph Neural Network (CHGNet) machine-learned interatomic potential. To improve predictive accuracy for lanthanide-containing systems, we benchmark three CHGNet variants, including a fine-tuned r$^2$SCAN",
+      "summary": "arXiv:2612.38605v1 Announce Type: new Abstract: Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved m",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges",
-      "url": "https://arxiv.org/abs/2608.02858",
-      "body": "arXiv:2608.02858v3 Announce Type: replace Abstract: The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00-05:00",
+      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+      "url": "https://arxiv.org/abs/2612.39387",
+      "body": "arXiv:2612.39387v1 Announce Type: new Abstract: Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure th",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2608.02858v3 Announce Type: replace Abstract: The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures",
+      "summary": "arXiv:2612.39387v1 Announce Type: new Abstract: Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure th",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Reusable density control for inverse materials design with materials language models",
-      "url": "https://arxiv.org/abs/2612.25489",
-      "body": "arXiv:2612.25489v2 Announce Type: replace-cross Abstract: Materials screening requires several chemically distinct candidates that meet a design requirement, so that further calculations can assess their suitability for an application. We introduce MatTune, a compact materials language model with 5.2 million neural parameters. MatTune combines density-conditioned generation guided by remaining mass and charge balance with optional bounded changes to integer atom counts. At fixed cell volume, these changes have a calculable effect on density, allowing the method to retain qualifying proposals and correct others while checking charge balance, electronegativity ordering and volume per atom. Bef",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00-05:00",
+      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
+      "url": "https://arxiv.org/abs/2612.39695",
+      "body": "arXiv:2612.39695v1 Announce Type: cross Abstract: Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron ",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.25489v2 Announce Type: replace-cross Abstract: Materials screening requires several chemically distinct candidates that meet a design requirement, so that further calculations can assess their suitability for an application. We introduce MatTune, a compact materials language model with 5.2 million neural parameters. MatTune combines density-conditioned generation guided by remaining mass and charge balance with optional bounded changes to integer atom counts. At fixed cell volume, these changes have a calculable effect on density, allowing the method to retain qualifying proposals and correct others while checking charge balance, electronegativity ordering and volume per atom. Bef",
+      "summary": "arXiv:2612.39695v1 Announce Type: cross Abstract: Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron ",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
-      "url": "https://www.nature.com/articles/s41563-026-02842-w",
-      "body": "",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "source": "Nature Materials",
+      "title": "High-quality, high-information datasets for universal atomistic machine learning",
+      "url": "https://arxiv.org/abs/2603.02089",
+      "body": "arXiv:2603.02089v4 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "source": "arXiv materials",
       "tags": [
-        "Nature Materials",
-        "2026-12-23"
+        "arXiv materials",
+        "2026-12-24"
       ],
       "importance": "normal",
-      "venue": "Nature Materials",
-      "venue_type": "nature",
-      "summary": "",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2603.02089v4 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Assessment of Long-Range Machine Learning Interatomic Potentials for Defect Energetics in SrTiO$_3$",
+      "url": "https://arxiv.org/abs/2610.00794",
+      "body": "arXiv:2610.00794v2 Announce Type: replace Abstract: Machine learning interatomic potentials (MLIPs) have advanced rapidly in recent years, yet the majority of models remain semilocal in nature and neglect long-range electrostatic interactions. A growing number of long-range models have emerged to address this limitation, but systematic benchmarks comparing their performance on physically realistic systems remain scarce. In this work, we assess three long-range MLIPs -- MACE-POLAR, MACE-LES, and LOREM, against a short-range baseline MACE model, on their ability to capture long-range Coulombic interactions, progressing from idealised synthetic point-charge systems to first-principles data on r",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-24"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2610.00794v2 Announce Type: replace Abstract: Machine learning interatomic potentials (MLIPs) have advanced rapidly in recent years, yet the majority of models remain semilocal in nature and neglect long-range electrostatic interactions. A growing number of long-range models have emerged to address this limitation, but systematic benchmarks comparing their performance on physically realistic systems remain scarce. In this work, we assess three long-range MLIPs -- MACE-POLAR, MACE-LES, and LOREM, against a short-range baseline MACE model, on their ability to capture long-range Coulombic interactions, progressing from idealised synthetic point-charge systems to first-principles data on r",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Navigating the Kohn-Sham Energy Landscape with Neural Fock Flow",
+      "url": "https://arxiv.org/abs/2612.11410",
+      "body": "arXiv:2612.11410v3 Announce Type: replace Abstract: Determining the ground-state electronic structure of solids is a constrained variational problem, yet prevailing deep-learning density functional theory models remain confined to static structural inference. Here, we introduce NeurFock, shifting toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers states to SC solutions while resolving distinct local minima; with this potential alone, converged flows reliably reconstruct electronic properties across complex unseen configurations and chemica",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-24"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.11410v3 Announce Type: replace Abstract: Determining the ground-state electronic structure of solids is a constrained variational problem, yet prevailing deep-learning density functional theory models remain confined to static structural inference. Here, we introduce NeurFock, shifting toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers states to SC solutions while resolving distinct local minima; with this potential alone, converged flows reliably reconstruct electronic properties across complex unseen configurations and chemica",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+      "url": "https://arxiv.org/abs/2612.26436",
+      "body": "arXiv:2612.26436v2 Announce Type: replace Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional trai",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-24"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.26436v2 Announce Type: replace Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional trai",
       "authors": "作者见原文",
       "is_week_pick": false
     }
@@ -331,85 +385,85 @@
   "conferences": [],
   "science": [
     {
-      "title": "Phase-field modeling with a neural-network Landau functional links domain-wall diversity to heterogeneous switching in hafnia",
-      "body": "arXiv:2612.36276v1 Announce Type: new Abstract: Ferroelectricity in HfO$_2$ involves coupled polar, antipolar, and tetragonal distortions, which can be accurately captured by a neural-network (NN) Landau potential trained on a large dataset of HfO$_2$ configurations. However, the Landau energy so far does not include gradient energy, limiting the description of complex multi-order parameter domain wall (DW) dynamics in phase-field modeling. Here, we extend the NN-Landau potential by incorporating multi-order-parameter gradient energy, with coefficients determined from local force balance in atomistically relaxed DW profiles. The model reproduces the mode-amplitude profiles of distinct DW typ",
-      "url": "https://arxiv.org/abs/2612.36276"
+      "title": "MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom probe tomography",
+      "body": "arXiv:2612.37851v1 Announce Type: new Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-phas",
+      "url": "https://arxiv.org/abs/2612.37851"
     },
     {
-      "title": "Material and chamber transferability of an unsupervised neural azimuth estimation framework calibrated with a single labeled RHEED video",
-      "body": "arXiv:2612.36811v1 Announce Type: new Abstract: Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural framework achieves sub-degree accuracy for CdTe. Here, we retrain the framework, with the folding period as the only system-specific parameter, separately on 23 growth runs (structures) of (Bi,Sb)$_2$Te$_3$/Si(111) and 15 of ZnSe/GaAs(111)A. The latter were grown in a different molecular beam epitaxy (MBE) chamber from both (Bi,Sb)$_2$Te$_3$ and CdTe. With supervised training, mean errors under leave-one-structure-out evaluation reach $0.42^\\circ$ for (Bi,Sb)$_2$Te$_3",
-      "url": "https://arxiv.org/abs/2612.36811"
+      "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
+      "body": "arXiv:2612.38088v1 Announce Type: new Abstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of",
+      "url": "https://arxiv.org/abs/2612.38088"
     },
     {
-      "title": "Analysis and modeling of velocity-field characteristics in nanoscale amorphous oxide Thin-Film-Transistors",
-      "body": "arXiv:2604.21225v2 Announce Type: replace Abstract: The electron velocity-electric field characteristics in short channel length (50-100 nm) amorphous oxide field-effect transistors (FETs) are described using measured experimental data from indium gallium zinc oxide (IGZO) FETs in conjunction with a physics-based model. Such understanding is crucial for the design of FETs for emerging applications such as in back-end-of-line circuitry for advanced memories and artificial intelligence hardware. In such semiconductor systems, there is an interplay between trapping and extended state (band) transport that has to be considered in detail for a more complete physical understanding of device operat",
-      "url": "https://arxiv.org/abs/2604.21225"
+      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+      "body": "arXiv:2612.38193v1 Announce Type: new Abstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left t",
+      "url": "https://arxiv.org/abs/2612.38193"
     },
     {
-      "title": "Ionic Diffusion Properties of Rare-Earth High-Entropy Oxides from a Machine-Learned Interatomic Potential",
-      "body": "arXiv:2607.21726v2 Announce Type: replace Abstract: Rare-earth high-entropy oxides (RE-HEOs) have emerged as a promising class of functional ceramics for solid-state electrochemical applications due to their chemical complexity, structural tunability, and potential for fast oxygen-ion transport. In this work, we investigate oxygen diffusion in ceria-based RE-HEOs of the form Ce$_x$(YLaPrSm)$_{1-x}$O$_{2-\\delta}$ using classical molecular dynamics simulations driven by the Crystal Hamiltonian Graph Neural Network (CHGNet) machine-learned interatomic potential. To improve predictive accuracy for lanthanide-containing systems, we benchmark three CHGNet variants, including a fine-tuned r$^2$SCAN",
-      "url": "https://arxiv.org/abs/2607.21726"
+      "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+      "body": "arXiv:2612.38605v1 Announce Type: new Abstract: Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved m",
+      "url": "https://arxiv.org/abs/2612.38605"
     },
     {
-      "title": "Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges",
-      "body": "arXiv:2608.02858v3 Announce Type: replace Abstract: The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures",
-      "url": "https://arxiv.org/abs/2608.02858"
+      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+      "body": "arXiv:2612.39387v1 Announce Type: new Abstract: Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure th",
+      "url": "https://arxiv.org/abs/2612.39387"
     },
     {
-      "title": "Reusable density control for inverse materials design with materials language models",
-      "body": "arXiv:2612.25489v2 Announce Type: replace-cross Abstract: Materials screening requires several chemically distinct candidates that meet a design requirement, so that further calculations can assess their suitability for an application. We introduce MatTune, a compact materials language model with 5.2 million neural parameters. MatTune combines density-conditioned generation guided by remaining mass and charge balance with optional bounded changes to integer atom counts. At fixed cell volume, these changes have a calculable effect on density, allowing the method to retain qualifying proposals and correct others while checking charge balance, electronegativity ordering and volume per atom. Bef",
-      "url": "https://arxiv.org/abs/2612.25489"
+      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
+      "body": "arXiv:2612.39695v1 Announce Type: cross Abstract: Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron ",
+      "url": "https://arxiv.org/abs/2612.39695"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-23T18:35:52.514155+00:00",
+  "fetched_at": "2026-12-24T18:13:43.760653+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 18
+      "items": 17
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 7
+      "items": 4
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "source": "Google Research",
       "url": "https://research.google/blog/rss/",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "Nature Materials",
       "url": "https://www.nature.com/nmat.rss",
-      "status": "ok",
-      "items": 8
+      "status": "unavailable",
+      "error": "HTTPError"
     },
     {
       "source": "Nature Catalysis",
       "url": "https://www.nature.com/natcatal.rss",
-      "status": "ok",
-      "items": 8
+      "status": "unavailable",
+      "error": "HTTPError"
     },
     {
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 77
+      "items": 83
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 7,
+    "paper_count": 10,
     "leader_count": 0,
     "science_count": 6
   }
