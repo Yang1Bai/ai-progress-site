@@ -1,0 +1,434 @@
+{
+  "date": "2026年12月25日",
+  "news": [
+    {
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "body": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T11:40:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-24"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "body": "General Science",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T15:21:10+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "body": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T09:40:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "body": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "body": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-23"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "body": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "body": "Machine Intelligence",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T15:57:40+00:00",
+      "source": "Google Research",
+      "tags": [
+        "Google Research",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "body": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T15:15:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "body": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T05:00:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "body": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-22"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "body": "",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "body": "",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "source": "Hugging Face",
+      "tags": [
+        "Hugging Face",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "body": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "source": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "2026-12-21"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+      "url": "https://arxiv.org/abs/2612.39795",
+      "body": "arXiv:2612.39795v1 Announce Type: new Abstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-fa",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.39795v1 Announce Type: new Abstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-fa",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
+      "url": "https://arxiv.org/abs/2612.40218",
+      "body": "arXiv:2612.40218v1 Announce Type: new Abstract: Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our tra",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.40218v1 Announce Type: new Abstract: Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our tra",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
+      "url": "https://arxiv.org/abs/2612.40392",
+      "body": "arXiv:2612.40392v1 Announce Type: new Abstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy windo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.40392v1 Announce Type: new Abstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy windo",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "url": "https://arxiv.org/abs/2612.41232",
+      "body": "arXiv:2612.41232v1 Announce Type: new Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained t",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.41232v1 Announce Type: new Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained t",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Accurate predictive model of band gap with selected important features based on explainable machine learning",
+      "url": "https://arxiv.org/abs/2503.04492",
+      "body": "arXiv:2503.04492v4 Announce Type: replace Abstract: In the rapidly advancing field of materials informatics, nonlinear machine learning models have demonstrated exceptional predictive capabilities for material properties. However, their black-box nature limits interpretability, and they may incorporate features that do not contribute to -- or even deteriorate -- model performance. This study employs explainable ML (XML) techniques, including permutation feature importance and the SHapley Additive exPlanation, applied to a pristine support vector regression model designed to predict band gaps at the GW level using 18 input features. Guided by XML-derived individual feature importance, a simpl",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2503.04492v4 Announce Type: replace Abstract: In the rapidly advancing field of materials informatics, nonlinear machine learning models have demonstrated exceptional predictive capabilities for material properties. However, their black-box nature limits interpretability, and they may incorporate features that do not contribute to -- or even deteriorate -- model performance. This study employs explainable ML (XML) techniques, including permutation feature importance and the SHapley Additive exPlanation, applied to a pristine support vector regression model designed to predict band gaps at the GW level using 18 input features. Guided by XML-derived individual feature importance, a simpl",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "High-quality, high-information datasets for universal atomistic machine learning",
+      "url": "https://arxiv.org/abs/2603.02089",
+      "body": "arXiv:2603.02089v5 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2603.02089v5 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Generative AI-Driven Discovery of Metal Phosphide Semiconductors for Photovoltaics and Thermoelectrics",
+      "url": "https://arxiv.org/abs/2606.10251",
+      "body": "arXiv:2606.10251v2 Announce Type: replace Abstract: Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. ",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2606.10251v2 Announce Type: replace Abstract: Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+      "url": "https://arxiv.org/abs/2605.18407",
+      "body": "arXiv:2605.18407v2 Announce Type: replace-cross Abstract: While modern Large Language Models (LLMs) and agentic artificial intelligence (AI) have demonstrated transformative capabilities in digital domains, the realization of embodied AI capable of real-world scientific discovery remains a difficult frontier. The advancements are hindered by the inherent complexity of integrating high-level reasoning, multimodal information processing and real-time physical execution. Here we introduce Qumus, the first AI quantum materials experimentalist. Physically embodied within a robotic mini-laboratory, Qumus is an intelligent, multimodal, and multi-agent system designed for the creation and nano-proce",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-25"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2605.18407v2 Announce Type: replace-cross Abstract: While modern Large Language Models (LLMs) and agentic artificial intelligence (AI) have demonstrated transformative capabilities in digital domains, the realization of embodied AI capable of real-world scientific discovery remains a difficult frontier. The advancements are hindered by the inherent complexity of integrating high-level reasoning, multimodal information processing and real-time physical execution. Here we introduce Qumus, the first AI quantum materials experimentalist. Physically embodied within a robotic mini-laboratory, Qumus is an intelligent, multimodal, and multi-agent system designed for the creation and nano-proce",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+      "body": "arXiv:2612.39795v1 Announce Type: new Abstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-fa",
+      "url": "https://arxiv.org/abs/2612.39795"
+    },
+    {
+      "title": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
+      "body": "arXiv:2612.40218v1 Announce Type: new Abstract: Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our tra",
+      "url": "https://arxiv.org/abs/2612.40218"
+    },
+    {
+      "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
+      "body": "arXiv:2612.40392v1 Announce Type: new Abstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy windo",
+      "url": "https://arxiv.org/abs/2612.40392"
+    },
+    {
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "body": "arXiv:2612.41232v1 Announce Type: new Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained t",
+      "url": "https://arxiv.org/abs/2612.41232"
+    },
+    {
+      "title": "Accurate predictive model of band gap with selected important features based on explainable machine learning",
+      "body": "arXiv:2503.04492v4 Announce Type: replace Abstract: In the rapidly advancing field of materials informatics, nonlinear machine learning models have demonstrated exceptional predictive capabilities for material properties. However, their black-box nature limits interpretability, and they may incorporate features that do not contribute to -- or even deteriorate -- model performance. This study employs explainable ML (XML) techniques, including permutation feature importance and the SHapley Additive exPlanation, applied to a pristine support vector regression model designed to predict band gaps at the GW level using 18 input features. Guided by XML-derived individual feature importance, a simpl",
+      "url": "https://arxiv.org/abs/2503.04492"
+    },
+    {
+      "title": "High-quality, high-information datasets for universal atomistic machine learning",
+      "body": "arXiv:2603.02089v5 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "url": "https://arxiv.org/abs/2603.02089"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-25T18:15:12.933403+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "unavailable",
+      "error": "HTTPError"
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "unavailable",
+      "error": "HTTPError"
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 58
+    }
+  ],
+  "stats": {
+    "news_count": 15,
+    "paper_count": 8,
+    "leader_count": 0,
+    "science_count": 6
+  }
+}

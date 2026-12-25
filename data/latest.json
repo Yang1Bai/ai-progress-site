@@ -1,5 +1,5 @@
 {
-  "date": "2026年12月24日",
+  "date": "2026年12月25日",
   "news": [
     {
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -199,182 +199,146 @@
   ],
   "papers": [
     {
-      "title": "MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom probe tomography",
-      "url": "https://arxiv.org/abs/2612.37851",
-      "body": "arXiv:2612.37851v1 Announce Type: new Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-phas",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+      "url": "https://arxiv.org/abs/2612.39795",
+      "body": "arXiv:2612.39795v1 Announce Type: new Abstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-fa",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.37851v1 Announce Type: new Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-phas",
+      "summary": "arXiv:2612.39795v1 Announce Type: new Abstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-fa",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
-      "url": "https://arxiv.org/abs/2612.38088",
-      "body": "arXiv:2612.38088v1 Announce Type: new Abstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
+      "url": "https://arxiv.org/abs/2612.40218",
+      "body": "arXiv:2612.40218v1 Announce Type: new Abstract: Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our tra",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.38088v1 Announce Type: new Abstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of",
+      "summary": "arXiv:2612.40218v1 Announce Type: new Abstract: Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our tra",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
-      "url": "https://arxiv.org/abs/2612.38193",
-      "body": "arXiv:2612.38193v1 Announce Type: new Abstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left t",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
+      "url": "https://arxiv.org/abs/2612.40392",
+      "body": "arXiv:2612.40392v1 Announce Type: new Abstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy windo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.38193v1 Announce Type: new Abstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left t",
+      "summary": "arXiv:2612.40392v1 Announce Type: new Abstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy windo",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
-      "url": "https://arxiv.org/abs/2612.38605",
-      "body": "arXiv:2612.38605v1 Announce Type: new Abstract: Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved m",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "url": "https://arxiv.org/abs/2612.41232",
+      "body": "arXiv:2612.41232v1 Announce Type: new Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained t",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.38605v1 Announce Type: new Abstract: Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved m",
+      "summary": "arXiv:2612.41232v1 Announce Type: new Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained t",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
-      "url": "https://arxiv.org/abs/2612.39387",
-      "body": "arXiv:2612.39387v1 Announce Type: new Abstract: Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure th",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Accurate predictive model of band gap with selected important features based on explainable machine learning",
+      "url": "https://arxiv.org/abs/2503.04492",
+      "body": "arXiv:2503.04492v4 Announce Type: replace Abstract: In the rapidly advancing field of materials informatics, nonlinear machine learning models have demonstrated exceptional predictive capabilities for material properties. However, their black-box nature limits interpretability, and they may incorporate features that do not contribute to -- or even deteriorate -- model performance. This study employs explainable ML (XML) techniques, including permutation feature importance and the SHapley Additive exPlanation, applied to a pristine support vector regression model designed to predict band gaps at the GW level using 18 input features. Guided by XML-derived individual feature importance, a simpl",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.39387v1 Announce Type: new Abstract: Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure th",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
-      "url": "https://arxiv.org/abs/2612.39695",
-      "body": "arXiv:2612.39695v1 Announce Type: cross Abstract: Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron ",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-24"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.39695v1 Announce Type: cross Abstract: Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron ",
+      "summary": "arXiv:2503.04492v4 Announce Type: replace Abstract: In the rapidly advancing field of materials informatics, nonlinear machine learning models have demonstrated exceptional predictive capabilities for material properties. However, their black-box nature limits interpretability, and they may incorporate features that do not contribute to -- or even deteriorate -- model performance. This study employs explainable ML (XML) techniques, including permutation feature importance and the SHapley Additive exPlanation, applied to a pristine support vector regression model designed to predict band gaps at the GW level using 18 input features. Guided by XML-derived individual feature importance, a simpl",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
       "title": "High-quality, high-information datasets for universal atomistic machine learning",
       "url": "https://arxiv.org/abs/2603.02089",
-      "body": "arXiv:2603.02089v4 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "body": "arXiv:2603.02089v5 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2603.02089v4 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "summary": "arXiv:2603.02089v5 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Assessment of Long-Range Machine Learning Interatomic Potentials for Defect Energetics in SrTiO$_3$",
-      "url": "https://arxiv.org/abs/2610.00794",
-      "body": "arXiv:2610.00794v2 Announce Type: replace Abstract: Machine learning interatomic potentials (MLIPs) have advanced rapidly in recent years, yet the majority of models remain semilocal in nature and neglect long-range electrostatic interactions. A growing number of long-range models have emerged to address this limitation, but systematic benchmarks comparing their performance on physically realistic systems remain scarce. In this work, we assess three long-range MLIPs -- MACE-POLAR, MACE-LES, and LOREM, against a short-range baseline MACE model, on their ability to capture long-range Coulombic interactions, progressing from idealised synthetic point-charge systems to first-principles data on r",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Generative AI-Driven Discovery of Metal Phosphide Semiconductors for Photovoltaics and Thermoelectrics",
+      "url": "https://arxiv.org/abs/2606.10251",
+      "body": "arXiv:2606.10251v2 Announce Type: replace Abstract: Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. ",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2610.00794v2 Announce Type: replace Abstract: Machine learning interatomic potentials (MLIPs) have advanced rapidly in recent years, yet the majority of models remain semilocal in nature and neglect long-range electrostatic interactions. A growing number of long-range models have emerged to address this limitation, but systematic benchmarks comparing their performance on physically realistic systems remain scarce. In this work, we assess three long-range MLIPs -- MACE-POLAR, MACE-LES, and LOREM, against a short-range baseline MACE model, on their ability to capture long-range Coulombic interactions, progressing from idealised synthetic point-charge systems to first-principles data on r",
+      "summary": "arXiv:2606.10251v2 Announce Type: replace Abstract: Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. ",
       "authors": "作者见原文",
       "is_week_pick": false
     },
     {
-      "title": "Navigating the Kohn-Sham Energy Landscape with Neural Fock Flow",
-      "url": "https://arxiv.org/abs/2612.11410",
-      "body": "arXiv:2612.11410v3 Announce Type: replace Abstract: Determining the ground-state electronic structure of solids is a constrained variational problem, yet prevailing deep-learning density functional theory models remain confined to static structural inference. Here, we introduce NeurFock, shifting toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers states to SC solutions while resolving distinct local minima; with this potential alone, converged flows reliably reconstruct electronic properties across complex unseen configurations and chemica",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+      "url": "https://arxiv.org/abs/2605.18407",
+      "body": "arXiv:2605.18407v2 Announce Type: replace-cross Abstract: While modern Large Language Models (LLMs) and agentic artificial intelligence (AI) have demonstrated transformative capabilities in digital domains, the realization of embodied AI capable of real-world scientific discovery remains a difficult frontier. The advancements are hindered by the inherent complexity of integrating high-level reasoning, multimodal information processing and real-time physical execution. Here we introduce Qumus, the first AI quantum materials experimentalist. Physically embodied within a robotic mini-laboratory, Qumus is an intelligent, multimodal, and multi-agent system designed for the creation and nano-proce",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "source": "arXiv materials",
       "tags": [
         "arXiv materials",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "importance": "normal",
       "venue": "arXiv materials",
       "venue_type": "conf",
-      "summary": "arXiv:2612.11410v3 Announce Type: replace Abstract: Determining the ground-state electronic structure of solids is a constrained variational problem, yet prevailing deep-learning density functional theory models remain confined to static structural inference. Here, we introduce NeurFock, shifting toward learning self-consistent (SC) electronic dynamics via a continuous Riemannian gradient flow on the Grassmann manifold. Driven by a learned real-space exchange-correlation potential, this flow steers states to SC solutions while resolving distinct local minima; with this potential alone, converged flows reliably reconstruct electronic properties across complex unseen configurations and chemica",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
-      "url": "https://arxiv.org/abs/2612.26436",
-      "body": "arXiv:2612.26436v2 Announce Type: replace Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional trai",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2026-12-24"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.26436v2 Announce Type: replace Abstract: Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional trai",
+      "summary": "arXiv:2605.18407v2 Announce Type: replace-cross Abstract: While modern Large Language Models (LLMs) and agentic artificial intelligence (AI) have demonstrated transformative capabilities in digital domains, the realization of embodied AI capable of real-world scientific discovery remains a difficult frontier. The advancements are hindered by the inherent complexity of integrating high-level reasoning, multimodal information processing and real-time physical execution. Here we introduce Qumus, the first AI quantum materials experimentalist. Physically embodied within a robotic mini-laboratory, Qumus is an intelligent, multimodal, and multi-agent system designed for the creation and nano-proce",
       "authors": "作者见原文",
       "is_week_pick": false
     }
@@ -385,62 +349,62 @@
   "conferences": [],
   "science": [
     {
-      "title": "MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom probe tomography",
-      "body": "arXiv:2612.37851v1 Announce Type: new Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-phas",
-      "url": "https://arxiv.org/abs/2612.37851"
+      "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+      "body": "arXiv:2612.39795v1 Announce Type: new Abstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-fa",
+      "url": "https://arxiv.org/abs/2612.39795"
     },
     {
-      "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
-      "body": "arXiv:2612.38088v1 Announce Type: new Abstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of",
-      "url": "https://arxiv.org/abs/2612.38088"
+      "title": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
+      "body": "arXiv:2612.40218v1 Announce Type: new Abstract: Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our tra",
+      "url": "https://arxiv.org/abs/2612.40218"
     },
     {
-      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
-      "body": "arXiv:2612.38193v1 Announce Type: new Abstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left t",
-      "url": "https://arxiv.org/abs/2612.38193"
+      "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
+      "body": "arXiv:2612.40392v1 Announce Type: new Abstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy windo",
+      "url": "https://arxiv.org/abs/2612.40392"
     },
     {
-      "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
-      "body": "arXiv:2612.38605v1 Announce Type: new Abstract: Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved m",
-      "url": "https://arxiv.org/abs/2612.38605"
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "body": "arXiv:2612.41232v1 Announce Type: new Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained t",
+      "url": "https://arxiv.org/abs/2612.41232"
     },
     {
-      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
-      "body": "arXiv:2612.39387v1 Announce Type: new Abstract: Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure th",
-      "url": "https://arxiv.org/abs/2612.39387"
+      "title": "Accurate predictive model of band gap with selected important features based on explainable machine learning",
+      "body": "arXiv:2503.04492v4 Announce Type: replace Abstract: In the rapidly advancing field of materials informatics, nonlinear machine learning models have demonstrated exceptional predictive capabilities for material properties. However, their black-box nature limits interpretability, and they may incorporate features that do not contribute to -- or even deteriorate -- model performance. This study employs explainable ML (XML) techniques, including permutation feature importance and the SHapley Additive exPlanation, applied to a pristine support vector regression model designed to predict band gaps at the GW level using 18 input features. Guided by XML-derived individual feature importance, a simpl",
+      "url": "https://arxiv.org/abs/2503.04492"
     },
     {
-      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
-      "body": "arXiv:2612.39695v1 Announce Type: cross Abstract: Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron ",
-      "url": "https://arxiv.org/abs/2612.39695"
+      "title": "High-quality, high-information datasets for universal atomistic machine learning",
+      "body": "arXiv:2603.02089v5 Announce Type: replace Abstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk confi",
+      "url": "https://arxiv.org/abs/2603.02089"
     }
   ],
   "content_mode": "public",
-  "fetched_at": "2026-12-24T18:13:43.760653+00:00",
+  "fetched_at": "2026-12-25T18:15:12.933403+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 17
+      "items": 10
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     {
       "source": "Google Research",
       "url": "https://research.google/blog/rss/",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "Nature Materials",
@@ -458,12 +422,12 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 83
+      "items": 58
     }
   ],
   "stats": {
     "news_count": 15,
-    "paper_count": 10,
+    "paper_count": 8,
     "leader_count": 0,
     "science_count": 6
   }
