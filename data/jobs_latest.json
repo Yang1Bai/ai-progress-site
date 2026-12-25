@@ -125,6 +125,29 @@
     ],
     "faculty": [
       {
+        "title": "Open-Rank Tenured/Tenure-Track Faculty - Intelligent and Sustainable Mechanical Systems",
+        "org": "New York University, Tandon School of Engineering, Department of Mechanical and Aerospace Engineering",
+        "location": "Brooklyn, New York, USA",
+        "url": "https://apply.interfolio.com/198369",
+        "deadline": "Review begins 2027-01-01; open until filled",
+        "review_begins_date": "2027-01-01",
+        "deadline_time_note": "No review time or time zone specified. No fixed closing date.",
+        "rank": "Assistant, Associate or Full Professor (tenure-track or tenured)",
+        "tags": [
+          "autonomous experimentation",
+          "data-driven materials discovery",
+          "robotic sensing",
+          "AI-enabled manufacturing"
+        ],
+        "fit": "The search connects autonomous experimentation with data-driven materials discovery. Robotic synthesis and sensor feedback can close the loop between design and experimental testing. Established and mid-career researchers are preferred; exceptional early-career candidates are encouraged.",
+        "qs_world_rank": 58,
+        "ranking_source": "https://www.topuniversities.com/universities/new-york-university-nyu",
+        "qs_ranking_year": 2027,
+        "source": "curated",
+        "verified_date": "2026-12-25",
+        "last_audited_date": "2026-12-25"
+      },
+      {
         "title": "Tenure-Track Assistant / Associate Professor - Energy Materials and Materials Genomics",
         "org": "Shanghai Jiao Tong University, Zhangjiang Institute for Advanced Study, Center for Future Materials",
         "location": "Shanghai, China",
@@ -320,8 +343,8 @@
         "qs_world_rank": 2,
         "ranking_source": "https://www.topuniversities.com/universities/stanford-university",
         "source": "curated",
-        "verified_date": "2026-11-27",
-        "last_audited_date": "2026-11-27",
+        "verified_date": "2026-12-25",
+        "last_audited_date": "2026-12-25",
         "qs_ranking_year": 2027
       },
       {
@@ -495,8 +518,8 @@
         "org": "ETH Zurich, Mechanical and Process Engineering",
         "location": "Zurich, Switzerland",
         "url": "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/faculty/faculty-affairs/ausgeschriebene-professuren/ingenieurwissenschaften/aptt-vp-energy-technology.html",
-        "deadline": "Selection underway; applications still accepted after 2026-09-30; no new deadline",
-        "fit": "An experimental program in scalable energy conversion and storage could link automated catalyst screening to electrolyzer performance. The official footnote explicitly allows further submissions.",
+        "deadline": "Selection began after 2026-09-30; current intake unconfirmed",
+        "fit": "An experimental program in scalable energy conversion and storage could link automated catalyst screening to electrolyzer performance.",
         "tags": [
           "experimental energy conversion",
           "storage",
@@ -509,7 +532,9 @@
         "ranking_source": "https://www.topuniversities.com/qs-top-uni-wur",
         "official_posting": "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/faculty/faculty-affairs/ausgeschriebene-professuren/ingenieurwissenschaften/aptt-vp-energy-technology.html",
         "verified_date": "2026-11-13",
-        "last_audited_date": "2026-11-13"
+        "last_audited_date": "2026-12-25",
+        "audit_status": "verification_limited_retained",
+        "audit_note": "The previous announcement allowed later applications. The posting is no longer accessible; no explicit closing notice was verified."
       },
       {
         "title": "Tenure-Track Assistant Professor - Physical AI",
@@ -848,9 +873,10 @@
           "catalysis"
         ],
         "source": "curated",
-        "last_audited_date": "2026-10-30",
-        "audit_note": "Rechecked on 2026-10-30. Full current employer posting/date verification was limited by dynamic content or access errors; previous dates are retained as unverified, not treated as a newly confirmed deadline. Retained because closure was not confirmed.",
-        "audit_status": "verification_limited_retained"
+        "last_audited_date": "2026-12-25",
+        "audit_note": "The regional Interfolio posting 118967 has an active application link. No fixed closing date is listed.",
+        "audit_status": "verified_open",
+        "verified_date": "2026-12-25"
       },
       {
         "title": "Tenure-Track/Tenured Assistant or Associate Professor",
@@ -960,11 +986,11 @@
           "advanced synthesis"
         ],
         "source": "curated",
-        "last_audited_date": "2026-11-20",
-        "verified_date": "2026-11-20",
-        "audit_note": "Employer posting identifies job 189912 and directs applications to Interfolio 191744; seeks AI-empowered and autonomous materials synthesis and discovery.",
+        "last_audited_date": "2026-12-25",
+        "verified_date": "2026-12-25",
+        "audit_note": "The department lists autonomous materials synthesis and discovery. Interfolio 191744 accepts applications until filled.",
         "audit_status": "verified_open",
-        "official_posting": "https://academicjobsonline.org/ajo/jobs/33079",
+        "official_posting": "https://mat.hkust.edu.hk/join-us/job-openings/substantiation-track-faculty-all-ranks-materials",
         "qs_world_rank": 33,
         "qs_ranking_year": 2027
       },
@@ -1005,7 +1031,7 @@
         "org": "University of Washington, Department of Chemistry",
         "location": "Seattle, Washington, USA",
         "url": "https://apply.interfolio.com/194442",
-        "deadline": "Priority consideration 2026-10-29; full consideration 2026-11-01; open until filled",
+        "deadline": "Priority consideration 2026-10-29; full consideration 2026-11-01; open until filled per UW; application link unavailable",
         "tags": [
           "chemistry",
           "open search",
@@ -1015,10 +1041,10 @@
         "official_posting": "https://ap.washington.edu/ahr/position-details/?job_id=192872",
         "priority_review_date": "2026-10-29",
         "full_consideration_date": "2026-11-01",
-        "last_audited_date": "2026-10-30",
+        "last_audited_date": "2026-12-25",
         "verified_date": "2026-10-23",
-        "audit_note": "Official UW job_id 192872 read independently: October 29 priority, November 1 full consideration, open until filled. User has submitted; no reminders.",
-        "audit_status": "verified_open"
+        "audit_note": "UW job 192872 still lists the review dates and open-until-filled policy. Interfolio 194442 is unavailable; closure is unconfirmed.",
+        "audit_status": "verification_limited_retained"
       },
       {
         "title": "Assistant/Associate Professor of Sustainability Engineering",
@@ -1035,9 +1061,9 @@
         "source": "curated",
         "official_posting": "https://careers.purdue.edu/job/AssistantAssociate-Professor-of-Sustainability-Engineering/44028-en_US/",
         "review_begins_date": "2026-10-24",
-        "last_audited_date": "2026-10-30",
-        "verified_date": "2026-10-23",
-        "audit_note": "Official posting independently read on 2026-10-30; retained. Review/priority dates are not hard closing deadlines.",
+        "last_audited_date": "2026-12-25",
+        "verified_date": "2026-12-25",
+        "audit_note": "Purdue job 44028 lists October 24, 2026 as the start of review. Review continues until filled.",
         "audit_status": "verified_open"
       }
     ],
