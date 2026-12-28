@@ -1,5 +1,5 @@
 {
-  "date": "2026年12月27日",
+  "date": "2026年12月28日",
   "news": [
     {
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -19,7 +19,7 @@
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "body": "General Science",
       "date": "2026-12-23",
-      "published_at": "2026-12-23T15:21:10+00:00",
+      "published_at": "2026-12-23T15:21:00+00:00",
       "source": "Google Research",
       "tags": [
         "Google Research",
@@ -143,58 +143,6 @@
         "2026-12-22"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "body": "",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T18:12:39+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-21"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "body": "",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T17:08:49+00:00",
-      "source": "Hugging Face",
-      "tags": [
-        "Hugging Face",
-        "2026-12-21"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-21"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "body": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21T06:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-21"
-      ],
-      "importance": "normal"
     }
   ],
   "papers": [],
@@ -204,19 +152,19 @@
   "conferences": [],
   "science": [],
   "content_mode": "public",
-  "fetched_at": "2026-12-27T17:44:18.744205+00:00",
+  "fetched_at": "2026-12-28T21:55:42.094359+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 10
+      "items": 5
     },
     {
       "source": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "MIT AI",
@@ -250,7 +198,7 @@
     }
   ],
   "stats": {
-    "news_count": 15,
+    "news_count": 11,
     "paper_count": 0,
     "leader_count": 0,
     "science_count": 0
