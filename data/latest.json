@@ -1,5 +1,5 @@
 {
-  "date": "2026年12月28日",
+  "date": "2026年12月29日",
   "news": [
     {
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -67,32 +67,6 @@
       "importance": "normal"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "body": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-22"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Embedding-free topic discovery in Google Shopping",
-      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-      "body": "Machine Intelligence",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T15:57:40+00:00",
-      "source": "Google Research",
-      "tags": [
-        "Google Research",
-        "2026-12-22"
-      ],
-      "importance": "normal"
-    },
-    {
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
       "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
       "body": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
@@ -104,61 +78,270 @@
         "2026-12-22"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "body": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-22"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "body": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T05:00:00-05:00",
-      "source": "MIT AI",
-      "tags": [
-        "MIT AI",
-        "2026-12-22"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "body": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "source": "OpenAI",
-      "tags": [
-        "OpenAI",
-        "2026-12-22"
-      ],
-      "importance": "normal"
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "title": "Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy",
+      "url": "https://arxiv.org/abs/2612.41862",
+      "body": "arXiv:2612.41862v1 Announce Type: new Abstract: Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations. Neural Hamiltonians constrained only by joint spin--lattice rotations do not guarantee independent spin-rotation equivariance without spin--orbit coupling (SOC), while multi-zeta bases yield wide spectra and ill-conditioned overlaps slowing linear-scaling solvers. Here we introduce DeePTB-Spin to learn compact Hamiltonians across this symmetry hierarchy. Its nonrelativistic branch enforces independent spatial and spin-rotation equivariance ($\\mathrm E(3)_{\\mathrm{space}}\\times\\mathrm{SO}(3)_{\\mathrm{spin}}\\times\\{I,T ",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.41862v1 Announce Type: new Abstract: Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations. Neural Hamiltonians constrained only by joint spin--lattice rotations do not guarantee independent spin-rotation equivariance without spin--orbit coupling (SOC), while multi-zeta bases yield wide spectra and ill-conditioned overlaps slowing linear-scaling solvers. Here we introduce DeePTB-Spin to learn compact Hamiltonians across this symmetry hierarchy. Its nonrelativistic branch enforces independent spatial and spin-rotation equivariance ($\\mathrm E(3)_{\\mathrm{space}}\\times\\mathrm{SO}(3)_{\\mathrm{spin}}\\times\\{I,T ",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "A transferable map from local structure to the Kohn Sham potential",
+      "url": "https://arxiv.org/abs/2612.42171",
+      "body": "arXiv:2612.42171v1 Announce Type: new Abstract: By exploiting the local nature of chemical bonding, we learn a transferable map from structure to the Kohn--Sham potential, using the electron densities of small systems as training data. A neural network determines each bond's contribution to the potential from its local geometry. A single diagonalization of the resulting Kohn--Sham Hamiltonian then yields the electron density of the entire system. We train this structure-to-potential (S2P) map on small hydrocarbons and apply it to predict the electron densities of larger ones, achieving lower mean error than any of seven widely used density functionals.",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.42171v1 Announce Type: new Abstract: By exploiting the local nature of chemical bonding, we learn a transferable map from structure to the Kohn--Sham potential, using the electron densities of small systems as training data. A neural network determines each bond's contribution to the potential from its local geometry. A single diagonalization of the resulting Kohn--Sham Hamiltonian then yields the electron density of the entire system. We train this structure-to-potential (S2P) map on small hydrocarbons and apply it to predict the electron densities of larger ones, achieving lower mean error than any of seven widely used density functionals.",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Magnetic Interatomic Potentials with Equivariant Cartesian Tensor Networks",
+      "url": "https://arxiv.org/abs/2612.42249",
+      "body": "arXiv:2612.42249v1 Announce Type: new Abstract: The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order. Capturing this interplay in atomistic simulations remains challenging owing to the complexity of magnetic interactions and their dependence on the local atomic environment. Here we introduce CarNet-M, a machine learning interatomic potential for both magnetic and nonmagnetic systems. The model represents atomic environments and local magnetic moments using irreducible Cartesian tensors, respecting spatial and time-reversal symmetries. When all magnetic moments vanish, it naturally reduces to its nonmagnetic counterpart, enabl",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.42249v1 Announce Type: new Abstract: The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order. Capturing this interplay in atomistic simulations remains challenging owing to the complexity of magnetic interactions and their dependence on the local atomic environment. Here we introduce CarNet-M, a machine learning interatomic potential for both magnetic and nonmagnetic systems. The model represents atomic environments and local magnetic moments using irreducible Cartesian tensors, respecting spatial and time-reversal symmetries. When all magnetic moments vanish, it naturally reduces to its nonmagnetic counterpart, enabl",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Crystal Topology as a Prior for Generative Materials Design",
+      "url": "https://arxiv.org/abs/2612.43229",
+      "body": "arXiv:2612.43229v1 Announce Type: new Abstract: The network of contacts between atoms shapes a crystal's stability and properties. Known crystals record such networks, yet most generative models have to infer them while placing atoms. Here we turn these coordination networks into an explicit prior. We introduce symSLICES, an encoding that compresses them by crystallographic symmetry without losing any connection. To let models read this encoding, we extend self-attention to handle multiple periodic contacts per atom pair. Without element labels, a network becomes a topology template, around which our diffusion model CryWeave generates elements and geometry. Trained only on MP20, CryWeave yie",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.43229v1 Announce Type: new Abstract: The network of contacts between atoms shapes a crystal's stability and properties. Known crystals record such networks, yet most generative models have to infer them while placing atoms. Here we turn these coordination networks into an explicit prior. We introduce symSLICES, an encoding that compresses them by crystallographic symmetry without losing any connection. To let models read this encoding, we extend self-attention to handle multiple periodic contacts per atom pair. Without element labels, a network becomes a topology template, around which our diffusion model CryWeave generates elements and geometry. Trained only on MP20, CryWeave yie",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Mech-JEPA: Predicting instead of training physics-constrained models that describe the mechanics of materials",
+      "url": "https://arxiv.org/abs/2612.43734",
+      "body": "arXiv:2612.43734v1 Announce Type: new Abstract: While machine learning at large moves towards ever more general models, machine learning in many physics-oriented research fields has specialized into comparatively small models. One example is constitutive modeling, the modeling of the mechanical behavior of materials. Here, constitutive artificial neural networks (CANNs) build physical knowledge directly into their architecture, so that a few dozen weights describe a material. The weights of a CANN can therefore be read as a compact code of the mechanical behavior of a material. Joint-embedding predictive architectures (JEPAs) predict codes of this kind, which they call embeddings: vectors in",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.43734v1 Announce Type: new Abstract: While machine learning at large moves towards ever more general models, machine learning in many physics-oriented research fields has specialized into comparatively small models. One example is constitutive modeling, the modeling of the mechanical behavior of materials. Here, constitutive artificial neural networks (CANNs) build physical knowledge directly into their architecture, so that a few dozen weights describe a material. The weights of a CANN can therefore be read as a compact code of the mechanical behavior of a material. Joint-embedding predictive architectures (JEPAs) predict codes of this kind, which they call embeddings: vectors in",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Energy-conditioned generation of Pt surface structures with a crystal diffusion model",
+      "url": "https://arxiv.org/abs/2612.43823",
+      "body": "arXiv:2612.43823v1 Announce Type: new Abstract: Metal-surface configurations, including metastable ones, govern surface properties, but forward search of defective surfaces is costly. We applied MatterGen, a generative model built for perfect bulk crystals, to vacancies and adatoms on Pt surfaces with two small changes. We built two models conditioned on a single energy scalar. The first, generating a surface fragment with its cell, selected the (111), (100), or (110) facet according to the target. Although trained only on point-defect slabs, it generated a Pt(110) surface matching the $(1\\times3)$ missing-row reconstruction. It was found by screening, not targeted by the condition, and dens",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.43823v1 Announce Type: new Abstract: Metal-surface configurations, including metastable ones, govern surface properties, but forward search of defective surfaces is costly. We applied MatterGen, a generative model built for perfect bulk crystals, to vacancies and adatoms on Pt surfaces with two small changes. We built two models conditioned on a single energy scalar. The first, generating a surface fragment with its cell, selected the (111), (100), or (110) facet according to the target. Although trained only on point-defect slabs, it generated a Pt(110) surface matching the $(1\\times3)$ missing-row reconstruction. It was found by screening, not targeted by the condition, and dens",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach",
+      "url": "https://arxiv.org/abs/2612.44679",
+      "body": "arXiv:2612.44679v1 Announce Type: new Abstract: Topology optimisation of micro-architected materials often requires repeated computational homogenisation, making large-scale design exploration computationally expensive. Although machine-learning surrogates have shown promise for accelerating property prediction, most remain restricted to narrow material domains and require retraining when applied to new material systems. Here, we present a unified machine-learning framework for predicting the elastic properties of physically realisable two-phase micro-architectures spanning eight engineering material classes. A database of 87,473 unique micro-architectures was combined with computational hom",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.44679v1 Announce Type: new Abstract: Topology optimisation of micro-architected materials often requires repeated computational homogenisation, making large-scale design exploration computationally expensive. Although machine-learning surrogates have shown promise for accelerating property prediction, most remain restricted to narrow material domains and require retraining when applied to new material systems. Here, we present a unified machine-learning framework for predicting the elastic properties of physically realisable two-phase micro-architectures spanning eight engineering material classes. A database of 87,473 unique micro-architectures was combined with computational hom",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
+      "url": "https://arxiv.org/abs/2612.44716",
+      "body": "arXiv:2612.44716v1 Announce Type: new Abstract: High-throughput materials discovery has largely focused on static properties, as screening dynamical properties requires accurate interatomic potentials and extensive molecular dynamics simulations. Here we present foundation-model knowledge distillation (FMKD), which trains compact, task-specific potentials on predictions from pretrained atomistic foundation models without additional density functional theory calculations. The distilled potentials achieve peak molecular dynamics throughputs two to five orders of magnitude higher than those of the benchmarked foundation models while capturing plastic deformation, thermal transport, ionic diffus",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.44716v1 Announce Type: new Abstract: High-throughput materials discovery has largely focused on static properties, as screening dynamical properties requires accurate interatomic potentials and extensive molecular dynamics simulations. Here we present foundation-model knowledge distillation (FMKD), which trains compact, task-specific potentials on predictions from pretrained atomistic foundation models without additional density functional theory calculations. The distilled potentials achieve peak molecular dynamics throughputs two to five orders of magnitude higher than those of the benchmarked foundation models while capturing plastic deformation, thermal transport, ionic diffus",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers",
+      "url": "https://arxiv.org/abs/2612.42133",
+      "body": "arXiv:2612.42133v1 Announce Type: cross Abstract: Deep generative models show growing promise in inorganic crystal design, yet remain divided into separate specialists for isolated tasks. We present FieldForge-2, a conditional rectified-flow generator that consolidates multi-property inverse design, crystal structure prediction (CSP), and de novo generation (DNG) in one shared model via two lightweight conditioning modules. Pairing single-stage hybrid pretraining on a large-scale language-crystal corpus with joint post-training, FieldForge-2 boosts discovery yield across conditional and unconditional regimes. We also establish a standardised unified benchmark across public crystal datasets t",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.42133v1 Announce Type: cross Abstract: Deep generative models show growing promise in inorganic crystal design, yet remain divided into separate specialists for isolated tasks. We present FieldForge-2, a conditional rectified-flow generator that consolidates multi-property inverse design, crystal structure prediction (CSP), and de novo generation (DNG) in one shared model via two lightweight conditioning modules. Pairing single-stage hybrid pretraining on a large-scale language-crystal corpus with joint post-training, FieldForge-2 boosts discovery yield across conditional and unconditional regimes. We also establish a standardised unified benchmark across public crystal datasets t",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "$\\Delta$-Learning Evolution for Chemical Discovery",
+      "url": "https://arxiv.org/abs/2612.43427",
+      "body": "arXiv:2612.43427v1 Announce Type: cross Abstract: Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optimality. The present study introduces $\\Delta$-learning evolution ($\\Delta$LE), a method that synergizes the machine learning of property corrections with the Pareto optimization of conflicting properties. Taking the Groebke-Blackburn-Bienaym\\'e three-component reaction as a case study, the $\\Delta$LE method explores a chemical space of 1M possible products via the joint optimization of ligh",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.43427v1 Announce Type: cross Abstract: Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optimality. The present study introduces $\\Delta$-learning evolution ($\\Delta$LE), a method that synergizes the machine learning of property corrections with the Pareto optimization of conflicting properties. Taking the Groebke-Blackburn-Bienaym\\'e three-component reaction as a case study, the $\\Delta$LE method explores a chemical space of 1M possible products via the joint optimization of ligh",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Neuron-like Material Chaos Enables Energy-Efficient Machine Learning",
+      "url": "https://arxiv.org/abs/2612.43577",
+      "body": "arXiv:2612.43577v1 Announce Type: cross Abstract: Chaos is ubiquitous in biological systems, from the bursting dynamics of individual neurons to the collective activity of neural networks. Yet its potential remains largely unexplored in brain2 inspired computing, raising the question of whether a more energy-efficient paradigm has been overlooked. Here, we introduce chaos-based in-materio learning, in which chaos in physical material systems serves as the computational platform. We establish signals from primary hippocampal neurons, and avalanches in material platforms, including percolative 2D memristive networks, nanoparticle assemblies, and Barkhausen's noise in ferroelectrics, are manife",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.43577v1 Announce Type: cross Abstract: Chaos is ubiquitous in biological systems, from the bursting dynamics of individual neurons to the collective activity of neural networks. Yet its potential remains largely unexplored in brain2 inspired computing, raising the question of whether a more energy-efficient paradigm has been overlooked. Here, we introduce chaos-based in-materio learning, in which chaos in physical material systems serves as the computational platform. We establish signals from primary hippocampal neurons, and avalanches in material platforms, including percolative 2D memristive networks, nanoparticle assemblies, and Barkhausen's noise in ferroelectrics, are manife",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
+      "url": "https://arxiv.org/abs/2612.44902",
+      "body": "arXiv:2612.44902v1 Announce Type: cross Abstract: A universal machine learning model of the electron density, the central quantity of density functional theory, requires an accurate, fast and transferable architecture. Here we introduce FERNO, a field-conditioned equivariant reciprocal-space neural operator. FERNO refines an initial density built from the atomic structure, conditioning every layer on a continuous atom field. Because its kernel depends only on the length of the wavevector, the operator is equivariant and applies to any cell and resolution. Ablations show that each of these components contributes to its accuracy. Across extensive benchmarks of crystals and molecules, FERNO red",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-29"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.44902v1 Announce Type: cross Abstract: A universal machine learning model of the electron density, the central quantity of density functional theory, requires an accurate, fast and transferable architecture. Here we introduce FERNO, a field-conditioned equivariant reciprocal-space neural operator. FERNO refines an initial density built from the atomic structure, conditioning every layer on a continuous atom field. Because its kernel depends only on the length of the wavevector, the operator is equivariant and applies to any cell and resolution. Ablations show that each of these components contributes to its accuracy. Across extensive benchmarks of crystals and molecules, FERNO red",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [],
+  "science": [
+    {
+      "title": "Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy",
+      "body": "arXiv:2612.41862v1 Announce Type: new Abstract: Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations. Neural Hamiltonians constrained only by joint spin--lattice rotations do not guarantee independent spin-rotation equivariance without spin--orbit coupling (SOC), while multi-zeta bases yield wide spectra and ill-conditioned overlaps slowing linear-scaling solvers. Here we introduce DeePTB-Spin to learn compact Hamiltonians across this symmetry hierarchy. Its nonrelativistic branch enforces independent spatial and spin-rotation equivariance ($\\mathrm E(3)_{\\mathrm{space}}\\times\\mathrm{SO}(3)_{\\mathrm{spin}}\\times\\{I,T ",
+      "url": "https://arxiv.org/abs/2612.41862"
+    },
+    {
+      "title": "A transferable map from local structure to the Kohn Sham potential",
+      "body": "arXiv:2612.42171v1 Announce Type: new Abstract: By exploiting the local nature of chemical bonding, we learn a transferable map from structure to the Kohn--Sham potential, using the electron densities of small systems as training data. A neural network determines each bond's contribution to the potential from its local geometry. A single diagonalization of the resulting Kohn--Sham Hamiltonian then yields the electron density of the entire system. We train this structure-to-potential (S2P) map on small hydrocarbons and apply it to predict the electron densities of larger ones, achieving lower mean error than any of seven widely used density functionals.",
+      "url": "https://arxiv.org/abs/2612.42171"
+    },
+    {
+      "title": "Magnetic Interatomic Potentials with Equivariant Cartesian Tensor Networks",
+      "body": "arXiv:2612.42249v1 Announce Type: new Abstract: The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order. Capturing this interplay in atomistic simulations remains challenging owing to the complexity of magnetic interactions and their dependence on the local atomic environment. Here we introduce CarNet-M, a machine learning interatomic potential for both magnetic and nonmagnetic systems. The model represents atomic environments and local magnetic moments using irreducible Cartesian tensors, respecting spatial and time-reversal symmetries. When all magnetic moments vanish, it naturally reduces to its nonmagnetic counterpart, enabl",
+      "url": "https://arxiv.org/abs/2612.42249"
+    },
+    {
+      "title": "Crystal Topology as a Prior for Generative Materials Design",
+      "body": "arXiv:2612.43229v1 Announce Type: new Abstract: The network of contacts between atoms shapes a crystal's stability and properties. Known crystals record such networks, yet most generative models have to infer them while placing atoms. Here we turn these coordination networks into an explicit prior. We introduce symSLICES, an encoding that compresses them by crystallographic symmetry without losing any connection. To let models read this encoding, we extend self-attention to handle multiple periodic contacts per atom pair. Without element labels, a network becomes a topology template, around which our diffusion model CryWeave generates elements and geometry. Trained only on MP20, CryWeave yie",
+      "url": "https://arxiv.org/abs/2612.43229"
+    },
+    {
+      "title": "Mech-JEPA: Predicting instead of training physics-constrained models that describe the mechanics of materials",
+      "body": "arXiv:2612.43734v1 Announce Type: new Abstract: While machine learning at large moves towards ever more general models, machine learning in many physics-oriented research fields has specialized into comparatively small models. One example is constitutive modeling, the modeling of the mechanical behavior of materials. Here, constitutive artificial neural networks (CANNs) build physical knowledge directly into their architecture, so that a few dozen weights describe a material. The weights of a CANN can therefore be read as a compact code of the mechanical behavior of a material. Joint-embedding predictive architectures (JEPAs) predict codes of this kind, which they call embeddings: vectors in",
+      "url": "https://arxiv.org/abs/2612.43734"
+    },
+    {
+      "title": "Energy-conditioned generation of Pt surface structures with a crystal diffusion model",
+      "body": "arXiv:2612.43823v1 Announce Type: new Abstract: Metal-surface configurations, including metastable ones, govern surface properties, but forward search of defective surfaces is costly. We applied MatterGen, a generative model built for perfect bulk crystals, to vacancies and adatoms on Pt surfaces with two small changes. We built two models conditioned on a single energy scalar. The first, generating a surface fragment with its cell, selected the (111), (100), or (110) facet according to the target. Although trained only on point-defect slabs, it generated a Pt(110) surface matching the $(1\\times3)$ missing-row reconstruction. It was found by screening, not targeted by the condition, and dens",
+      "url": "https://arxiv.org/abs/2612.43823"
+    }
+  ],
   "content_mode": "public",
-  "fetched_at": "2026-12-28T21:55:42.094359+00:00",
+  "fetched_at": "2026-12-29T19:33:16.152513+00:00",
   "sources": [
     {
       "source": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "items": 5
+      "items": 2
     },
     {
       "source": "Hugging Face",
@@ -170,37 +353,37 @@
       "source": "MIT AI",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "Google Research",
       "url": "https://research.google/blog/rss/",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Nature Materials",
       "url": "https://www.nature.com/nmat.rss",
-      "status": "unavailable",
-      "error": "HTTPError"
+      "status": "ok",
+      "items": 8
     },
     {
       "source": "Nature Catalysis",
       "url": "https://www.nature.com/natcatal.rss",
-      "status": "unavailable",
-      "error": "HTTPError"
+      "status": "ok",
+      "items": 8
     },
     {
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 0
+      "items": 118
     }
   ],
   "stats": {
-    "news_count": 11,
-    "paper_count": 0,
+    "news_count": 6,
+    "paper_count": 12,
     "leader_count": 0,
-    "science_count": 0
+    "science_count": 6
   }
 }
