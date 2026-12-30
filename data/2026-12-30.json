@@ -1,0 +1,193 @@
+{
+  "date": "2026年12月30日",
+  "news": [
+    {
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "body": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T11:40:00-05:00",
+      "source": "MIT AI",
+      "tags": [
+        "MIT AI",
+        "2026-12-24"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "papers": [
+    {
+      "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+      "url": "https://arxiv.org/abs/2612.46233",
+      "body": "arXiv:2612.46233v1 Announce Type: new Abstract: Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while h",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.46233v1 Announce Type: new Abstract: Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while h",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Learning the inelastic background of XPS survey spectra: a neural background model trained on paired-simulation zero-loss labels",
+      "url": "https://arxiv.org/abs/2612.47000",
+      "body": "arXiv:2612.47000v1 Announce Type: new Abstract: Background subtraction makes quantitative x-ray photoelectron spectroscopy (XPS) operator dependent: the Shirley and Tougaard constructions need a fit window and anchor points for every spectrum. This work aims to remove this choice by learning the background. Running the electron-transport code SESSA on the same sample with and without inelastic scattering gives the extrinsic background, bridged under the photoemission lines by interpolation. bg-NN, a one-dimensional U-Net trained on such labels, infers the background of a whole survey with blanked peaks and takes no operator input. On 16 blind materials simulated after the model was frozen, i",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.47000v1 Announce Type: new Abstract: Background subtraction makes quantitative x-ray photoelectron spectroscopy (XPS) operator dependent: the Shirley and Tougaard constructions need a fit window and anchor points for every spectrum. This work aims to remove this choice by learning the background. Running the electron-transport code SESSA on the same sample with and without inelastic scattering gives the extrinsic background, bridged under the photoemission lines by interpolation. bg-NN, a one-dimensional U-Net trained on such labels, infers the background of a whole survey with blanked peaks and takes no operator input. On 16 blind materials simulated after the model was frozen, i",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+      "url": "https://arxiv.org/abs/2612.47067",
+      "body": "arXiv:2612.47067v1 Announce Type: cross Abstract: Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.47067v1 Announce Type: cross Abstract: Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom probe tomography",
+      "url": "https://arxiv.org/abs/2612.37851",
+      "body": "arXiv:2612.37851v2 Announce Type: replace Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "source": "arXiv materials",
+      "tags": [
+        "arXiv materials",
+        "2026-12-30"
+      ],
+      "importance": "normal",
+      "venue": "arXiv materials",
+      "venue_type": "conf",
+      "summary": "arXiv:2612.37851v2 Announce Type: replace Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    },
+    {
+      "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+      "url": "https://www.nature.com/articles/s41563-026-02842-w",
+      "body": "",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "Nature Materials",
+      "tags": [
+        "Nature Materials",
+        "2026-12-23"
+      ],
+      "importance": "normal",
+      "venue": "Nature Materials",
+      "venue_type": "nature",
+      "summary": "",
+      "authors": "作者见原文",
+      "is_week_pick": false
+    }
+  ],
+  "leaders": [],
+  "models": [],
+  "benchmarks": [],
+  "conferences": [],
+  "science": [
+    {
+      "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+      "body": "arXiv:2612.46233v1 Announce Type: new Abstract: Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while h",
+      "url": "https://arxiv.org/abs/2612.46233"
+    },
+    {
+      "title": "Learning the inelastic background of XPS survey spectra: a neural background model trained on paired-simulation zero-loss labels",
+      "body": "arXiv:2612.47000v1 Announce Type: new Abstract: Background subtraction makes quantitative x-ray photoelectron spectroscopy (XPS) operator dependent: the Shirley and Tougaard constructions need a fit window and anchor points for every spectrum. This work aims to remove this choice by learning the background. Running the electron-transport code SESSA on the same sample with and without inelastic scattering gives the extrinsic background, bridged under the photoemission lines by interpolation. bg-NN, a one-dimensional U-Net trained on such labels, infers the background of a whole survey with blanked peaks and takes no operator input. On 16 blind materials simulated after the model was frozen, i",
+      "url": "https://arxiv.org/abs/2612.47000"
+    },
+    {
+      "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+      "body": "arXiv:2612.47067v1 Announce Type: cross Abstract: Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five",
+      "url": "https://arxiv.org/abs/2612.47067"
+    },
+    {
+      "title": "MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom probe tomography",
+      "body": "arXiv:2612.37851v2 Announce Type: replace Abstract: Identifying precipitates, chemically ordered regions and solute clusters in atom probe tomography typically requires manual ranging and analysis parameters tailored to the alloy. We present MicroSegAPT, a multiscale neural network that uses reconstructed ion positions and the calibrated mass spectrum to locate and segment these microstructural features. It assigns both solute and matrix-forming ions to precipitates without a range file or a predefined solute list. On a development benchmark of 13 simulated specimens, the reference model gave higher $F_1$ scores than three conventional methods on every specimen. Mean $F_1$ was 0.876 for two-",
+      "url": "https://arxiv.org/abs/2612.37851"
+    },
+    {
+      "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+      "body": "",
+      "url": "https://www.nature.com/articles/s41563-026-02842-w"
+    }
+  ],
+  "content_mode": "public",
+  "fetched_at": "2026-12-30T18:58:33.622386+00:00",
+  "sources": [
+    {
+      "source": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "MIT AI",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "source": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "Nature Materials",
+      "url": "https://www.nature.com/nmat.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "Nature Catalysis",
+      "url": "https://www.nature.com/natcatal.rss",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "source": "arXiv materials",
+      "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
+      "status": "ok",
+      "items": 63
+    }
+  ],
+  "stats": {
+    "news_count": 1,
+    "paper_count": 5,
+    "leader_count": 0,
+    "science_count": 5
+  }
+}
