@@ -5,20 +5,27 @@
   <link href="https://yang1bai.github.io/ai-progress-site/feed.xml" rel="self"/>
   <link href="https://yang1bai.github.io/ai-progress-site/"/>
   <id>https://yang1bai.github.io/ai-progress-site/</id>
-  <updated>2026-12-30T18:58:35Z</updated>
+  <updated>2026-12-31T19:26:57Z</updated>
   <author><name>AI Progress Hub</name></author>
   <entry>
-    <title>每日汇总 2026年12月30日</title>
-    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-30.html"/>
-    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-30.html</id>
-    <updated>2026-12-30T18:58:35Z</updated>
+    <title>每日汇总 2026年12月31日</title>
+    <link href="https://yang1bai.github.io/ai-progress-site/archive/2026-12-31.html"/>
+    <id>https://yang1bai.github.io/ai-progress-site/archive/2026-12-31.html</id>
+    <updated>2026-12-31T19:26:57Z</updated>
     <summary>今日 AI 大事 · 领袖观点 · AI4Science · AI4Material 论文完整汇总。</summary>
   </entry>
   <entry>
-    <title>From climate finance and carbon markets to clean energy innovation, the MIT comm…</title>
-    <link href="https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"/>
-    <id>https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224</id>
-    <updated>2026-12-30T18:58:35Z</updated>
-    <summary>From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.</summary>
+    <title>MIT researchers developed a way to simulate the effect of microstructural defect…</title>
+    <link href="https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"/>
+    <id>https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</id>
+    <updated>2026-12-31T19:26:57Z</updated>
+    <summary>MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.</summary>
+  </entry>
+  <entry>
+    <title>…</title>
+    <link href="https://huggingface.co/blog/agentic-resource-discovery"/>
+    <id>https://huggingface.co/blog/agentic-resource-discovery</id>
+    <updated>2026-12-31T19:26:57Z</updated>
+    <summary></summary>
   </entry>
 </feed>
