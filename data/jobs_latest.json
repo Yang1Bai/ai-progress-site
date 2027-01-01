@@ -125,6 +125,28 @@
     ],
     "faculty": [
       {
+        "title": "Assistant Professor - Materials for Extreme Environments (Tenure Stream, Req 50209)",
+        "org": "University of Toronto, Department of Materials Science and Engineering",
+        "location": "Toronto, Ontario, Canada",
+        "url": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Materials-For-Extreme-Environments-ON/608359617/",
+        "deadline": "2027-01-25",
+        "deadline_time_note": "All materials, including three reference letters, are due January 25, 2027 at 11:59 p.m. Eastern time (EST).",
+        "rank": "Assistant Professor (tenure stream)",
+        "tags": [
+          "corrosion and degradation",
+          "functional coatings",
+          "operando characterization",
+          "data-driven lifetime prediction"
+        ],
+        "fit": "The search explicitly includes reactive environments, engineered interfaces and data-driven lifetime assessment. Automated electrochemical aging with operando measurements can link early signs of coating damage to long-term electrode performance.",
+        "qs_world_rank": 32,
+        "ranking_source": "https://www.topuniversities.com/universities/university-toronto",
+        "qs_ranking_year": 2027,
+        "source": "curated",
+        "verified_date": "2027-01-01",
+        "last_audited_date": "2027-01-01"
+      },
+      {
         "title": "Open-Rank Tenured/Tenure-Track Faculty - Intelligent and Sustainable Mechanical Systems",
         "org": "New York University, Tandon School of Engineering, Department of Mechanical and Aerospace Engineering",
         "location": "Brooklyn, New York, USA",
