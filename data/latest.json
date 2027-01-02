@@ -1,5 +1,5 @@
 {
-  "date": "2027年1月1日",
+  "date": "2027年1月2日",
   "news": [
     {
       "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
@@ -28,131 +28,14 @@
       "importance": "normal"
     }
   ],
-  "papers": [
-    {
-      "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
-      "url": "https://arxiv.org/abs/2612.50338",
-      "body": "arXiv:2612.50338v1 Announce Type: new Abstract: Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four electrochemical reactions, including oxygen evolution",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2027-01-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.50338v1 Announce Type: new Abstract: Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four electrochemical reactions, including oxygen evolution",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
-      "url": "https://arxiv.org/abs/2612.50460",
-      "body": "arXiv:2612.50460v1 Announce Type: new Abstract: Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several rec",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2027-01-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.50460v1 Announce Type: new Abstract: Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several rec",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "A generative algorithm for atomically heterogeneous materials",
-      "url": "https://arxiv.org/abs/2612.51200",
-      "body": "arXiv:2612.51200v1 Announce Type: new Abstract: Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2027-01-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.51200v1 Announce Type: new Abstract: Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "Atomic structures from composition and collision area",
-      "url": "https://arxiv.org/abs/2612.49554",
-      "body": "arXiv:2612.49554v1 Announce Type: cross Abstract: Knowing the three-dimensional atomic structures of molecules and clusters is fundamental to understanding their reactivity and assembly. A ring of carbon atoms and a hollow cage can share a chemical formula. How the atoms are arranged determines which sites a reactant can reach. Yet binding to another species or landing on a surface can rearrange those very sites that govern chemistry. To gain this structural information still remains a central challenge. Here we show that a chemical formula and a single collision area directly guide the three-dimensional placement of atoms without a predefined bond map. Our equivariant generative model, Area",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2027-01-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2612.49554v1 Announce Type: cross Abstract: Knowing the three-dimensional atomic structures of molecules and clusters is fundamental to understanding their reactivity and assembly. A ring of carbon atoms and a hollow cage can share a chemical formula. How the atoms are arranged determines which sites a reactant can reach. Yet binding to another species or landing on a surface can rearrange those very sites that govern chemistry. To gain this structural information still remains a central challenge. Here we show that a chemical formula and a single collision area directly guide the three-dimensional placement of atoms without a predefined bond map. Our equivariant generative model, Area",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    },
-    {
-      "title": "A self-learning scientific agent for X-ray diffraction",
-      "url": "https://arxiv.org/abs/2610.07862",
-      "body": "arXiv:2610.07862v2 Announce Type: replace Abstract: The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan Jiang autonomously controls experiments and uses each measured pattern to guide the next scan towards identifying the underlying crystal structures. Through recursive self-improvement, it learns from failed refinements by revising and testing its own analysis code. Given the crystalline phases, the revise",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "source": "arXiv materials",
-      "tags": [
-        "arXiv materials",
-        "2027-01-01"
-      ],
-      "importance": "normal",
-      "venue": "arXiv materials",
-      "venue_type": "conf",
-      "summary": "arXiv:2610.07862v2 Announce Type: replace Abstract: The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan Jiang autonomously controls experiments and uses each measured pattern to guide the next scan towards identifying the underlying crystal structures. Through recursive self-improvement, it learns from failed refinements by revising and testing its own analysis code. Given the crystalline phases, the revise",
-      "authors": "作者见原文",
-      "is_week_pick": false
-    }
-  ],
+  "papers": [],
   "leaders": [],
   "models": [],
   "benchmarks": [],
   "conferences": [],
-  "science": [
-    {
-      "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
-      "body": "arXiv:2612.50338v1 Announce Type: new Abstract: Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four electrochemical reactions, including oxygen evolution",
-      "url": "https://arxiv.org/abs/2612.50338"
-    },
-    {
-      "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
-      "body": "arXiv:2612.50460v1 Announce Type: new Abstract: Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several rec",
-      "url": "https://arxiv.org/abs/2612.50460"
-    },
-    {
-      "title": "A generative algorithm for atomically heterogeneous materials",
-      "body": "arXiv:2612.51200v1 Announce Type: new Abstract: Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at",
-      "url": "https://arxiv.org/abs/2612.51200"
-    },
-    {
-      "title": "Atomic structures from composition and collision area",
-      "body": "arXiv:2612.49554v1 Announce Type: cross Abstract: Knowing the three-dimensional atomic structures of molecules and clusters is fundamental to understanding their reactivity and assembly. A ring of carbon atoms and a hollow cage can share a chemical formula. How the atoms are arranged determines which sites a reactant can reach. Yet binding to another species or landing on a surface can rearrange those very sites that govern chemistry. To gain this structural information still remains a central challenge. Here we show that a chemical formula and a single collision area directly guide the three-dimensional placement of atoms without a predefined bond map. Our equivariant generative model, Area",
-      "url": "https://arxiv.org/abs/2612.49554"
-    },
-    {
-      "title": "A self-learning scientific agent for X-ray diffraction",
-      "body": "arXiv:2610.07862v2 Announce Type: replace Abstract: The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan Jiang autonomously controls experiments and uses each measured pattern to guide the next scan towards identifying the underlying crystal structures. Through recursive self-improvement, it learns from failed refinements by revising and testing its own analysis code. Given the crystalline phases, the revise",
-      "url": "https://arxiv.org/abs/2610.07862"
-    }
-  ],
+  "science": [],
   "content_mode": "public",
-  "fetched_at": "2027-01-01T19:23:24.420410+00:00",
+  "fetched_at": "2027-01-02T17:50:37.590908+00:00",
   "sources": [
     {
       "source": "OpenAI",
@@ -194,13 +77,13 @@
       "source": "arXiv materials",
       "url": "https://rss.arxiv.org/rss/cond-mat.mtrl-sci",
       "status": "ok",
-      "items": 59
+      "items": 0
     }
   ],
   "stats": {
     "news_count": 2,
-    "paper_count": 5,
+    "paper_count": 0,
     "leader_count": 0,
-    "science_count": 5
+    "science_count": 0
   }
 }
